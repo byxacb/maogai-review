@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>毛概·期末速刷｜2026 秋 王亚群</title>
+<style>:root{
+  --paper:#f6f0e7; --paper-2:#efe5d7; --card:#fffdf9; --ink:#2a1f1b; --ink-2:#5d4a3e; --muted:#8a7667;
+  --red:#8c1e26; --red-deep:#5a1016; --red-soft:#f4e4df; --gold:#b08b50; --gold-2:#d6b57b;
+  --gold-soft:#f5ead6; --line:#e7d9c6; --line-2:#d8c4ab; --green:#2f6b4e; --green-soft:#e7f1e9;
+  --amber:#a87022; --amber-soft:#fbf1de; --shadow:0 12px 34px rgba(74,42,20,.08);
+  --serif:"Songti SC","STSong","Noto Serif SC","SimSun",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --num:"Baskerville","Georgia","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink); font-family:var(--sans); font-size:15px; line-height:1.7;
+  background:
+    radial-gradient(circle at 8% 0%, rgba(176,139,80,.12), transparent 34rem),
+    radial-gradient(circle at 100% 6%, rgba(140,30,38,.07), transparent 30rem),
+    var(--paper);
+  -webkit-font-smoothing:antialiased;
+}
+button{font:inherit}
+a{color:inherit}
+::selection{background:var(--red);color:#fff}
+.wrap{width:min(1120px,calc(100% - 48px));margin:0 auto}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(246,240,231,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(140,30,38,.12)}
+.header-inner{display:flex;align-items:center;gap:24px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand-seal{width:38px;height:38px;border-radius:9px;background:linear-gradient(145deg,#8c1e26,#5a1016);color:#f1d9ae;display:grid;place-items:center;font-family:var(--serif);font-size:22px;font-weight:700;box-shadow:inset 0 0 0 1px rgba(241,217,174,.35),0 4px 10px rgba(90,16,22,.18)}
+.brand-text b{display:block;font-family:var(--serif);font-size:16px;letter-spacing:.06em;color:var(--ink);line-height:1.3}
+.brand-text span{display:block;font-size:10px;letter-spacing:.12em;color:var(--muted);margin-top:1px}
+.tabs{display:flex;align-items:center;gap:4px;margin-left:auto;background:rgba(255,253,249,.7);border:1px solid var(--line);padding:4px;border-radius:999px}
+.tab{border:0;background:transparent;border-radius:999px;padding:8px 15px;font-size:13px;color:var(--ink-2);cursor:pointer;display:flex;align-items:center;gap:6px;transition:background .18s,color .18s,box-shadow .18s;white-space:nowrap}
+.tab em{font-style:normal;font-size:9.5px;color:var(--muted);font-family:var(--num);letter-spacing:.02em}
+.tab:hover{color:var(--red);background:#fffaf2}
+.tab.active{background:var(--red);color:#fff;box-shadow:0 4px 12px rgba(90,16,22,.22)}
+.tab.active em{color:rgba(255,255,255,.62)}
+.head-note{flex:none;font-size:11px;color:var(--muted);letter-spacing:.08em;white-space:nowrap}
+
+/* views */
+main{padding-bottom:20px;min-height:70vh}
+.view{display:none}
+.view.active{display:block;animation:rise .34s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(6px) scale(.99)}to{opacity:1;transform:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;padding:62px 0 32px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:700;text-transform:uppercase}
+.eyebrow:before{content:"";width:26px;height:1px;background:var(--gold);flex:none}
+.hero h1{font-family:var(--serif);font-size:clamp(44px,6.4vw,76px);line-height:1.12;letter-spacing:.015em;margin:20px 0 0;color:var(--ink);font-weight:700}
+.hero h1 .soft{color:var(--red)}
+.hero .lead{margin:22px 0 0;max-width:590px;font-size:15.5px;line-height:1.9;color:var(--ink-2)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-meta{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:22px;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.hero-meta span{display:flex;align-items:center;gap:6px}
+.hero-meta i{width:4px;height:4px;border-radius:50%;background:var(--gold);display:inline-block}
+.btn{border:0;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:12px 20px;font-size:13.5px;font-weight:600;letter-spacing:.02em;transition:transform .16s,box-shadow .16s,background .16s,border-color .16s;line-height:1.2}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:none}
+.btn-primary{background:linear-gradient(145deg,#8c1e26,#5a1016);color:#fff;box-shadow:0 8px 22px rgba(90,16,22,.22)}
+.btn-primary:hover{box-shadow:0 12px 28px rgba(90,16,22,.28)}
+.btn-ghost{border:1px solid var(--line-2);background:var(--card);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--gold);background:#fffbf4}
+.btn-soft{background:#f7ecdf;color:var(--red-deep);border:1px solid #ead7c0}
+.btn-sm{padding:8px 13px;font-size:12.5px;border-radius:10px}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+
+/* ticket */
+.ticket{position:relative;background:linear-gradient(155deg,#7c1a22 0%,#581016 55%,#3d0a0f 100%);border-radius:22px;padding:30px 28px 26px;color:#f8f0e4;overflow:hidden;box-shadow:0 24px 60px rgba(62,15,20,.26)}
+.ticket:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:linear-gradient(160deg,#000,transparent 70%);mask-image:linear-gradient(160deg,#000,transparent 70%);pointer-events:none}
+.ticket:after{content:"100";position:absolute;right:-10px;bottom:-32px;font-family:var(--num);font-size:172px;line-height:1;color:rgba(244,222,188,.06);pointer-events:none;letter-spacing:-.04em}
+.ticket > *{position:relative;z-index:1}
+.ticket-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:10px;letter-spacing:.16em;color:#d9bc88;text-transform:uppercase}
+.ticket-badge{border:1px solid rgba(217,188,136,.45);border-radius:999px;padding:4px 10px;font-size:9px;letter-spacing:.1em;color:#eed7ae}
+.ticket h2{font-family:var(--serif);font-size:25px;font-weight:600;margin:16px 0 2px;letter-spacing:.04em;color:#fbf4e6}
+.ticket .sub{font-size:11.5px;color:#d5bda0;letter-spacing:.04em}
+.ticket-bar{display:flex;height:10px;border-radius:999px;overflow:hidden;margin:20px 0 9px;background:rgba(255,255,255,.1)}
+.ticket-bar .obj{width:30%;background:linear-gradient(90deg,#c7a36a,#dcbd8d)}
+.ticket-bar .subj{width:70%;background:linear-gradient(90deg,#b04a4a,#c76b63)}
+.ticket-legend{display:flex;justify-content:space-between;font-size:10.5px;color:#e4cfb7}
+.ticket-rows{margin-top:16px;display:grid;gap:12px}
+.trow{display:grid;grid-template-columns:38px 1fr;gap:10px;align-items:start;padding-top:12px;border-top:1px solid rgba(214,189,138,.22)}
+.trow .n{font-family:var(--num);font-size:25px;line-height:1;color:#f1d9ae}
+.trow b{display:block;font-size:12px;color:#f6ead8;letter-spacing:.03em}
+.trow span{display:block;font-size:10.5px;line-height:1.6;color:#cdb79f;margin-top:2px}
+.ticket-quote{margin-top:18px;padding-top:14px;border-top:1px solid rgba(214,189,138,.22);font-family:var(--serif);font-size:13px;line-height:1.7;color:#f0dfc4}
+.ticket-quote small{display:block;font-family:var(--sans);font-size:9.5px;color:#bfa88d;margin-top:4px;letter-spacing:.04em}
+
+/* home sections */
+.snapshot{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:10px 0 4px}
+.snap{background:rgba(255,253,249,.78);border:1px solid var(--line);border-radius:14px;padding:15px 18px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.snap b{font-family:var(--num);font-size:27px;font-weight:400;color:var(--red);line-height:1}
+.snap span{font-size:12px;color:var(--muted)}
+.snap strong{display:block;width:100%;font-size:11.5px;font-weight:600;color:var(--ink-2);letter-spacing:.04em;margin-bottom:2px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:44px 0 18px}
+.sec-kicker{font-size:10px;letter-spacing:.18em;color:var(--gold);font-weight:700}
+.sec-head h2{font-family:var(--serif);font-size:28px;line-height:1.3;margin:6px 0 0;color:var(--ink);letter-spacing:.02em}
+.sec-note{font-size:11.5px;color:var(--muted);line-height:1.75;max-width:380px;text-align:right}
+.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fact-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px 20px 24px;position:relative;overflow:hidden}
+.fact-card:before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(180deg,var(--red),var(--gold))}
+.fact-card .num{font-family:var(--num);font-size:35px;line-height:1;color:var(--red)}
+.fact-card h3{font-family:var(--serif);font-size:16px;margin:10px 0 6px;color:var(--ink)}
+.fact-card p{font-size:12.5px;line-height:1.8;color:var(--ink-2);margin:0}
+.star-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.star-chip{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 13px;cursor:pointer;transition:border-color .16s,box-shadow .16s,transform .16s}
+.star-chip:hover{border-color:#d7b49a;box-shadow:0 6px 18px rgba(74,42,20,.07);transform:translateY(-1px)}
+.star-chip .sid{font-family:var(--num);font-size:15px;color:var(--red);flex:none;min-width:30px}
+.star-chip span{font-size:12.5px;color:var(--ink-2);line-height:1.5}
+.star-chip em{font-style:normal;margin-left:auto;color:var(--gold);flex:none}
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.plan-card{background:linear-gradient(160deg,#fffdf9,#fbf6ee);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.plan-card .day{font-family:var(--num);font-size:12px;letter-spacing:.14em;color:var(--gold);font-weight:700}
+.plan-card h3{font-family:var(--serif);font-size:17px;margin:6px 0 8px;color:var(--ink)}
+.plan-card p{font-size:12.5px;line-height:1.8;color:var(--ink-2);margin:0}
+.quote-block{background:linear-gradient(120deg,#fbf3e7,#fffaf2);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:0 14px 14px 0;padding:18px 24px;margin-top:14px;display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.quote-block .qmark{font-family:var(--serif);font-size:40px;line-height:.9;color:var(--gold);flex:none}
+.quote-block p{margin:0;font-family:var(--serif);font-size:16px;line-height:1.8;color:#433127}
+.quote-block small{display:block;font-family:var(--sans);font-size:11px;color:var(--muted);margin-top:4px}
+.home-note{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:11px;line-height:1.8;color:var(--muted)}
+
+/* view head */
+.view-head{padding:46px 0 20px}
+.view-head h1{font-family:var(--serif);font-size:clamp(32px,4.4vw,48px);line-height:1.25;margin:10px 0 0;letter-spacing:.02em;color:var(--ink)}
+.view-head h1 .soft{color:var(--red)}
+.view-head .lead{margin:14px 0 0;max-width:760px;font-size:13.5px;line-height:1.85;color:var(--ink-2)}
+.view-head .meta{margin-top:12px;font-size:11px;color:var(--muted);letter-spacing:.04em}
+
+/* subjective */
+.subj-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 18px}
+.chip-row{display:flex;gap:7px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 13px;font-size:12.5px;color:var(--ink-2);cursor:pointer;transition:background .16s,border-color .16s,color .16s;white-space:nowrap}
+.chip:hover{border-color:var(--gold);color:var(--red)}
+.chip.active{background:var(--red-soft);border-color:#d8ada6;color:var(--red);font-weight:600}
+.chip b{font-family:var(--num);font-weight:400;margin-left:3px;opacity:.75}
+.search{flex:1;min-width:170px;max-width:320px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 12px;font-size:12.5px;color:var(--ink);outline:none}
+.search:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,139,80,.12)}
+.subj-progress{display:flex;align-items:center;gap:10px;margin-left:auto;font-size:11.5px;color:var(--muted);white-space:nowrap}
+.subj-progress .bar{width:100px;height:5px;border-radius:999px;background:#eadfce;overflow:hidden}
+.subj-progress .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold));transition:width .3s}
+.btn-rec{margin-left:0}
+.subj-card{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden;transition:border-color .18s,box-shadow .18s}
+.subj-card:hover{border-color:#dcc7ae;box-shadow:0 8px 26px rgba(74,42,20,.06)}
+.subj-card.mastered{border-color:#cfdfd2;background:linear-gradient(180deg,#fffdf9,#fbfdf9)}
+.subj-head{display:flex;align-items:center;gap:8px;padding-right:12px}
+.subj-toggle{flex:1;min-width:0;text-align:left;border:0;background:transparent;padding:16px 6px 16px 20px;display:flex;align-items:center;gap:10px;cursor:pointer;flex-wrap:wrap}
+.sid{font-family:var(--num);font-size:20px;color:var(--red);flex:none;min-width:40px;line-height:1}
+.star-badge{font-size:10px;color:#fff;background:var(--gold);border-radius:999px;padding:2px 8px;letter-spacing:.04em;flex:none}
+.subj-title{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--ink);flex:1;min-width:160px;line-height:1.45}
+.subj-pages{font-size:10.5px;color:var(--muted);white-space:nowrap;flex:none}
+.chev{flex:none;color:var(--gold);font-size:12px;transition:transform .2s;margin-left:2px}
+.subj-card.open .chev{transform:rotate(45deg)}
+.master-btn{flex:none;border:1px solid var(--line);background:#fffdf9;color:var(--ink-2);border-radius:999px;padding:6px 11px;font-size:11px;cursor:pointer;transition:.16s;white-space:nowrap}
+.master-btn:hover{border-color:var(--green);color:var(--green)}
+.master-btn.on{background:var(--green-soft);border-color:#b9d4c1;color:var(--green);font-weight:600}
+.subj-body{padding:2px 24px 24px;border-top:1px dashed var(--line);animation:pop .22s ease both}
+.block-label{display:flex;gap:8px;align-items:baseline;font-size:10px;letter-spacing:.16em;color:var(--red);font-weight:700;margin:18px 0 8px}
+.block-label em{font-style:normal;font-family:var(--num);letter-spacing:.12em;color:var(--gold);font-weight:400;font-size:9px}
+.qtext{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.65;color:var(--ink);padding:13px 16px;background:#fbf7ef;border-radius:10px;border-left:3px solid var(--gold)}
+.ans{padding-top:2px}
+.ans p{font-size:14.5px;line-height:1.95;color:#35271f;margin:0 0 10px;text-align:justify}
+.ans p:last-child{margin-bottom:0}
+.ans .ans-h{display:block;color:var(--red);font-weight:700;font-size:15px;line-height:1.7;margin:12px 0 2px}
+.ans p:first-child .ans-h:first-child{margin-top:0}
+.ans strong{color:var(--red)}
+.memory{margin-top:18px;background:linear-gradient(100deg,#fbf2e2,#fffaf2);border:1px solid #ecd8b8;border-radius:12px;padding:13px 17px}
+.mem-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:5px}
+.mem-head b{font-size:12.5px;color:#7a4b15;letter-spacing:.02em}
+.mem-head em{font-style:normal;font-size:10px;color:#b08b50;letter-spacing:.06em}
+.mem-text{font-size:14px;line-height:1.86;color:#4c3a29;text-align:justify}
+.empty{background:var(--card);border:1px dashed var(--line-2);border-radius:16px;padding:42px 24px;text-align:center;color:var(--muted)}
+.empty b{display:block;font-family:var(--serif);font-size:20px;color:var(--ink);margin-bottom:6px}
+
+/* recite */
+.recite-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.recite-top .rt{font-size:12px;color:var(--muted);letter-spacing:.04em}
+.recite-progress{height:5px;border-radius:999px;background:#eadfce;overflow:hidden;margin-bottom:16px}
+.recite-progress i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold));transition:width .3s}
+.flash-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 30px 26px;box-shadow:var(--shadow);animation:pop .25s ease both}
+.flash-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+.flash-meta .sid{font-size:22px}
+.flash-q{font-family:var(--serif);font-size:clamp(22px,3vw,31px);line-height:1.55;font-weight:700;margin:16px 0 22px;color:var(--ink);letter-spacing:.01em}
+.flash-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.flash-hint{font-size:11.5px;color:var(--muted);margin-left:2px}
+.flash-answer{margin-top:24px;padding-top:20px;border-top:1px dashed var(--line);animation:pop .25s ease both}
+.flash-answer .block-label{margin-top:0}
+.rate-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px;align-items:center}
+.rate-row .rh{font-size:11px;color:var(--muted);margin-right:2px}
+.rate-btn{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:9px 14px;font-size:12.5px;cursor:pointer;transition:.16s;color:var(--ink-2)}
+.rate-btn:hover{transform:translateY(-1px)}
+.rate-btn.bad:hover{border-color:#c47a74;background:#fdf0ee;color:#a43d35}
+.rate-btn.mid:hover{border-color:var(--gold);background:#fbf3e5;color:#8a6429}
+.rate-btn.good{border-color:#b9d4c1;background:#f4faf6;color:var(--green)}
+.rate-btn.good:hover{background:#e9f4ec;border-color:var(--green)}
+.recite-done{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:44px 26px;text-align:center;box-shadow:var(--shadow)}
+.recite-done .big{font-family:var(--num);font-size:58px;line-height:1;color:var(--red)}
+.recite-done h3{font-family:var(--serif);font-size:24px;margin:10px 0 6px}
+.recite-done p{color:var(--muted);font-size:13px;margin:0 auto 20px;max-width:520px}
+.recite-done .actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+/* objective */
+.obj-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:4px 0 16px}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:13px 16px;display:flex;align-items:center;gap:10px}
+.metric b{font-family:var(--num);font-size:25px;color:var(--red);line-height:1;font-weight:400}
+.metric div span{display:block;font-size:10.5px;color:var(--muted);letter-spacing:.03em}
+.metric div strong{display:block;font-size:12px;color:var(--ink-2);font-weight:600}
+.obj-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.seg{display:flex;gap:3px;padding:4px;background:#fffdf9;border:1px solid var(--line);border-radius:12px}
+.seg button{border:0;background:transparent;border-radius:9px;padding:7px 12px;font-size:12.5px;color:var(--ink-2);cursor:pointer;transition:.16s;white-space:nowrap}
+.seg button:hover{color:var(--red)}
+.seg button.active{background:var(--red-soft);color:var(--red);font-weight:600}
+.scope-row{display:flex;gap:6px;flex-wrap:wrap}
+.exam-cta{margin-left:auto}
+.quiz-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:25px 28px 24px;box-shadow:var(--shadow);animation:pop .24s ease both}
+.quiz-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.q-index{font-family:var(--num);font-size:12.5px;color:var(--red);letter-spacing:.04em}
+.q-tags{display:flex;align-items:center;gap:7px}
+.tag{font-size:10px;background:#f6ecdf;color:#7a5a33;border-radius:6px;padding:2px 7px;letter-spacing:.04em;white-space:nowrap}
+.tag.red{background:var(--red-soft);color:var(--red)}
+.tag.green{background:var(--green-soft);color:var(--green)}
+.platform{font-size:10px;color:var(--muted);letter-spacing:.02em}
+.quiz-progress{height:4px;border-radius:999px;background:#efe4d5;overflow:hidden;margin:11px 0 16px}
+.quiz-progress i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold));transition:width .3s}
+.q-stem{font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.78;color:var(--ink);margin:0 0 14px;letter-spacing:.01em}
+.opts{display:grid;gap:9px}
+.opt{width:100%;display:flex;align-items:flex-start;gap:10px;text-align:left;background:#fffdf9;border:1px solid var(--line);border-radius:11px;padding:11px 13px;cursor:pointer;color:var(--ink);font:inherit;font-size:14px;line-height:1.65;transition:border-color .16s,background .16s,box-shadow .16s;position:relative}
+.opt:hover:not(:disabled){border-color:#d8b99a;background:#fffbf4}
+.opt .letter{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-family:var(--num);font-size:12px;font-weight:700;color:var(--red);background:#f7ecdf;margin-top:1px;transition:.16s}
+.opt .ot{flex:1;min-width:0}
+.opt .mark{flex:none;font-size:12px;margin-top:4px;font-weight:700}
+.opt.selected{border-color:var(--red);background:#fcf3ef;box-shadow:inset 0 0 0 1px rgba(140,30,38,.35)}
+.opt.selected .letter{background:var(--red);color:#fff}
+.opt.correct{border-color:#8fbf9f;background:var(--green-soft);box-shadow:none}
+.opt.correct .letter{background:var(--green);color:#fff}
+.opt.correct .mark{color:var(--green)}
+.opt.wrong{border-color:#cf8b84;background:#fbece9;box-shadow:none}
+.opt.wrong .letter{background:#a44037;color:#fff}
+.opt.wrong .mark{color:#a44037}
+.opt:disabled{cursor:default}
+.quiz-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:17px}
+.quiz-foot .hint{font-size:11px;color:var(--muted)}
+.feedback{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);animation:pop .22s ease both}
+.verdict{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;margin-bottom:7px}
+.verdict.ok{color:var(--green)}
+.verdict.bad{color:#a44037}
+.verdict .ic{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12px;flex:none}
+.verdict.ok .ic{background:var(--green)}
+.verdict.bad .ic{background:#a44037}
+.answer-line{font-size:13px;color:var(--ink-2);margin-bottom:10px;line-height:1.7}
+.answer-line b{color:var(--red);font-family:var(--num);font-size:15px;letter-spacing:.04em;margin:0 3px}
+.answer-line span{color:var(--muted)}
+.expl-box{background:#fbf6ec;border:1px solid #edddc6;border-radius:10px;padding:11px 14px;font-size:13px;line-height:1.82;color:#514033;text-align:justify}
+.expl-box .elabel{display:inline-block;font-size:9.5px;font-weight:700;color:var(--gold);letter-spacing:.1em;margin-right:7px}
+.quiz-next{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+.quiz-next .left{font-size:11px;color:var(--muted)}
+.quiz-next .right{display:flex;gap:8px;align-items:center;margin-left:auto}
+.done-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:38px 26px;text-align:center;box-shadow:var(--shadow)}
+.done-card .big{font-family:var(--num);font-size:52px;line-height:1;color:var(--red)}
+.done-card h3{font-family:var(--serif);font-size:23px;margin:10px 0 6px}
+.done-card p{font-size:12.5px;color:var(--muted);margin:0 auto 18px;max-width:540px}
+.done-card .actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
+
+/* exam */
+.exam-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.exam-title{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--ink)}
+.exam-title small{font-family:var(--sans);font-size:11px;color:var(--muted);font-weight:400;margin-left:8px;letter-spacing:.02em}
+.exam-clock{font-family:var(--num);font-size:13px;color:var(--red);border:1px solid #e3c7b8;background:#fdf5ef;border-radius:999px;padding:5px 12px;letter-spacing:.04em}
+.exam-palette{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.pal{width:31px;height:31px;border-radius:8px;border:1px solid var(--line);background:#fffdf9;font-family:var(--num);font-size:12px;cursor:pointer;color:var(--ink-2);transition:.14s}
+.pal:hover{border-color:var(--gold)}
+.pal.done{background:#f3e7d7;border-color:#e2ceb3;color:var(--red)}
+.pal.cur{outline:2px solid var(--red);outline-offset:1px}
+.exam-note{font-size:11px;color:var(--muted);line-height:1.7;margin:0 0 14px}
+.report{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 28px 24px;box-shadow:var(--shadow)}
+.report-head{display:flex;gap:28px;align-items:center;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.score-wrap{display:flex;align-items:baseline;gap:6px;flex:none}
+.score-big{font-family:var(--num);font-size:68px;line-height:.9;color:var(--red);font-weight:400}
+.score-max{font-family:var(--num);font-size:18px;color:var(--muted)}
+.report-info{flex:1;min-width:220px}
+.report-info h3{font-family:var(--serif);font-size:23px;margin:0 0 4px}
+.report-info p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.8}
+.report-actions{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto;align-items:center}
+.only-wrong{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-2);cursor:pointer;user-select:none}
+.only-wrong input{accent-color:var(--red)}
+.review-list{margin-top:6px}
+.review-item{padding:20px 0;border-bottom:1px solid var(--line)}
+.review-item:last-child{border-bottom:0;padding-bottom:0}
+.review-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.review-no{font-family:var(--num);font-size:15px;color:var(--red);min-width:22px}
+.review-stem{font-family:var(--serif);font-size:15.5px;font-weight:700;line-height:1.75;margin:0 0 9px}
+.review-item .opts{gap:6px}
+.review-item .opt{padding:8px 11px;font-size:12.5px;border-radius:9px}
+.review-item .opt .letter{width:20px;height:20px;font-size:10px}
+.review-item .answer-line{font-size:12px;margin:10px 0 0}
+.review-item .expl-box{margin-top:9px;font-size:12.5px;padding:9px 12px}
+.result-note{font-size:11px;color:var(--muted);margin-top:12px;line-height:1.7}
+
+/* plenum */
+.plenum-top{display:grid;grid-template-columns:1.06fr .94fr;gap:16px;align-items:start}
+.plenum-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:0 6px 20px rgba(74,42,20,.05)}
+.plenum-card.dark{background:linear-gradient(155deg,#7c1a22,#581016 60%,#3d0a0f);color:#f6ebdc;border:0;box-shadow:0 18px 44px rgba(62,15,20,.22);position:relative;overflow:hidden}
+.plenum-card.dark:after{content:"02";position:absolute;right:-6px;bottom:-24px;font-family:var(--num);font-size:150px;line-height:1;color:rgba(244,222,188,.06)}
+.plenum-card.dark > *{position:relative;z-index:1}
+.p-dark-kicker{font-size:10px;letter-spacing:.18em;color:#d9bc88;font-weight:700}
+.plenum-card.dark h3{font-family:var(--serif);font-size:26px;line-height:1.4;margin:8px 0 8px;color:#fbf4e6}
+.plenum-card.dark p{font-size:12.5px;line-height:1.85;color:#d9c5ae;margin:0}
+.p-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:16px 0 4px}
+.p-stat{background:rgba(255,255,255,.07);border:1px solid rgba(214,189,138,.22);border-radius:10px;padding:10px 6px;text-align:center}
+.p-stat b{display:block;font-family:var(--num);font-size:23px;color:#f1d9ae;line-height:1}
+.p-stat span{display:block;font-size:9.5px;color:#cdb79f;line-height:1.45;margin-top:3px}
+.p-blocktitle{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-family:var(--serif);font-size:17px;font-weight:700;margin:18px 0 10px;color:var(--ink);border-left:3px solid var(--gold);padding-left:10px}
+.p-blocktitle em{font-style:normal;font-family:var(--sans);font-size:10px;font-weight:400;color:var(--muted);letter-spacing:.04em}
+.six-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.six-chip{font-size:11.5px;text-align:center;background:#fbf4e9;border:1px solid #ead7bd;border-radius:8px;padding:8px 4px;color:#5a3a1d;line-height:1.35}
+.subs-list{list-style:none;padding:0;margin:0;counter-reset:sub}
+.subs-list li{display:flex;gap:10px;padding:10px 0;border-bottom:1px dashed #e5d4bf;font-size:12.5px;line-height:1.75;color:#3f3229}
+.subs-list li:last-child{border-bottom:0;padding-bottom:0}
+.subs-list .n{flex:none;width:21px;height:21px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:var(--num);font-size:11px;margin-top:2px}
+.subs-list b{display:block;color:var(--ink);font-size:13px;margin-bottom:1px}
+.subs-list span{display:block;color:var(--ink-2);font-size:11.5px}
+.part-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
+.part-card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:13px 15px;display:flex;gap:11px;align-items:flex-start;transition:.16s}
+.part-card:hover{border-color:#d9bda0;box-shadow:0 6px 18px rgba(74,42,20,.06)}
+.part-card.focus{border-color:#d6a29b;background:linear-gradient(145deg,#fffaf4,#fdf0e9)}
+.part-no{flex:none;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:13px;margin-top:1px}
+.part-card.focus .part-no{background:var(--gold)}
+.part-body b{display:block;font-size:12.5px;color:var(--ink);line-height:1.5}
+.part-body span{display:block;font-size:11px;color:var(--ink-2);line-height:1.65;margin-top:2px}
+.part-body em{display:block;font-style:normal;font-size:10px;color:var(--gold);margin-top:4px;letter-spacing:.02em}
+.p-callout{background:#fbf0e2;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:11px 14px;font-size:11.5px;line-height:1.75;color:#5a3a1c;margin-top:14px}
+.p-callout b{color:var(--ink)}
+.phrase-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 16px}
+.phrase{font-size:11.5px;line-height:1.65;color:var(--ink-2);padding:7px 0;border-bottom:1px dashed #e5d4bf}
+.phrase b{color:var(--red);font-size:11.5px}
+.self-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.self-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 16px;break-inside:avoid}
+.self-top{display:flex;gap:8px;align-items:flex-start;margin-bottom:9px}
+.self-n{font-family:var(--num);font-size:15px;color:var(--red);flex:none;min-width:22px;line-height:1.5}
+.self-q{font-family:var(--serif);font-size:14px;font-weight:700;line-height:1.65;color:var(--ink);margin:0}
+.self-opts{display:grid;gap:5px}
+.self-opt{width:100%;text-align:left;border:1px solid var(--line);background:#fffdf9;border-radius:8px;padding:6px 9px;font-size:11.5px;line-height:1.55;cursor:pointer;display:flex;gap:7px;color:var(--ink);transition:.14s}
+.self-opt:hover:not(:disabled){border-color:#d8b99a;background:#fffbf4}
+.self-opt .l{font-family:var(--num);color:var(--red);font-weight:700;flex:none;font-size:11px}
+.self-opt.correct{border-color:#8fbf9f;background:var(--green-soft)}
+.self-opt.wrong{border-color:#cf8b84;background:#fbece9}
+.self-opt:disabled{cursor:default}
+.self-expl{margin-top:8px;font-size:11px;line-height:1.7;color:#514033;background:#fbf6ec;border-radius:8px;padding:7px 9px;animation:pop .2s ease both}
+.self-score{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);margin:4px 0 12px;flex-wrap:wrap}
+.self-score b{font-family:var(--num);font-size:18px;color:var(--red);font-weight:400}
+.self-note{font-size:10.5px;color:var(--muted);line-height:1.7;margin-top:10px}
+
+/* footer + toast */
+.site-foot{border-top:1px solid var(--line);background:rgba(255,253,249,.55);padding:26px 0 38px;margin-top:36px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+.foot-note{font-size:11px;line-height:1.85;color:var(--muted);max-width:760px}
+.foot-note b{color:var(--ink-2)}
+.foot-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+.linkbtn{border:0;background:none;padding:0;color:var(--red);cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-size:11px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);background:#2a1f1b;color:#fff;border-radius:999px;padding:9px 17px;font-size:12.5px;opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:100;box-shadow:0 8px 24px rgba(0,0,0,.2);max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media(max-width:980px){
+  .head-note{display:none}
+  .hero{grid-template-columns:1fr;gap:30px;padding:44px 0 26px}
+  .ticket{max-width:560px}
+  .plenum-top{grid-template-columns:1fr}
+  .snapshot{grid-template-columns:repeat(2,1fr)}
+  .fact-grid,.plan-grid{grid-template-columns:1fr}
+  .star-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 32px)}
+  .header-inner{height:auto;padding:11px 0 10px;flex-wrap:wrap;gap:10px}
+  .brand-seal{width:34px;height:34px;font-size:19px}
+  .brand-text b{font-size:15px}
+  .tabs{order:3;width:100%;margin-left:0;overflow-x:auto;border-radius:13px;justify-content:flex-start;padding:4px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{padding:7px 12px;font-size:12.5px}
+  .hero h1{font-size:clamp(38px,12vw,54px)}
+  .hero .lead{font-size:14px}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:6px;margin-top:34px}
+  .sec-note{text-align:left;max-width:100%}
+  .star-grid{grid-template-columns:1fr}
+  .snapshot{grid-template-columns:repeat(2,1fr);gap:8px}
+  .snap{padding:12px 13px}
+  .snap b{font-size:23px}
+  .view-head{padding:30px 0 16px}
+  .subj-toolbar{gap:8px}
+  .subj-progress{width:100%;margin-left:0;order:5}
+  .btn-rec{width:100%;order:6}
+  .search{max-width:none;flex-basis:100%;order:4}
+  .subj-head{padding-right:8px}
+  .subj-toggle{padding:13px 4px 13px 14px;gap:7px}
+  .subj-title{font-size:16px;flex-basis:100%;order:3;min-width:0}
+  .sid{font-size:18px;min-width:34px}
+  .subj-body{padding:2px 14px 18px}
+  .qtext{font-size:16px;padding:11px 13px}
+  .ans p,.mem-text{font-size:13.5px}
+  .flash-card{padding:20px 16px}
+  .flash-q{font-size:22px}
+  .quiz-card{padding:18px 15px}
+  .q-stem{font-size:17px}
+  .opt{font-size:13px;padding:10px 11px}
+  .obj-metrics{grid-template-columns:1fr;gap:7px}
+  .metric{padding:10px 13px}
+  .obj-toolbar{gap:8px}
+  .exam-cta{margin-left:0;width:100%}
+  .exam-cta .btn{width:100%}
+  .report{padding:20px 15px}
+  .report-head{gap:14px}
+  .score-big{font-size:54px}
+  .report-actions{margin-left:0;width:100%}
+  .part-grid{grid-template-columns:1fr}
+  .self-grid{grid-template-columns:1fr}
+  .six-grid{grid-template-columns:repeat(2,1fr)}
+  .phrase-grid{grid-template-columns:1fr}
+  .p-stats{grid-template-columns:repeat(4,1fr)}
+  .p-stat b{font-size:20px}
+  .pal{width:28px;height:28px}
+  .quiz-next .right{width:100%;margin-left:0}
+  .quiz-next .right .btn{flex:1}
+  .done-card{padding:28px 16px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+
+/* dark plenum overrides */
+.plenum-card.dark .p-blocktitle{color:#fbf4e6;border-left-color:#d6b57b;margin-top:18px}
+.plenum-card.dark .p-blocktitle em{color:#cdb79f}
+.plenum-card.dark .six-chip{background:rgba(255,255,255,.07);border-color:rgba(214,189,138,.25);color:#ecd9bd}
+.plenum-card.dark .subs-list li{border-bottom-color:rgba(214,189,138,.2);color:#d9c5ae}
+.plenum-card.dark .subs-list li:last-child{border-bottom:0}
+.plenum-card.dark .subs-list b{color:#f6ead8}
+.plenum-card.dark .subs-list span{color:#cdb79f}
+.plenum-card.dark .subs-list .n{background:#d6b57b;color:#3d0a0f}
+.home-note a,.foot-note a,.self-note a{color:var(--red);text-decoration:underline;text-underline-offset:2px}
+.empty p{margin:0 0 2px}
+.self-expl b{color:var(--red)}
+
+/* learning log & resume */
+.resume-card{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:16px 0 6px;padding:16px 20px;border:1px solid rgba(140,30,38,.16);background:linear-gradient(135deg,#fffdf8,#fbf4e7);border-radius:14px;box-shadow:0 8px 22px rgba(90,16,22,.05)}
+.resume-copy{display:flex;flex-direction:column;gap:4px;min-width:0}
+.resume-kicker{font-family:var(--num);font-size:10px;letter-spacing:.16em;color:var(--red);text-transform:uppercase}
+.resume-copy b{font-size:15px;color:var(--ink);line-height:1.5}
+.resume-copy span{font-size:11.5px;color:var(--muted);line-height:1.65}
+.resume-card .btn{flex:none;white-space:nowrap}
+@media(max-width:720px){.resume-card{flex-direction:column;align-items:flex-start;padding:14px 15px;gap:10px}.resume-card .btn{width:100%}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#home" data-go="home" aria-label="毛概期末速刷 首页">
+      <span class="brand-seal">毛</span>
+      <span class="brand-text"><b>毛概·期末速刷</b><span>2026 秋 · 王亚群</span></span>
+    </a>
+    <nav class="tabs" aria-label="主导航">
+      <button class="tab active" type="button" data-view="home">首页</button>
+      <button class="tab" type="button" data-view="subj">主观题 <em>15</em></button>
+      <button class="tab" type="button" data-view="obj">客观题 <em>175</em></button>
+      <button class="tab" type="button" data-view="plenum">五中全会</button>
+    </nav>
+    <span class="head-note">离线可用 · 进度自动保存</span>
+  </div>
+</header>
+<main>
+  <section class="view active" id="view-home">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="eyebrow">2026 Autumn · Final Review</div>
+          <h1>先记骨架，<br><span class="soft">再刷原题。</span></h1>
+          <p class="lead">15 道主观题只留<b>题目、考场答案、大白话记忆</b>；175 道客观题配一句<b>说人话的解释</b>。网页里可以刷题、判分、自动收错题，主观题可以遮住答案背。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" id="heroMain" data-resume="1">开始刷客观题 <span>→</span></button>
+            <button class="btn btn-ghost" type="button" data-go="subj">先去背主观题</button>
+          </div>
+          <div class="hero-meta"><span><i></i>15 主观题</span><span><i></i>175 客观题</span><span><i></i>9 道老师点名</span><span><i></i>离线可用</span></div>
+        </div>
+        <aside class="ticket" aria-label="考情速览">
+          <div class="ticket-top"><span>Final Exam · 2026</span><span class="ticket-badge">老师课堂口径</span></div>
+          <h2>期末卷面 100 分</h2>
+          <div class="sub">厦门大学 · 2026 年秋季学期 · 课程 112460</div>
+          <div class="ticket-bar"><span class="obj"></span><span class="subj"></span></div>
+          <div class="ticket-legend"><span>客观 30</span><span>主观 70</span></div>
+          <div class="ticket-rows">
+            <div class="trow"><div class="n">30</div><div><b>客观题 · 15 题</b><span>单选 10 + 多选 5；几乎全从 175 题库随机抽。1–2 题可能来自二十届五中全会。</span></div></div>
+            <div class="trow"><div class="n">70</div><div><b>主观题 · 6–8 题</b><span>从 15 道思考题里抽约一半；七章每章 2 题、第 2 章 3 题；可能含材料题。</span></div></div>
+            <div class="trow"><div class="n">14</div><div><b>14:00 开考，不是 14:30</b><span>A / B 卷，多数 A 卷；拿到卷子先核对卷头。</span></div></div>
+          </div>
+          <div class="ticket-quote">“答案的要点，都在书上。”<small>—— 老师课堂原话 · 2026-12-24</small></div>
+        </aside>
+      </div>
+      <div class="resume-card" id="resumeCard"></div>
+      <div class="snapshot" id="homeSnapshot"></div>
+      <div class="sec-head"><div><div class="sec-kicker">EXAM BRIEF</div><h2>先看清规则，再决定背什么</h2></div><div class="sec-note">依据 2026-12-24 老师课堂录音与平台练习卷。不是官方考纲，题型分值以现场试卷为准。</div></div>
+      <div class="fact-grid">
+        <div class="fact-card"><div class="num">30</div><h3>客观题只刷 175 题库</h3><p>平台练习卷“毛概客观题汇总【期末复习】”175 题：119 单选 + 56 多选。练习模式，不计总成绩；答案与通俗解释已全部抽出。</p></div>
+        <div class="fact-card"><div class="num">15</div><h3>主观题就是 15 道思考题</h3><p>七章共 15 题，老师每章删了 1 题。每章两题（第 2 章三题）里“应该都会考一道”；导论、第五章不考主观但考客观。</p></div>
+        <div class="fact-card"><div class="num">★</div><h3>先做 9 道点名题</h3><p>1-2 历史地位、2-2 农村包围城市、2-3 三大法宝、4-1 理论成果、6-1 首要问题、7-1 核心观点、7-3 历史地位、8-1 科学内涵、8-3 历史地位。</p></div>
+      </div>
+      <div class="sec-head"><div><div class="sec-kicker">PRIORITY</div><h2>九道点名题，先背这一排</h2></div><div class="sec-note">点任意一题，直接跳到题目原文与答案。</div></div>
+      <div class="star-grid" id="starGrid"></div>
+      <div class="sec-head"><div><div class="sec-kicker">LAST 72 HOURS</div><h2>如果只剩三天</h2></div><div class="sec-note">按自己的记忆速度调整，不是老师划重点。</div></div>
+      <div class="plan-grid">
+        <div class="plan-card"><div class="day">DAY 01</div><h3>主观题打底</h3><p>先背 ★ 9 题：看题目原文，自己列 3–5 个关键词，再对照“大白话记忆”和答案。2-3 三大法宝的相互关系、6-1 的五句话三层优先。</p></div>
+        <div class="plan-card"><div class="day">DAY 02</div><h3>把其余 6 题过一遍</h3><p>7-3、8-3 记两层；8-1 四句话落到小点；4-2 的六条教训用“六个必须”记。晚上把 15 题骨架默一遍。</p></div>
+        <div class="plan-card"><div class="day">DAY 03</div><h3>客观题 + 专项</h3><p>顺序刷 175 题，错题回看解释；五中全会只看一页：八个部分、党性“1/1/6/5”。睡前过附录 60 秒。</p></div>
+      </div>
+      <div class="quote-block"><div class="qmark">“</div><div><p>不要拿上一届的答案，也不要问 AI；所有答案的要点，都在书上。</p><small>—— 老师课堂原话 · 2026-12-24 · 按要点给分，分点、工整、不留空</small></div></div>
+      <div class="home-note"><b>使用边界：</b>主观题答案按 2023 版教材与老师课堂口径整理，不是老师给出的标准答案；客观题答案来自平台练习卷交卷后的官方 review。本网页离线可用，只在本机保存进度。</div>
+    </div>
+  </section>
+
+  <section class="view" id="view-subj">
+    <div class="wrap">
+      <div class="view-head">
+        <div class="eyebrow">PART ONE / 主观题</div>
+        <h1>十五道主观题，<span class="soft">只留三样</span></h1>
+        <p class="lead">题目原文 · 考场答案 · 大白话记忆。先遮住答案自己说一遍，再展开对照；点“标记背会”记录进度，背题模式可以逐题自测。</p>
+        <div class="meta">按章节排序 · 教材页码为 2023 版印刷页 · 答案按老师课堂口径整理，非官方标准答案</div>
+      </div>
+      <div class="subj-toolbar">
+        <div class="chip-row">
+          <button class="chip active" type="button" data-subj-filter="all">全部 <b data-subj-count="all">15</b></button>
+          <button class="chip" type="button" data-subj-filter="star">★ 老师点名 <b data-subj-count="star">9</b></button>
+          <button class="chip" type="button" data-subj-filter="unmastered">未背会 <b data-subj-count="unmastered">15</b></button>
+          <button class="chip" type="button" data-subj-filter="mastered">已背会 <b data-subj-count="mastered">0</b></button>
+        </div>
+        <input class="search" id="subjSearch" type="search" placeholder="搜题号 / 标题 / 关键词" aria-label="搜索主观题">
+        <button class="btn btn-primary btn-sm btn-rec" type="button" data-subj-recite="1">背题模式</button>
+        <div class="subj-progress"><span id="subjProgressText">背会 0 / 15</span><span class="bar"><i id="subjProgressBar" style="width:0%"></i></span></div>
+      </div>
+      <div id="subjStage"></div>
+    </div>
+  </section>
+
+  <section class="view" id="view-obj">
+    <div class="wrap">
+      <div class="view-head">
+        <div class="eyebrow">PART TWO / 客观题</div>
+        <h1>一百七十五道，<span class="soft">刷到条件反射</span></h1>
+        <p class="lead">单选 119 + 多选 56。每题配一句说人话的解释；答错的题自动进错题本。顺序、随机、错题本、模拟卷四种刷法。</p>
+        <div class="meta">答案来自平台练习卷官方 review · 选项字母按原卷排序 A–E · 平台每次打乱顺序，考试以选项内容为准</div>
+      </div>
+      <div id="objApp"></div>
+    </div>
+  </section>
+
+  <section class="view" id="view-plenum">
+    <div class="wrap">
+      <div class="view-head">
+        <div class="eyebrow">PART THREE / 时政专项</div>
+        <h1>二十届五中全会，<span class="soft">只看这一页</span></h1>
+        <p class="lead">老师原话：客观题可能 1–2 道不来自 175 题库，考本年度最新会议精神。范围是《决定》；重点看全文，尤其是“增强共产党人的党性”。</p>
+        <div class="meta">《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》 · 2026-10-29 通过 · 11-01 发布 · 8 个部分</div>
+      </div>
+      <div id="plenumApp"></div>
+      <div class="home-note">原文链接：<a href="https://www.idcpc.gov.cn/ztwy/tbtj/wzqh/zywj/202611/t20261113_170724.html" target="_blank" rel="noreferrer">《决定》全文</a> · <a href="https://www.idcpc.gov.cn/ztwy/tbtj/wzqh/" target="_blank" rel="noreferrer">学习平台专题</a> · <a href="https://www.qstheory.cn/20261031/e004c6be752c4842a530f7a0fe5349a5/c.html" target="_blank" rel="noreferrer">求是网解读</a>（离线时这些链接需要联网）</div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-note"><b>毛概·期末速刷</b> · 2026 秋 · 课程 112460 / 王亚群<br>主观题据 2023 版教材与老师 2026-12-24 课堂录音整理；客观题据平台 exam 47904 交卷后官方 review；五中全会据《决定》原文。仅供个人期末复习，以教材与老师最新通知为准。</div>
+    <div class="foot-actions">
+      <button class="linkbtn" type="button" data-reset="1">清空本机进度</button>
+      <a class="linkbtn" href="#home" data-go="home">回到首页</a>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>window.__MAOGAI_DATA__={"meta":{"title":"毛概·期末速刷","teacher":"王亚群","course":"112460","year":"2026 秋","built":"2026-12-24"},"subj":[{"id":"1-1","chapter":1,"chName":"第一章 毛泽东思想及其历史地位","title":"毛泽东思想的主要内容和活的灵魂","short":"主要内容和活的灵魂","pages":"p.20-31","star":false,"q":"如何把握毛泽东思想的主要内容和活的灵魂？","qHtml":"<p>如何把握毛泽东思想的主要内容和活的灵魂？<\/p>","aHtml":"<p>把握毛泽东思想，既要把握其主要内容，又要把握贯穿其中的活的灵魂。<\/p><p><span class=\"ans-h\">一、主要内容。<\/span> 第一，新民主主义革命理论。指出帝国主义、封建主义、官僚资本主义是三座大山，提出无产阶级领导的、人民大众的、反对帝国主义、封建主义和官僚资本主义的革命总路线，开辟农村包围城市、武装夺取政权的道路，总结统一战线、武装斗争、党的建设三大法宝。第二，社会主义革命和社会主义建设理论。提出过渡时期总路线，实行社会主义工业化与社会主义改造同时并举，对资本主义工商业采取和平赎买；提出人民民主专政理论，论述社会主义社会基本矛盾和两类不同性质的矛盾，提出走中国工业化道路。第三，革命军队建设和军事战略的理论。解决以农民为主要成分的军队如何建成新型人民军队的问题，坚持党对军队的绝对领导，规定全心全意为人民服务是唯一宗旨，提出三大纪律八项注意和十大军事原则。第四，政策和策略的理论。指出政策和策略是党的生命，提出战略上藐视敌人、战术上重视敌人，利用矛盾、争取多数、反对少数、各个击破。第五，思想政治工作和文化工作的理论。提出思想政治工作是生命线，发展民族的、科学的、大众的文化，实行“百花齐放、百家争鸣”，坚持古为今用、洋为中用、推陈出新，知识分子同工农相结合、走又红又专道路。第六，党的建设理论。着重从思想上建党，党员要在思想上入党；概括理论联系实际、密切联系群众、批评和自我批评三大优良作风；提出“惩前毖后、治病救人”的整风方针和“两个务必”。<\/p><p><span class=\"ans-h\">二、活的灵魂。<\/span> 第一，实事求是，一切从实际出发，理论联系实际，在实践中检验真理和发展真理，是毛泽东思想的基本点、精髓和党的思想路线。第二，群众路线，一切为了群众，一切依靠群众，从群众中来，到群众中去，把党的正确主张变为群众的自觉行动，是党的根本工作路线和生命线。第三，独立自主，坚持独立思考、走自己的路，维护民族独立、捍卫国家主权，把立足点放在依靠自己力量的基础上，同时积极争取外援。<\/p><p><span class=\"ans-h\">三、二者关系。<\/span> 活的灵魂是贯穿于毛泽东思想各个组成部分的立场、观点和方法，最能体现其理论本质特点。<\/p>","memHtml":"<p>把毛泽东思想想成六间屋：革命、建设、军队、策略、文化、党建，每间屋都得有名字；再记住三把总钥匙：实事求是（从实际出发）、群众路线（一切为了群众、依靠群众）、独立自主（自己的路自己走）。六间屋是“写了什么”，三把钥匙是“怎么想、怎么做”，答题先说六方面，最后落到三个灵魂。<\/p>","plain":"毛泽东思想的主要内容和活的灵魂 如何把握毛泽东思想的主要内容和活的灵魂？ 把握毛泽东思想，既要把握其主要内容，又要把握贯穿其中的活的灵魂。\n\n**一、主要内容。** 第一，新民主主义革命理论。指出帝国主义、封建主义、官僚资本主义是三座大山，提出无产阶级领导的、人民大众的、反对帝国主义、封建主义和官僚资本主义的革命总路线，开辟农村包围城市、武装夺取政权的道路，总结统一战线、武装斗争、党的建设三大法宝。第二，社会主义革命和社会主义建设理论。提出过渡时期总路线，实行社会主义工业化与社会主义改造同时并举，对资本主义工商业采取和平赎买；提出人民民主专政理论，论述社会主义社会基本矛盾和两类不同性质的矛盾，提出走中国工业化道路。第三，革命军队建设和军事战略的理论。解决以农民为主要成分的军队如何建成新型人民军队的问题，坚持党对军队的绝对领导，规定全心全意为人民服务是唯一宗旨，提出三大纪律八项注意和十大军事原则。第四，政策和策略的理论。指出政策和策略是党的生命，提出战略上藐视敌人、战术上重视敌人，利用矛盾、争取多数、反对少数、各个击破。第五，思想政治工作和文化工作的理论。提出思想政治工作是生命线，发展民族的、科学的、大众的文化，实行“百花齐放、百家争鸣”，坚持古为今用、洋为中用、推陈出新，知识分子同工农相结合、走又红又专道路。第六，党的建设理论。着重从思想上建党，党员要在思想上入党；概括理论联系实际、密切联系群众、批评和自我批评三大优良作风；提出“惩前毖后、治病救人”的整风方针和“两个务必”。\n\n**二、活的灵魂。** 第一，实事求是，一切从实际出发，理论联系实际，在实践中检验真理和发展真理，是毛泽东思想的基本点、精髓和党的思想路线。第二，群众路线，一切为了群众，一切依靠群众，从群众中来，到群众中去，把党的正确主张变为群众的自觉行动，是党的根本工作路线和生命线。第三，独立自主，坚持独立思考、走自己的路，维护民族独立、捍卫国家主权，把立足点放在依靠自己力量的基础上，同时积极争取外援。\n\n**三、二者关系。** 活的灵魂是贯穿于毛泽东思想各个组成部分的立场、观点和方法，最能体现其理论本质特点。 把毛泽东思想想成六间屋：革命、建设、军队、策略、文化、党建，每间屋都得有名字；再记住三把总钥匙：实事求是（从实际出发）、群众路线（一切为了群众、依靠群众）、独立自主（自己的路自己走）。六间屋是“写了什么”，三把钥匙是“怎么想、怎么做”，答题先说六方面，最后落到三个灵魂。"},{"id":"1-2","chapter":1,"chName":"第一章 毛泽东思想及其历史地位","title":"毛泽东思想的历史地位","short":"历史地位","pages":"p.32-36","star":true,"q":"如何科学认识毛泽东思想的历史地位？","qHtml":"<p>如何科学认识毛泽东思想的历史地位？<\/p>","aHtml":"<p>毛泽东思想的历史地位，要从三个方面把握，并正确评价毛泽东和毛泽东思想。<\/p><p><span class=\"ans-h\">一、马克思主义中国化时代化的第一个重大理论成果。<\/span> 毛泽东思想是马克思主义中国化时代化第一次历史性飞跃的理论成果。它在新民主主义革命、社会主义革命和建设、军队和国防建设、政策和策略、文化工作、外交和党的建设等方面，以独创性理论丰富和发展了马克思列宁主义。贯穿其中的立场、观点和方法最能体现理论本质特点；为中国特色社会主义理论体系的形成奠定了理论基础。<\/p><p><span class=\"ans-h\">二、中国革命和建设的科学指南。<\/span> 毛泽东思想是被实践证明了的关于中国革命和建设的正确的理论原则和经验总结。在毛泽东思想指引下，党领导人民建立新中国、确立社会主义基本制度，并对社会主义建设道路艰辛探索，为开创中国特色社会主义提供了宝贵经验、理论准备、物质基础。其关于社会主义社会矛盾、调动积极因素、工业化道路、执政党建设等思想仍有重要指导意义。<\/p><p><span class=\"ans-h\">三、中国共产党和中国人民宝贵的精神财富。<\/span> “毛泽东思想永远是我们全党、全军、全国各族人民的最宝贵的精神财富。”毛泽东追求和倡导的远大理想、实事求是的思想路线、全心全意为人民服务的根本宗旨、自力更生艰苦奋斗的革命精神，依然是中国人民不断奋进的强大精神动力。<\/p><p><span class=\"ans-h\">四、科学评价毛泽东和毛泽东思想。<\/span> 曾有两种错误倾向：一种是全盘肯定毛泽东的一切决策、指示；另一种是借口毛泽东晚年犯了严重错误，全面否定毛泽东的历史地位和毛泽东思想的科学价值。1981年党的十一届六中全会通过的《中国共产党中央委员会关于建国以来党的若干历史问题的决议》，作出科学、实事求是的评价：毛泽东是伟大的马克思主义者，伟大的无产阶级革命家、战略家和理论家；为党和人民建立了不可磨灭的功勋；“毛泽东的功绩是第一位的，错误是第二位的。他的错误是一个伟大的革命家、一个伟大的马克思主义者所犯的错误。”要把毛泽东晚年的错误同经过长期历史检验形成科学理论的毛泽东思想区别开来；评价历史人物要放在其所处时代和社会历史条件下去分析，不能苛求前人。<\/p><p><span class=\"ans-h\">结论。<\/span> 毛泽东思想是党必须长期坚持的指导思想。<\/p>","memHtml":"<p>历史地位记三顶帽子：第一个理论成果、革命和建设科学指南、宝贵精神财富；评价毛泽东像看一座山：功劳是主峰，错误是山坡。1981年决议定调——功绩第一、错误第二。别把毛泽东晚年错误和毛泽东思想混为一谈，也不能全盘否定。答题最后落到：要完整准确理解，在新的实践中坚持和发展。<\/p>","plain":"毛泽东思想的历史地位 如何科学认识毛泽东思想的历史地位？ 毛泽东思想的历史地位，要从三个方面把握，并正确评价毛泽东和毛泽东思想。\n\n**一、马克思主义中国化时代化的第一个重大理论成果。** 毛泽东思想是马克思主义中国化时代化第一次历史性飞跃的理论成果。它在新民主主义革命、社会主义革命和建设、军队和国防建设、政策和策略、文化工作、外交和党的建设等方面，以独创性理论丰富和发展了马克思列宁主义。贯穿其中的立场、观点和方法最能体现理论本质特点；为中国特色社会主义理论体系的形成奠定了理论基础。\n\n**二、中国革命和建设的科学指南。** 毛泽东思想是被实践证明了的关于中国革命和建设的正确的理论原则和经验总结。在毛泽东思想指引下，党领导人民建立新中国、确立社会主义基本制度，并对社会主义建设道路艰辛探索，为开创中国特色社会主义提供了宝贵经验、理论准备、物质基础。其关于社会主义社会矛盾、调动积极因素、工业化道路、执政党建设等思想仍有重要指导意义。\n\n**三、中国共产党和中国人民宝贵的精神财富。** “毛泽东思想永远是我们全党、全军、全国各族人民的最宝贵的精神财富。”毛泽东追求和倡导的远大理想、实事求是的思想路线、全心全意为人民服务的根本宗旨、自力更生艰苦奋斗的革命精神，依然是中国人民不断奋进的强大精神动力。\n\n**四、科学评价毛泽东和毛泽东思想。** 曾有两种错误倾向：一种是全盘肯定毛泽东的一切决策、指示；另一种是借口毛泽东晚年犯了严重错误，全面否定毛泽东的历史地位和毛泽东思想的科学价值。1981年党的十一届六中全会通过的《中国共产党中央委员会关于建国以来党的若干历史问题的决议》，作出科学、实事求是的评价：毛泽东是伟大的马克思主义者，伟大的无产阶级革命家、战略家和理论家；为党和人民建立了不可磨灭的功勋；“毛泽东的功绩是第一位的，错误是第二位的。他的错误是一个伟大的革命家、一个伟大的马克思主义者所犯的错误。”要把毛泽东晚年的错误同经过长期历史检验形成科学理论的毛泽东思想区别开来；评价历史人物要放在其所处时代和社会历史条件下去分析，不能苛求前人。\n\n**结论。** 毛泽东思想是党必须长期坚持的指导思想。 历史地位记三顶帽子：第一个理论成果、革命和建设科学指南、宝贵精神财富；评价毛泽东像看一座山：功劳是主峰，错误是山坡。1981年决议定调——功绩第一、错误第二。别把毛泽东晚年错误和毛泽东思想混为一谈，也不能全盘否定。答题最后落到：要完整准确理解，在新的实践中坚持和发展。"},{"id":"2-1","chapter":2,"chName":"第二章 新民主主义革命理论","title":"新民主主义革命的总路线","short":"新民主主义革命总路线","pages":"p.45-51","star":false,"q":"什么是新民主主义革命的总路线？","qHtml":"<p>什么是新民主主义革命的总路线？<\/p>","aHtml":"<p>新民主主义革命总路线是党在长期革命实践中形成的。1939年毛泽东在《中国革命和中国共产党》中首次提出“新民主主义的革命”概念；1948年在《在晋绥干部会议上的讲话》中完整概括为：“无产阶级领导的，人民大众的，反对帝国主义、封建主义和官僚资本主义的革命。”<\/p><p><span class=\"ans-h\">一、对象：帝国主义、封建主义、官僚资本主义。<\/span> 近代中国半殖民地半封建社会的主要矛盾决定，中国革命的主要对象是帝国主义、封建主义、官僚资本主义这三座大山。帝国主义是首要革命对象，是中国人民最大的压迫，也是封建主义、官僚资本主义的总根源；封建地主阶级是帝国主义统治中国的社会基础，是经济现代化和政治民主化的主要直接障碍；官僚资本主义是买办的、封建的国家垄断资本主义。革命阶段不同，主要对象也有所不同。<\/p><p><span class=\"ans-h\">二、动力：无产阶级、农民阶级、城市小资产阶级和民族资产阶级。<\/span> 无产阶级是最基本的动力；农民是主力军，农民问题是中国革命的基本问题，新民主主义革命实质上是党领导下的农民革命；城市小资产阶级是可靠的同盟者；民族资产阶级有革命性和动摇性两面性，是革命动力之一，必须又联合又斗争。<\/p><p><span class=\"ans-h\">三、领导力量：无产阶级及其政党——中国共产党。<\/span> 无产阶级领导权是中国革命的中心问题，也是新民主主义革命理论的核心问题。区别新旧民主主义革命的根本标志，是领导权掌握在无产阶级手中还是资产阶级手中。中国无产阶级受三重压迫、最坚决彻底，集中便于组织团结，与农民有天然联系、便于建立工农联盟。实现领导权，必须建立以工农联盟为基础的广泛统一战线，坚持独立自主、又联合又斗争，建立人民革命武装，加强党的建设。<\/p><p><span class=\"ans-h\">四、性质和前途：资产阶级民主主义革命，前途是社会主义。<\/span> 新民主主义革命性质上仍是资产阶级民主主义革命，不是无产阶级社会主义革命。它同旧民主主义革命不同：属于世界无产阶级社会主义革命时代，由无产阶级及其先锋队领导，以马克思列宁主义为指导，前途是社会主义。二者性质不同但紧密联系：新民主主义革命是社会主义革命的必要准备，社会主义革命是它的必然趋势，中间不容横插一个资产阶级专政。<\/p>","memHtml":"<p>总路线就是回答五个问题：打谁（三座大山）、靠谁（无产阶级、农民、城市小资产阶级、民族资产阶级）、谁领头（无产阶级和党）、什么性质（资产阶级民主革命）、往哪走（社会主义）。记一句：无产阶级领导的、人民大众的、反帝反封建反官僚资本主义的革命。领导权是中心和核心，别忘写。<\/p>","plain":"新民主主义革命的总路线 什么是新民主主义革命的总路线？ 新民主主义革命总路线是党在长期革命实践中形成的。1939年毛泽东在《中国革命和中国共产党》中首次提出“新民主主义的革命”概念；1948年在《在晋绥干部会议上的讲话》中完整概括为：“无产阶级领导的，人民大众的，反对帝国主义、封建主义和官僚资本主义的革命。”\n\n**一、对象：帝国主义、封建主义、官僚资本主义。** 近代中国半殖民地半封建社会的主要矛盾决定，中国革命的主要对象是帝国主义、封建主义、官僚资本主义这三座大山。帝国主义是首要革命对象，是中国人民最大的压迫，也是封建主义、官僚资本主义的总根源；封建地主阶级是帝国主义统治中国的社会基础，是经济现代化和政治民主化的主要直接障碍；官僚资本主义是买办的、封建的国家垄断资本主义。革命阶段不同，主要对象也有所不同。\n\n**二、动力：无产阶级、农民阶级、城市小资产阶级和民族资产阶级。** 无产阶级是最基本的动力；农民是主力军，农民问题是中国革命的基本问题，新民主主义革命实质上是党领导下的农民革命；城市小资产阶级是可靠的同盟者；民族资产阶级有革命性和动摇性两面性，是革命动力之一，必须又联合又斗争。\n\n**三、领导力量：无产阶级及其政党——中国共产党。** 无产阶级领导权是中国革命的中心问题，也是新民主主义革命理论的核心问题。区别新旧民主主义革命的根本标志，是领导权掌握在无产阶级手中还是资产阶级手中。中国无产阶级受三重压迫、最坚决彻底，集中便于组织团结，与农民有天然联系、便于建立工农联盟。实现领导权，必须建立以工农联盟为基础的广泛统一战线，坚持独立自主、又联合又斗争，建立人民革命武装，加强党的建设。\n\n**四、性质和前途：资产阶级民主主义革命，前途是社会主义。** 新民主主义革命性质上仍是资产阶级民主主义革命，不是无产阶级社会主义革命。它同旧民主主义革命不同：属于世界无产阶级社会主义革命时代，由无产阶级及其先锋队领导，以马克思列宁主义为指导，前途是社会主义。二者性质不同但紧密联系：新民主主义革命是社会主义革命的必要准备，社会主义革命是它的必然趋势，中间不容横插一个资产阶级专政。 总路线就是回答五个问题：打谁（三座大山）、靠谁（无产阶级、农民、城市小资产阶级、民族资产阶级）、谁领头（无产阶级和党）、什么性质（资产阶级民主革命）、往哪走（社会主义）。记一句：无产阶级领导的、人民大众的、反帝反封建反官僚资本主义的革命。领导权是中心和核心，别忘写。"},{"id":"2-2","chapter":2,"chName":"第二章 新民主主义革命理论","title":"中国革命道路的必要性与重大意义","short":"农村包围城市道路","pages":"p.56-59","star":true,"q":"如何认识中国革命走农村包围城市、武装夺取政权道路的必要性及重大意义？","qHtml":"<p>如何认识中国革命走农村包围城市、武装夺取政权道路的必要性及重大意义？<\/p>","aHtml":"<p>农村包围城市、武装夺取政权的道路，是党把马克思列宁主义基本原理同中国革命实际相结合开辟的。1927年大革命失败后，党的工作重心由城市转向农村，毛泽东率部上井冈山，提出“工农武装割据”思想；1938年党的六届六中全会确立了先占乡村、后取城市的道路。<\/p><p><span class=\"ans-h\">一、必要性：由中国所处的时代特点和具体国情决定。<\/span> 一方面，中国是半殖民地半封建国家，内无民主制度而受封建主义压迫，外无民族独立而受帝国主义压迫，无产阶级不可能像在资本主义国家那样先在城市长期合法斗争、再组织武装起义，因此主要斗争形式只能是武装斗争，主要组织形式必然是军队。另一方面，中国是农业大国，农民占全国人口绝大多数，是无产阶级可靠的同盟军和革命主力军，党必须深入农村，从解决农民土地问题入手，组织、发动武装农民，建立农村革命根据地，为夺取全国政权奠定基础。<\/p><p><span class=\"ans-h\">二、可能性：红色政权能够存在和发展的条件。<\/span> 第一，中国是多个帝国主义间接统治的经济落后的半殖民地国家，政治经济发展极端不平衡，四分五裂、军阀割据，反动统治存在薄弱环节，为红色政权提供了缝隙和可能。第二，广大农村深受多重压迫和剥削，农民革命愿望强烈，又经历过大革命洗礼，群众基础好。第三，全国革命形势继续向前发展。以上三条是客观条件。第四，相当力量正式红军的存在。第五，党的领导有力量及其政策不错误。后两条是主观条件。<\/p><p><span class=\"ans-h\">三、基本内容：工农武装割据。<\/span> 土地革命是基本内容；武装斗争是主要形式，是农村根据地建设和土地革命的强有力保证；农村革命根据地是战略阵地，是武装斗争和土地革命的依托。三者有机结合，就是“工农武装割据”。<\/p><p><span class=\"ans-h\">四、重大意义。<\/span> 这一道路不是照抄俄国十月革命经验，而是从中国实际出发开辟的；是运用马克思主义立场观点方法分析解决中国革命具体问题的光辉典范，反映了半殖民地半封建社会民主革命的客观规律，独创性地发展马克思列宁主义，对推进马克思主义中国化时代化具有重要方法论意义，指引中国革命取得伟大胜利。<\/p>","memHtml":"<p>这条道路是被逼出来的：城市里没民主、没合法斗争，只好上山；中国农民多，那就从农村干起。五条可能性记成“三客观、两主观”：地盘乱、群众好、形势涨；有红军、党正确。最后落到“土地是内容、武装是形式、根据地是依托”。答题开头别忘了井冈山和六届六中全会。<\/p>","plain":"中国革命道路的必要性与重大意义 如何认识中国革命走农村包围城市、武装夺取政权道路的必要性及重大意义？ 农村包围城市、武装夺取政权的道路，是党把马克思列宁主义基本原理同中国革命实际相结合开辟的。1927年大革命失败后，党的工作重心由城市转向农村，毛泽东率部上井冈山，提出“工农武装割据”思想；1938年党的六届六中全会确立了先占乡村、后取城市的道路。\n\n**一、必要性：由中国所处的时代特点和具体国情决定。** 一方面，中国是半殖民地半封建国家，内无民主制度而受封建主义压迫，外无民族独立而受帝国主义压迫，无产阶级不可能像在资本主义国家那样先在城市长期合法斗争、再组织武装起义，因此主要斗争形式只能是武装斗争，主要组织形式必然是军队。另一方面，中国是农业大国，农民占全国人口绝大多数，是无产阶级可靠的同盟军和革命主力军，党必须深入农村，从解决农民土地问题入手，组织、发动武装农民，建立农村革命根据地，为夺取全国政权奠定基础。\n\n**二、可能性：红色政权能够存在和发展的条件。** 第一，中国是多个帝国主义间接统治的经济落后的半殖民地国家，政治经济发展极端不平衡，四分五裂、军阀割据，反动统治存在薄弱环节，为红色政权提供了缝隙和可能。第二，广大农村深受多重压迫和剥削，农民革命愿望强烈，又经历过大革命洗礼，群众基础好。第三，全国革命形势继续向前发展。以上三条是客观条件。第四，相当力量正式红军的存在。第五，党的领导有力量及其政策不错误。后两条是主观条件。\n\n**三、基本内容：工农武装割据。** 土地革命是基本内容；武装斗争是主要形式，是农村根据地建设和土地革命的强有力保证；农村革命根据地是战略阵地，是武装斗争和土地革命的依托。三者有机结合，就是“工农武装割据”。\n\n**四、重大意义。** 这一道路不是照抄俄国十月革命经验，而是从中国实际出发开辟的；是运用马克思主义立场观点方法分析解决中国革命具体问题的光辉典范，反映了半殖民地半封建社会民主革命的客观规律，独创性地发展马克思列宁主义，对推进马克思主义中国化时代化具有重要方法论意义，指引中国革命取得伟大胜利。 这条道路是被逼出来的：城市里没民主、没合法斗争，只好上山；中国农民多，那就从农村干起。五条可能性记成“三客观、两主观”：地盘乱、群众好、形势涨；有红军、党正确。最后落到“土地是内容、武装是形式、根据地是依托”。答题开头别忘了井冈山和六届六中全会。"},{"id":"2-3","chapter":2,"chName":"第二章 新民主主义革命理论","title":"新民主主义革命的三大法宝","short":"三大法宝","pages":"p.59-65","star":true,"q":"如何理解新民主主义革命的三大法宝及其相互关系？","qHtml":"<p>如何理解新民主主义革命的三大法宝及其相互关系？<\/p>","aHtml":"<p>1939年，毛泽东在《〈共产党人〉发刊词》中总结两次胜利、两次失败的经验教训，提出统一战线、武装斗争、党的建设是战胜敌人的三个主要法宝，并指出：“正确地理解了这三个问题及其相互关系，就等于正确地领导了全部中国革命。”<\/p><p><span class=\"ans-h\">一、统一战线。<\/span> 它由半殖民地半封建中国“两头小中间大”的阶级状况，以及革命的长期性、残酷性、发展不平衡性决定；诸多矛盾交织，近代最大压迫是民族压迫，民族资产阶级能参加一定时期革命，受别的帝国主义支持的官僚资产阶级集团也可能参加。统一战线有两个联盟：工农联盟是基本的主要联盟，是统一战线的基础；工人阶级同非劳动人民的联盟，主要是同民族资产阶级的联盟，是非基本、辅助性但不可缺少的联盟。主要经验是：巩固工农联盟；对民族资产阶级既联合又斗争；发展进步势力、争取中间势力、孤立顽固势力；坚持党在政治上、组织上和思想上的独立自主。<\/p><p><span class=\"ans-h\">二、武装斗争。<\/span> 武装斗争是中国革命的特点和优点之一。中国没有议会民主和合法罢工权，只能以武装的革命反对武装的反革命。毛泽东指出：“在中国，离开了武装斗争，就没有无产阶级的地位，就没有人民的地位，就没有共产党的地位，就没有革命的胜利。”人民军队是执行革命政治任务的武装集团。建设人民军队必须坚持党对军队绝对领导，坚持全心全意为人民服务唯一宗旨，实行官兵一致、军民一致、瓦解敌军和优待俘虏，采取正确战略战术原则。<\/p><p><span class=\"ans-h\">三、党的建设。<\/span> 党内农民和小资产阶级出身党员占多数，无产阶级思想与非无产阶级思想的矛盾成为主要矛盾。主要经验：思想建设始终放在首位；组织建设根本是民主集中制；形成理论联系实际、密切联系群众、批评和自我批评三大优良作风；联系党的政治路线加强党的建设。<\/p><p><span class=\"ans-h\">四、三者的相互关系。<\/span> 统一战线和武装斗争是中国革命的两个基本特点、战胜敌人的两个基本武器：统一战线是实行武装斗争的统一战线；武装斗争是统一战线的中心支柱；党的组织是掌握这两个武器以实行对敌冲锋陷阵的英勇战士。三大法宝揭示了中国革命发展的客观规律，指导党领导人民取得新民主主义革命胜利，建立新中国。<\/p>","memHtml":"<p>三大法宝像打胜仗的三件家伙：统一战线（拉人）、武装斗争（拿枪）、党的建设（带队的自己得硬）。关系记：统战是拿枪的统战，武装是统战的支柱，党是拿枪冲在最前面的战士。两个联盟里工农联盟是地基，民族资产阶级是辅助但少不了。答题时每个法宝都要各写一段。<\/p>","plain":"新民主主义革命的三大法宝 如何理解新民主主义革命的三大法宝及其相互关系？ 1939年，毛泽东在《〈共产党人〉发刊词》中总结两次胜利、两次失败的经验教训，提出统一战线、武装斗争、党的建设是战胜敌人的三个主要法宝，并指出：“正确地理解了这三个问题及其相互关系，就等于正确地领导了全部中国革命。”\n\n**一、统一战线。** 它由半殖民地半封建中国“两头小中间大”的阶级状况，以及革命的长期性、残酷性、发展不平衡性决定；诸多矛盾交织，近代最大压迫是民族压迫，民族资产阶级能参加一定时期革命，受别的帝国主义支持的官僚资产阶级集团也可能参加。统一战线有两个联盟：工农联盟是基本的主要联盟，是统一战线的基础；工人阶级同非劳动人民的联盟，主要是同民族资产阶级的联盟，是非基本、辅助性但不可缺少的联盟。主要经验是：巩固工农联盟；对民族资产阶级既联合又斗争；发展进步势力、争取中间势力、孤立顽固势力；坚持党在政治上、组织上和思想上的独立自主。\n\n**二、武装斗争。** 武装斗争是中国革命的特点和优点之一。中国没有议会民主和合法罢工权，只能以武装的革命反对武装的反革命。毛泽东指出：“在中国，离开了武装斗争，就没有无产阶级的地位，就没有人民的地位，就没有共产党的地位，就没有革命的胜利。”人民军队是执行革命政治任务的武装集团。建设人民军队必须坚持党对军队绝对领导，坚持全心全意为人民服务唯一宗旨，实行官兵一致、军民一致、瓦解敌军和优待俘虏，采取正确战略战术原则。\n\n**三、党的建设。** 党内农民和小资产阶级出身党员占多数，无产阶级思想与非无产阶级思想的矛盾成为主要矛盾。主要经验：思想建设始终放在首位；组织建设根本是民主集中制；形成理论联系实际、密切联系群众、批评和自我批评三大优良作风；联系党的政治路线加强党的建设。\n\n**四、三者的相互关系。** 统一战线和武装斗争是中国革命的两个基本特点、战胜敌人的两个基本武器：统一战线是实行武装斗争的统一战线；武装斗争是统一战线的中心支柱；党的组织是掌握这两个武器以实行对敌冲锋陷阵的英勇战士。三大法宝揭示了中国革命发展的客观规律，指导党领导人民取得新民主主义革命胜利，建立新中国。 三大法宝像打胜仗的三件家伙：统一战线（拉人）、武装斗争（拿枪）、党的建设（带队的自己得硬）。关系记：统战是拿枪的统战，武装是统战的支柱，党是拿枪冲在最前面的战士。两个联盟里工农联盟是地基，民族资产阶级是辅助但少不了。答题时每个法宝都要各写一段。"},{"id":"3-1","chapter":3,"chName":"第三章 社会主义改造理论","title":"社会主义改造的基本经验","short":"社会主义改造的基本经验","pages":"p.83-86","star":false,"q":"如何认识我国社会主义改造的基本经验？","qHtml":"<p>如何认识我国社会主义改造的基本经验？<\/p>","aHtml":"<p>1956年底，我国对农业、手工业和资本主义工商业的社会主义改造基本完成，党积累了丰富的历史经验。<\/p><p><span class=\"ans-h\">一、坚持社会主义工业化建设与社会主义改造同时并举。<\/span> 社会主义革命的目的是解放生产力。党把改造不适应工业化要求的生产关系同国家的工业化建设结合起来，围绕工业化这个中心任务，使改造为工业化提供条件和动力。1956年我国第一个五年计划的主要指标提前完成，1957年超额完成，为社会主义工业化奠定了初步基础。<\/p><p><span class=\"ans-h\">二、采取积极引导、逐步过渡的方式。<\/span> 对农业，遵循自愿互利、典型示范和国家帮助的原则，经过互助组、初级社到高级社，逐步把个体农民引向合作化；对手工业，经过供销小组、供销合作社到生产合作社逐步过渡；对资本主义工商业，采取从初级到高级的国家资本主义过渡形式，逐步实现和平赎买，让资本家在一定时期继续分得红利和股息。这种方式使生产关系变革同群众觉悟提高相适应，避免了社会震荡。<\/p><p><span class=\"ans-h\">三、用和平方法进行改造。<\/span> 毛泽东指出：“我们进行社会主义革命所用的方法是和平的方法。”用和平的方法，即用说服教育的方法，把对企业的改造和对人的改造结合起来，把资本家改造成为自食其力的劳动者。<\/p><p><span class=\"ans-h\">四、正确对待后期失误，充分肯定伟大意义。<\/span> 改造后期出现了要求过急、工作过粗、改变过快、形式过于简单划一，以及对部分原工商业者使用处理不很适当等失误和偏差。但不能因此否定改造的伟大意义：它使中国这样几亿人口的大国比较顺利地实现了复杂而深刻的社会变革，不仅没有破坏生产力，而且促进了生产力发展；没有引起巨大社会动荡，反而加强了人民团结，得到人民普遍拥护。邓小平指出：“我们的社会主义改造是搞得成功的，很了不起。这是毛泽东同志对马克思列宁主义的一个重大贡献。”社会主义改造的基本完成，是社会主义建设的伟大历史性胜利，为社会主义基本制度的确立奠定了基础。<\/p>","memHtml":"<p>三条经验：一边盖工厂一边改制度（同时并举）；一步一步来，不跳步（积极引导、逐步过渡）；不动刀枪，靠说服教育（和平方法）。记农业“互助组—初级社—高级社”，资本主义工商业“和平赎买”。后期有急躁毛病，但别一棍子打死，改造总体是大胜利。答题先三条，最后加一句失误不否定成绩。<\/p>","plain":"社会主义改造的基本经验 如何认识我国社会主义改造的基本经验？ 1956年底，我国对农业、手工业和资本主义工商业的社会主义改造基本完成，党积累了丰富的历史经验。\n\n**一、坚持社会主义工业化建设与社会主义改造同时并举。** 社会主义革命的目的是解放生产力。党把改造不适应工业化要求的生产关系同国家的工业化建设结合起来，围绕工业化这个中心任务，使改造为工业化提供条件和动力。1956年我国第一个五年计划的主要指标提前完成，1957年超额完成，为社会主义工业化奠定了初步基础。\n\n**二、采取积极引导、逐步过渡的方式。** 对农业，遵循自愿互利、典型示范和国家帮助的原则，经过互助组、初级社到高级社，逐步把个体农民引向合作化；对手工业，经过供销小组、供销合作社到生产合作社逐步过渡；对资本主义工商业，采取从初级到高级的国家资本主义过渡形式，逐步实现和平赎买，让资本家在一定时期继续分得红利和股息。这种方式使生产关系变革同群众觉悟提高相适应，避免了社会震荡。\n\n**三、用和平方法进行改造。** 毛泽东指出：“我们进行社会主义革命所用的方法是和平的方法。”用和平的方法，即用说服教育的方法，把对企业的改造和对人的改造结合起来，把资本家改造成为自食其力的劳动者。\n\n**四、正确对待后期失误，充分肯定伟大意义。** 改造后期出现了要求过急、工作过粗、改变过快、形式过于简单划一，以及对部分原工商业者使用处理不很适当等失误和偏差。但不能因此否定改造的伟大意义：它使中国这样几亿人口的大国比较顺利地实现了复杂而深刻的社会变革，不仅没有破坏生产力，而且促进了生产力发展；没有引起巨大社会动荡，反而加强了人民团结，得到人民普遍拥护。邓小平指出：“我们的社会主义改造是搞得成功的，很了不起。这是毛泽东同志对马克思列宁主义的一个重大贡献。”社会主义改造的基本完成，是社会主义建设的伟大历史性胜利，为社会主义基本制度的确立奠定了基础。 三条经验：一边盖工厂一边改制度（同时并举）；一步一步来，不跳步（积极引导、逐步过渡）；不动刀枪，靠说服教育（和平方法）。记农业“互助组—初级社—高级社”，资本主义工商业“和平赎买”。后期有急躁毛病，但别一棍子打死，改造总体是大胜利。答题先三条，最后加一句失误不否定成绩。"},{"id":"3-2","chapter":3,"chName":"第三章 社会主义改造理论","title":"社会主义基本制度确立的重大意义","short":"社会主义基本制度的意义","pages":"p.89-91","star":false,"q":"如何理解中国确立社会主义基本制度的重大意义？","qHtml":"<p>如何理解中国确立社会主义基本制度的重大意义？<\/p>","aHtml":"<p>社会主义基本制度的确立是中国历史上最深刻最伟大的社会变革，为当代中国一切发展进步奠定了制度基础，也为中国特色社会主义制度的创新和发展提供了重要前提。<\/p><p><span class=\"ans-h\">一、为当代中国一切发展进步奠定了制度基础。<\/span> 社会主义基本制度的确立，极大地提高了工人阶级和广大劳动人民的积极性、创造性，极大地促进了我国社会生产力的发展。社会主义基本制度以其与社会化大生产的一致性和能够在经济落后条件下尽可能地集中力量办大事的优势，为发展社会生产力开辟了广阔的道路。1957年工农业总产值达到1241亿元，比1952年增长67.8%；工业总产值增长128.6%，所占比重由43.1%上升到56.7%；重工业产值在工业总产值中的比重由35.5%上升到45%。1956年全国居民消费水平比1952年提高21.3%。事实表明，只有社会主义能够救中国，社会主义制度初步显示了优越性。<\/p><p><span class=\"ans-h\">二、使广大劳动人民真正成为国家的主人。<\/span> 这是中国几千年来阶级关系的最根本变革，极大地巩固和扩大了工人阶级领导的、以工农联盟为基础的人民民主专政国家政权的阶级基础和经济基础。“为当代中国一切发展进步奠定了根本政治前提和制度基础，实现了中华民族由近代不断衰落到根本扭转命运、持续走向繁荣富强的伟大飞跃。”<\/p><p><span class=\"ans-h\">三、具有重大世界意义。<\/span> 中国社会主义基本制度的确立，使占世界人口1/4的东方大国进入了社会主义社会，这是世界社会主义发展史上又一个历史性的伟大胜利。它进一步改变了世界政治经济格局，增强了社会主义的力量，对维护世界和平产生了积极影响。<\/p><p><span class=\"ans-h\">四、丰富和发展了科学社会主义理论。<\/span> 社会主义基本制度的确立，是以毛泽东同志为主要代表的中国共产党人对一个脱胎于半殖民地半封建社会的东方大国如何进行社会主义革命问题的系统回答和正确解决，是马克思列宁主义关于社会主义革命理论在中国的正确运用和创造性发展的结果。它不仅再次证明了马克思列宁主义的真理性，而且以其独创性的理论原则和经验总结丰富和发展了科学社会主义理论。<\/p>","memHtml":"<p>总评一句：最深刻最伟大的社会变革。四条意义记“制度、人民、世界、理论”：给后来发展铺了制度地基；让劳动人民真正当家；占世界四分之一人口的大国进入社会主义；还丰富发展了科学社会主义。“只有社会主义能够救中国”是总评价。这四个词按顺序写，基本就不会漏。<\/p>","plain":"社会主义基本制度确立的重大意义 如何理解中国确立社会主义基本制度的重大意义？ 社会主义基本制度的确立是中国历史上最深刻最伟大的社会变革，为当代中国一切发展进步奠定了制度基础，也为中国特色社会主义制度的创新和发展提供了重要前提。\n\n**一、为当代中国一切发展进步奠定了制度基础。** 社会主义基本制度的确立，极大地提高了工人阶级和广大劳动人民的积极性、创造性，极大地促进了我国社会生产力的发展。社会主义基本制度以其与社会化大生产的一致性和能够在经济落后条件下尽可能地集中力量办大事的优势，为发展社会生产力开辟了广阔的道路。1957年工农业总产值达到1241亿元，比1952年增长67.8%；工业总产值增长128.6%，所占比重由43.1%上升到56.7%；重工业产值在工业总产值中的比重由35.5%上升到45%。1956年全国居民消费水平比1952年提高21.3%。事实表明，只有社会主义能够救中国，社会主义制度初步显示了优越性。\n\n**二、使广大劳动人民真正成为国家的主人。** 这是中国几千年来阶级关系的最根本变革，极大地巩固和扩大了工人阶级领导的、以工农联盟为基础的人民民主专政国家政权的阶级基础和经济基础。“为当代中国一切发展进步奠定了根本政治前提和制度基础，实现了中华民族由近代不断衰落到根本扭转命运、持续走向繁荣富强的伟大飞跃。”\n\n**三、具有重大世界意义。** 中国社会主义基本制度的确立，使占世界人口1/4的东方大国进入了社会主义社会，这是世界社会主义发展史上又一个历史性的伟大胜利。它进一步改变了世界政治经济格局，增强了社会主义的力量，对维护世界和平产生了积极影响。\n\n**四、丰富和发展了科学社会主义理论。** 社会主义基本制度的确立，是以毛泽东同志为主要代表的中国共产党人对一个脱胎于半殖民地半封建社会的东方大国如何进行社会主义革命问题的系统回答和正确解决，是马克思列宁主义关于社会主义革命理论在中国的正确运用和创造性发展的结果。它不仅再次证明了马克思列宁主义的真理性，而且以其独创性的理论原则和经验总结丰富和发展了科学社会主义理论。 总评一句：最深刻最伟大的社会变革。四条意义记“制度、人民、世界、理论”：给后来发展铺了制度地基；让劳动人民真正当家；占世界四分之一人口的大国进入社会主义；还丰富发展了科学社会主义。“只有社会主义能够救中国”是总评价。这四个词按顺序写，基本就不会漏。"},{"id":"4-1","chapter":4,"chName":"第四章 社会主义建设道路初步探索的理论成果","title":"初步探索的重要理论成果","short":"初步探索的理论成果","pages":"p.93-109","star":true,"q":"党在社会主义建设道路的初步探索中取得了哪些重要的理论成果？","qHtml":"<p>党在社会主义建设道路的初步探索中取得了哪些重要的理论成果？<\/p>","aHtml":"<p>1956年毛泽东提出“第二次结合”，强调“最重要的是要独立思考，把马克思列宁主义的基本原理同中国革命和建设的具体实际相结合”，探索适合中国情况的社会主义建设道路。《论十大关系》的发表，标志着党探索中国社会主义建设道路的良好开端。<\/p><p><span class=\"ans-h\">一、调动一切积极因素为社会主义事业服务的思想。<\/span> 毛泽东在《论十大关系》中提出，要“努力把党内党外、国内国外的一切积极的因素，直接的、间接的积极因素，全部调动起来”，为社会主义建设服务。要正确处理十大关系，调动一切积极因素，克服消极因素；必须坚持党的领导，发展社会主义民主政治。<\/p><p><span class=\"ans-h\">二、正确认识和处理社会主义社会矛盾的思想。<\/span> 1957年毛泽东《关于正确处理人民内部矛盾的问题》系统论述了社会主义社会矛盾学说：社会主义社会充满矛盾，矛盾推动其发展；社会主义社会的基本矛盾仍然是生产关系和生产力、上层建筑和经济基础之间的矛盾，但同以往社会性质不同，是非对抗性的，可以经过社会主义制度本身不断得到解决；社会主义国家政治生活的主题是正确处理人民内部矛盾，要严格区分和正确处理敌我矛盾和人民内部矛盾，对人民内部矛盾用民主的方法，实行“团结—批评—团结”方针。党的八大指出，主要矛盾是人民对于经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾，主要任务是集中力量发展社会生产力。<\/p><p><span class=\"ans-h\">三、走中国工业化道路的思想。<\/span> 中国工业化道路主要指重工业和轻工业、农业的发展关系。要走有别于苏联的道路，以工业为主导、重工业为重点，同时注意发展农业和轻工业；提出以农业为基础、以工业为主导、以农轻重为序发展国民经济的总方针，实行重工业与轻工业、中央工业与地方工业、沿海工业与内地工业、大型企业与中小型企业同时并举的“两条腿走路”方针。还必须采取正确经济建设方针：党的八大提出既反保守又反冒进、综合平衡稳步前进；毛泽东强调统筹兼顾，在自力更生基础上争取外援。<\/p><p><span class=\"ans-h\">四、其他理论成果。<\/span> 包括：关于社会主义社会分为不发达和比较发达两个阶段的思考；关于实现农业、工业、国防和科学技术现代化的“四个现代化”战略目标；关于“向科学进军”、实行百花齐放百家争鸣、使受教育者在德育智育体育几方面都得到发展的教育方针和知识分子政策；关于国防建设、祖国统一、国际战略和外交工作、执政党建设等方面的理论成果。<\/p><p>这些理论成果是毛泽东思想的重要组成部分，丰富和发展了科学社会主义理论，成为中国特色社会主义理论体系的重要思想来源。<\/p>","memHtml":"<p>四个理论成果像四根柱子：调动积极因素（把能用的力量都用上）、社会主义社会矛盾（分清两类矛盾）、中国工业化道路（农轻重怎么排）、其他成果（发展阶段、四个现代化、科教文化、国防外交、执政党建设）。开头记《论十大关系》是“良好开端”，1957年《关于正确处理人民内部矛盾的问题》讲矛盾。<\/p>","plain":"初步探索的重要理论成果 党在社会主义建设道路的初步探索中取得了哪些重要的理论成果？ 1956年毛泽东提出“第二次结合”，强调“最重要的是要独立思考，把马克思列宁主义的基本原理同中国革命和建设的具体实际相结合”，探索适合中国情况的社会主义建设道路。《论十大关系》的发表，标志着党探索中国社会主义建设道路的良好开端。\n\n**一、调动一切积极因素为社会主义事业服务的思想。** 毛泽东在《论十大关系》中提出，要“努力把党内党外、国内国外的一切积极的因素，直接的、间接的积极因素，全部调动起来”，为社会主义建设服务。要正确处理十大关系，调动一切积极因素，克服消极因素；必须坚持党的领导，发展社会主义民主政治。\n\n**二、正确认识和处理社会主义社会矛盾的思想。** 1957年毛泽东《关于正确处理人民内部矛盾的问题》系统论述了社会主义社会矛盾学说：社会主义社会充满矛盾，矛盾推动其发展；社会主义社会的基本矛盾仍然是生产关系和生产力、上层建筑和经济基础之间的矛盾，但同以往社会性质不同，是非对抗性的，可以经过社会主义制度本身不断得到解决；社会主义国家政治生活的主题是正确处理人民内部矛盾，要严格区分和正确处理敌我矛盾和人民内部矛盾，对人民内部矛盾用民主的方法，实行“团结—批评—团结”方针。党的八大指出，主要矛盾是人民对于经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾，主要任务是集中力量发展社会生产力。\n\n**三、走中国工业化道路的思想。** 中国工业化道路主要指重工业和轻工业、农业的发展关系。要走有别于苏联的道路，以工业为主导、重工业为重点，同时注意发展农业和轻工业；提出以农业为基础、以工业为主导、以农轻重为序发展国民经济的总方针，实行重工业与轻工业、中央工业与地方工业、沿海工业与内地工业、大型企业与中小型企业同时并举的“两条腿走路”方针。还必须采取正确经济建设方针：党的八大提出既反保守又反冒进、综合平衡稳步前进；毛泽东强调统筹兼顾，在自力更生基础上争取外援。\n\n**四、其他理论成果。** 包括：关于社会主义社会分为不发达和比较发达两个阶段的思考；关于实现农业、工业、国防和科学技术现代化的“四个现代化”战略目标；关于“向科学进军”、实行百花齐放百家争鸣、使受教育者在德育智育体育几方面都得到发展的教育方针和知识分子政策；关于国防建设、祖国统一、国际战略和外交工作、执政党建设等方面的理论成果。\n\n这些理论成果是毛泽东思想的重要组成部分，丰富和发展了科学社会主义理论，成为中国特色社会主义理论体系的重要思想来源。 四个理论成果像四根柱子：调动积极因素（把能用的力量都用上）、社会主义社会矛盾（分清两类矛盾）、中国工业化道路（农轻重怎么排）、其他成果（发展阶段、四个现代化、科教文化、国防外交、执政党建设）。开头记《论十大关系》是“良好开端”，1957年《关于正确处理人民内部矛盾的问题》讲矛盾。"},{"id":"4-2","chapter":4,"chName":"第四章 社会主义建设道路初步探索的理论成果","title":"初步探索的经验教训","short":"初步探索的经验教训","pages":"p.112-116","star":false,"q":"党对社会主义建设道路的初步探索有哪些经验教训？","qHtml":"<p>党对社会主义建设道路的初步探索有哪些经验教训？<\/p>","aHtml":"<p>党对社会主义建设道路的初步探索，既取得了重大理论成果，也经历了严重曲折，留下了深刻经验教训。<\/p><p><span class=\"ans-h\">第一，必须把马克思主义与中国实际相结合，探索符合中国特点的社会主义建设道路。<\/span> 照抄照搬别国经验不能成功，必须独立自主地探索适合中国国情的社会主义建设道路。<\/p><p><span class=\"ans-h\">第二，必须正确认识社会主义社会的主要矛盾和根本任务，集中力量发展生产力。<\/span> 党的八大对社会主义社会主要矛盾作出了正确判断，但后来党的八大二次会议改变了这一判断，错误地认为社会主义社会建成以前无产阶级与资产阶级的矛盾、社会主义道路与资本主义道路的矛盾始终是主要矛盾，导致阶级斗争扩大化，教训十分深刻。<\/p><p><span class=\"ans-h\">第三，必须从实际出发进行社会主义建设，建设规模和速度要与国力相适应，不能急于求成。<\/span> “大跃进”和人民公社化运动等错误说明，对社会主义建设规律的认识必须有一个过程，必须尊重客观经济规律，坚持综合平衡。<\/p><p><span class=\"ans-h\">第四，必须发展社会主义民主，健全社会主义法制。<\/span><\/p><p><span class=\"ans-h\">第五，必须坚持党的民主集中制和集体领导制度，加强执政党建设。<\/span><\/p><p><span class=\"ans-h\">第六，必须坚持对外开放，借鉴和吸收人类文明成果建设社会主义，不能关起门来搞建设。<\/span><\/p><p>总结历史是为了更好地开辟未来。要正确认识改革开放前和改革开放后两个历史时期，二者相互联系又有重大区别，但本质上都是党领导人民进行社会主义建设的实践探索。对改革开放前的探索要坚持实事求是，分清主流和支流，坚持真理，修正错误，发扬经验，吸取教训。<\/p>","memHtml":"<p>六条教训记成“六个必须”：结合中国实际、抓主要矛盾搞生产、别急于求成、发展民主法制、坚持民主集中制和集体领导、对外开放。反例记三个：“大跃进”、人民公社化、阶级斗争扩大化。结尾别忘了“两个历史时期”不能互相否定，要分清主流和支流。答教训题，每条都用“必须……，不能……”的句式。<\/p>","plain":"初步探索的经验教训 党对社会主义建设道路的初步探索有哪些经验教训？ 党对社会主义建设道路的初步探索，既取得了重大理论成果，也经历了严重曲折，留下了深刻经验教训。\n\n**第一，必须把马克思主义与中国实际相结合，探索符合中国特点的社会主义建设道路。** 照抄照搬别国经验不能成功，必须独立自主地探索适合中国国情的社会主义建设道路。\n\n**第二，必须正确认识社会主义社会的主要矛盾和根本任务，集中力量发展生产力。** 党的八大对社会主义社会主要矛盾作出了正确判断，但后来党的八大二次会议改变了这一判断，错误地认为社会主义社会建成以前无产阶级与资产阶级的矛盾、社会主义道路与资本主义道路的矛盾始终是主要矛盾，导致阶级斗争扩大化，教训十分深刻。\n\n**第三，必须从实际出发进行社会主义建设，建设规模和速度要与国力相适应，不能急于求成。** “大跃进”和人民公社化运动等错误说明，对社会主义建设规律的认识必须有一个过程，必须尊重客观经济规律，坚持综合平衡。\n\n**第四，必须发展社会主义民主，健全社会主义法制。**\n\n**第五，必须坚持党的民主集中制和集体领导制度，加强执政党建设。**\n\n**第六，必须坚持对外开放，借鉴和吸收人类文明成果建设社会主义，不能关起门来搞建设。**\n\n总结历史是为了更好地开辟未来。要正确认识改革开放前和改革开放后两个历史时期，二者相互联系又有重大区别，但本质上都是党领导人民进行社会主义建设的实践探索。对改革开放前的探索要坚持实事求是，分清主流和支流，坚持真理，修正错误，发扬经验，吸取教训。 六条教训记成“六个必须”：结合中国实际、抓主要矛盾搞生产、别急于求成、发展民主法制、坚持民主集中制和集体领导、对外开放。反例记三个：“大跃进”、人民公社化、阶级斗争扩大化。结尾别忘了“两个历史时期”不能互相否定，要分清主流和支流。答教训题，每条都用“必须……，不能……”的句式。"},{"id":"6-1","chapter":6,"chName":"第六章 邓小平理论","title":"邓小平理论首要的基本理论问题","short":"首要的基本的理论问题","pages":"p.150-153","star":true,"q":"如何理解邓小平理论首要的基本的理论问题？","qHtml":"<p>如何理解邓小平理论首要的基本的理论问题？<\/p>","aHtml":"<p>邓小平理论的首要的基本的理论问题是“在中国这样一个经济文化比较落后的国家建设什么样的社会主义、怎样建设社会主义”。邓小平反复强调必须首先搞清楚这个问题，搞清楚的关键是在坚持社会主义基本制度的基础上进一步认清社会主义的本质。不能离开生产力抽象谈论社会主义，不能把束缚生产力发展的东西当作“社会主义原则”固守，也不能把有利于生产力发展的东西当作“资本主义复辟”反对。1980年5月，邓小平第一次提出“社会主义的本质”概念；1992年南方谈话总结指出：“社会主义的本质，是解放生产力，发展生产力，消灭剥削，消除两极分化，最终达到共同富裕。”<\/p><p>这一概括既包括社会主义社会的生产力问题，又包括社会主义社会的生产关系问题，是一个有机的整体。前两句“解放生产力，发展生产力”是生产力角度：纠正过去忽视生产力发展的错误观念，反映整个历史阶段特别是初级阶段迫切需要发展生产力的要求，明确基本制度建立后还要通过改革进一步解放生产力。后两句“消灭剥削，消除两极分化”是生产关系角度：揭示社会主义同资本主义的本质区别；资本主义私有制必然产生剥削和两极分化，只有坚持公有制和按劳分配为主体才能消灭剥削、消除两极分化。最后一句“最终达到共同富裕”是发展目标：发展生产力不是为少数人谋利益，而是使全体社会成员共享发展成果，体现社会主义发展的价值目标以及发展手段和发展目的的统一。改革中必须坚持两条根本原则，一是以社会主义公有制经济为主体，一是共同富裕；共同富裕以公有制为根本保证，公有制为主体以消灭剥削、消除两极分化为前提。<\/p><p>这一概括反映了人民的利益和时代要求，廓清了模糊观念，摆脱了长期以来拘泥于具体模式而忽略社会主义本质的倾向，把对社会主义的认识提高到新的科学水平，对在坚持社会主义基本制度基础上推进改革、建设中国特色社会主义具有重大的政治意义、理论意义和实践意义。<\/p>","memHtml":"<p>先把题目问的“什么是社会主义、怎样建设社会主义”记住，这是邓小平理论的首要问题。五句话分三层想：前两句“解放、发展生产力”是把蛋糕做大；中间“消灭剥削、消除两极分化”是分蛋糕的规矩，靠公有制和按劳分配；最后“共同富裕”是目的地。改革是因为光发展还不够，还要解放生产力。<\/p>","plain":"邓小平理论首要的基本理论问题 如何理解邓小平理论首要的基本的理论问题？ 邓小平理论的首要的基本的理论问题是“在中国这样一个经济文化比较落后的国家建设什么样的社会主义、怎样建设社会主义”。邓小平反复强调必须首先搞清楚这个问题，搞清楚的关键是在坚持社会主义基本制度的基础上进一步认清社会主义的本质。不能离开生产力抽象谈论社会主义，不能把束缚生产力发展的东西当作“社会主义原则”固守，也不能把有利于生产力发展的东西当作“资本主义复辟”反对。1980年5月，邓小平第一次提出“社会主义的本质”概念；1992年南方谈话总结指出：“社会主义的本质，是解放生产力，发展生产力，消灭剥削，消除两极分化，最终达到共同富裕。”\n\n这一概括既包括社会主义社会的生产力问题，又包括社会主义社会的生产关系问题，是一个有机的整体。前两句“解放生产力，发展生产力”是生产力角度：纠正过去忽视生产力发展的错误观念，反映整个历史阶段特别是初级阶段迫切需要发展生产力的要求，明确基本制度建立后还要通过改革进一步解放生产力。后两句“消灭剥削，消除两极分化”是生产关系角度：揭示社会主义同资本主义的本质区别；资本主义私有制必然产生剥削和两极分化，只有坚持公有制和按劳分配为主体才能消灭剥削、消除两极分化。最后一句“最终达到共同富裕”是发展目标：发展生产力不是为少数人谋利益，而是使全体社会成员共享发展成果，体现社会主义发展的价值目标以及发展手段和发展目的的统一。改革中必须坚持两条根本原则，一是以社会主义公有制经济为主体，一是共同富裕；共同富裕以公有制为根本保证，公有制为主体以消灭剥削、消除两极分化为前提。\n\n这一概括反映了人民的利益和时代要求，廓清了模糊观念，摆脱了长期以来拘泥于具体模式而忽略社会主义本质的倾向，把对社会主义的认识提高到新的科学水平，对在坚持社会主义基本制度基础上推进改革、建设中国特色社会主义具有重大的政治意义、理论意义和实践意义。 先把题目问的“什么是社会主义、怎样建设社会主义”记住，这是邓小平理论的首要问题。五句话分三层想：前两句“解放、发展生产力”是把蛋糕做大；中间“消灭剥削、消除两极分化”是分蛋糕的规矩，靠公有制和按劳分配；最后“共同富裕”是目的地。改革是因为光发展还不够，还要解放生产力。"},{"id":"6-2","chapter":6,"chName":"第六章 邓小平理论","title":"邓小平理论的主要内容","short":"邓小平理论的主要内容","pages":"p.156-186","star":false,"q":"如何把握邓小平理论的主要内容？","qHtml":"<p>如何把握邓小平理论的主要内容？<\/p>","aHtml":"<p>邓小平理论围绕“什么是社会主义、怎样建设社会主义”这一首要基本理论问题，在重大问题上形成相互联系的基本观点，构成科学理论体系。<\/p><p><span class=\"ans-h\">第一，<strong>社会主义初级阶段理论和党的基本路线<\/strong>。<\/span>十三大指出，我国已经是社会主义社会，必须坚持而不能离开社会主义；我国社会主义还处在初级阶段，必须从这个实际出发而不能超越这个阶段。基本路线是：以经济建设为中心，坚持四项基本原则，坚持改革开放，为把我国建设成为富强、民主、文明的社会主义现代化国家而奋斗。“一个中心、两个基本点”是其简明概括；经济建设是兴国之要，四项基本原则是立国之本，改革开放是强国之路。<\/p><p><span class=\"ans-h\">第二，<strong>社会主义根本任务和发展战略理论<\/strong>。<\/span>根本任务是发展生产力，重点是经济建设；提出“三步走”战略：1990年解决温饱，20世纪末达到小康水平，21世纪中叶人均达到中等发达国家水平、基本实现现代化。提出科学技术是第一生产力。<\/p><p><span class=\"ans-h\">第三，<strong>社会主义改革开放和社会主义市场经济理论<\/strong>。<\/span>改革是中国的第二次革命，是实现现代化的必由之路；它同过去革命一样，是为扫除生产力发展障碍，不是原有体制细枝末节的修补，而是社会主义制度自我完善和发展，是社会主义社会发展的直接动力。判断改革得失看“三个有利于”：是否有利于发展社会主义社会的生产力、是否有利于增强社会主义国家的综合国力、是否有利于提高人民生活水平。开放也是改革，对外开放是基本国策。计划多一点还是市场多一点，不是社会主义与资本主义本质区别；计划经济、市场经济不是社会制度标志；计划和市场都是经济手段，各有优劣，要结合优势；市场经济作为资源配置手段不具有制度属性，可与不同社会制度结合而表现不同性质。<\/p><p><span class=\"ans-h\">第四，<strong>“两手抓，两手都要硬”<\/strong>。<\/span>精神文明是重要特征；物质文明和精神文明都搞好，才是有中国特色的社会主义。<\/p><p><span class=\"ans-h\">第五，<strong>“一国两制”与祖国统一<\/strong>。<\/span>坚持一个中国是核心和基础；两制并存，国家主体实行社会主义，港澳台保持原有制度和生活方式长期不变；实行高度自治；尽最大努力争取和平统一，但不承诺放弃使用武力；台湾问题寄希望于台湾人民。<\/p><p><span class=\"ans-h\">第六，<strong>中国特色社会主义外交和国际战略<\/strong>。<\/span>和平与发展是当今世界两大主题，坚持独立自主的和平外交政策。<\/p><p><span class=\"ans-h\">第七，<strong>党的建设理论<\/strong>。<\/span>建设中国特色社会主义，关键在于坚持、加强和改善党的领导；加强思想建设、组织建设、作风建设，坚持和健全民主集中制，培养德才兼备的领导干部。<\/p>","memHtml":"<p>把七块内容当成“盖房子清单”：先看地基（初级阶段、基本路线“一个中心两个基本点”），再定任务和工期（发展生产力、三步走），接着上工具（改革、开放、市场经济），再抓两只手（物质文明、精神文明），然后处理统一、外交、党建。改革是第二次革命，不是改旗易帜；市场只是手段，不是资本主义专属。<\/p>","plain":"邓小平理论的主要内容 如何把握邓小平理论的主要内容？ 邓小平理论围绕“什么是社会主义、怎样建设社会主义”这一首要基本理论问题，在重大问题上形成相互联系的基本观点，构成科学理论体系。\n\n第一，**社会主义初级阶段理论和党的基本路线**。十三大指出，我国已经是社会主义社会，必须坚持而不能离开社会主义；我国社会主义还处在初级阶段，必须从这个实际出发而不能超越这个阶段。基本路线是：以经济建设为中心，坚持四项基本原则，坚持改革开放，为把我国建设成为富强、民主、文明的社会主义现代化国家而奋斗。“一个中心、两个基本点”是其简明概括；经济建设是兴国之要，四项基本原则是立国之本，改革开放是强国之路。\n\n第二，**社会主义根本任务和发展战略理论**。根本任务是发展生产力，重点是经济建设；提出“三步走”战略：1990年解决温饱，20世纪末达到小康水平，21世纪中叶人均达到中等发达国家水平、基本实现现代化。提出科学技术是第一生产力。\n\n第三，**社会主义改革开放和社会主义市场经济理论**。改革是中国的第二次革命，是实现现代化的必由之路；它同过去革命一样，是为扫除生产力发展障碍，不是原有体制细枝末节的修补，而是社会主义制度自我完善和发展，是社会主义社会发展的直接动力。判断改革得失看“三个有利于”：是否有利于发展社会主义社会的生产力、是否有利于增强社会主义国家的综合国力、是否有利于提高人民生活水平。开放也是改革，对外开放是基本国策。计划多一点还是市场多一点，不是社会主义与资本主义本质区别；计划经济、市场经济不是社会制度标志；计划和市场都是经济手段，各有优劣，要结合优势；市场经济作为资源配置手段不具有制度属性，可与不同社会制度结合而表现不同性质。\n\n第四，**“两手抓，两手都要硬”**。精神文明是重要特征；物质文明和精神文明都搞好，才是有中国特色的社会主义。\n\n第五，**“一国两制”与祖国统一**。坚持一个中国是核心和基础；两制并存，国家主体实行社会主义，港澳台保持原有制度和生活方式长期不变；实行高度自治；尽最大努力争取和平统一，但不承诺放弃使用武力；台湾问题寄希望于台湾人民。\n\n第六，**中国特色社会主义外交和国际战略**。和平与发展是当今世界两大主题，坚持独立自主的和平外交政策。\n\n第七，**党的建设理论**。建设中国特色社会主义，关键在于坚持、加强和改善党的领导；加强思想建设、组织建设、作风建设，坚持和健全民主集中制，培养德才兼备的领导干部。 把七块内容当成“盖房子清单”：先看地基（初级阶段、基本路线“一个中心两个基本点”），再定任务和工期（发展生产力、三步走），接着上工具（改革、开放、市场经济），再抓两只手（物质文明、精神文明），然后处理统一、外交、党建。改革是第二次革命，不是改旗易帜；市场只是手段，不是资本主义专属。"},{"id":"7-1","chapter":7,"chName":"第七章 “三个代表”重要思想","title":"“三个代表”重要思想的核心观点","short":"“三个代表”的核心观点","pages":"p.191-201","star":true,"q":"怎样准确把握“三个代表”重要思想的核心观点？","qHtml":"<p>怎样准确把握“三个代表”重要思想的核心观点？<\/p>","aHtml":"<p>“三个代表”重要思想的核心观点是：中国共产党必须始终代表中国先进生产力的发展要求，代表中国先进文化的前进方向，代表中国最广大人民的根本利益。三句话都要落实到党的理论、路线、纲领、方针、政策和工作中。<\/p><p><span class=\"ans-h\">第一，<strong>始终代表中国先进生产力的发展要求<\/strong>。<\/span>必须符合生产力发展规律，体现不断推动生产力解放和发展、尤其先进生产力发展的要求，通过发展生产力提高人民生活水平。科学技术是第一生产力，人才资源是第一资源；提高自主创新能力，建设创新型国家。<\/p><p><span class=\"ans-h\">第二，<strong>始终代表中国先进文化的前进方向<\/strong>。<\/span>体现发展面向现代化、面向世界、面向未来的，民族的科学的大众的社会主义文化的要求，促进全民族思想道德和科学文化素质不断提高，为经济发展和社会进步提供精神动力和智力支持。发展先进文化就是发展中国特色社会主义文化、建设社会主义精神文明；坚持马克思主义指导地位，坚持为人民服务、为社会主义服务的方向和百花齐放、百家争鸣的方针；大力弘扬民族精神；加强社会主义思想道德建设，这是重要内容和中心环节；思想政治工作是经济工作和其他一切工作的生命线，教育是基础工程。<\/p><p><span class=\"ans-h\">第三，<strong>始终代表中国最广大人民的根本利益<\/strong>。<\/span>坚持把人民根本利益作为出发点和归宿，充分发挥人民群众的积极性主动性创造性，使人民不断获得切实的经济、政治、文化利益。人民是历史的真正创造者；人心向背是决定一个政党、一个政权兴亡的根本性因素；最大多数人的利益是最紧要和最具有决定性的因素；要以人民拥护不拥护、赞成不赞成、高兴不高兴、答应不答应为根本衡量尺度。<\/p><p>三者是统一的整体：发展先进生产力是发展先进文化、实现最广大人民根本利益的基础条件；人民群众是先进生产力和先进文化的创造主体，也是实现自身利益的根本力量；发展先进生产力和先进文化，归根到底是为了满足人民日益增长的物质文化生活需要、实现最广大人民根本利益。贯彻“三个代表”重要思想，关键在坚持与时俱进，核心在坚持党的先进性，本质在坚持执政为民。始终做到“三个代表”，是我们党的立党之本、执政之基、力量之源。<\/p>","memHtml":"<p>用“家底—精气神—过日子”串三句话：先进生产力是家底，先进文化是精气神，最广大人民利益是过日子。三者不是三件事，而是统一整体。最后记三把钥匙：关键—与时俱进，核心—党的先进性，本质—执政为民；再加“立党之本、执政之基、力量之源”。答题先把三句原话写全，再逐句展开。<\/p>","plain":"“三个代表”重要思想的核心观点 怎样准确把握“三个代表”重要思想的核心观点？ “三个代表”重要思想的核心观点是：中国共产党必须始终代表中国先进生产力的发展要求，代表中国先进文化的前进方向，代表中国最广大人民的根本利益。三句话都要落实到党的理论、路线、纲领、方针、政策和工作中。\n\n第一，**始终代表中国先进生产力的发展要求**。必须符合生产力发展规律，体现不断推动生产力解放和发展、尤其先进生产力发展的要求，通过发展生产力提高人民生活水平。科学技术是第一生产力，人才资源是第一资源；提高自主创新能力，建设创新型国家。\n\n第二，**始终代表中国先进文化的前进方向**。体现发展面向现代化、面向世界、面向未来的，民族的科学的大众的社会主义文化的要求，促进全民族思想道德和科学文化素质不断提高，为经济发展和社会进步提供精神动力和智力支持。发展先进文化就是发展中国特色社会主义文化、建设社会主义精神文明；坚持马克思主义指导地位，坚持为人民服务、为社会主义服务的方向和百花齐放、百家争鸣的方针；大力弘扬民族精神；加强社会主义思想道德建设，这是重要内容和中心环节；思想政治工作是经济工作和其他一切工作的生命线，教育是基础工程。\n\n第三，**始终代表中国最广大人民的根本利益**。坚持把人民根本利益作为出发点和归宿，充分发挥人民群众的积极性主动性创造性，使人民不断获得切实的经济、政治、文化利益。人民是历史的真正创造者；人心向背是决定一个政党、一个政权兴亡的根本性因素；最大多数人的利益是最紧要和最具有决定性的因素；要以人民拥护不拥护、赞成不赞成、高兴不高兴、答应不答应为根本衡量尺度。\n\n三者是统一的整体：发展先进生产力是发展先进文化、实现最广大人民根本利益的基础条件；人民群众是先进生产力和先进文化的创造主体，也是实现自身利益的根本力量；发展先进生产力和先进文化，归根到底是为了满足人民日益增长的物质文化生活需要、实现最广大人民根本利益。贯彻“三个代表”重要思想，关键在坚持与时俱进，核心在坚持党的先进性，本质在坚持执政为民。始终做到“三个代表”，是我们党的立党之本、执政之基、力量之源。 用“家底—精气神—过日子”串三句话：先进生产力是家底，先进文化是精气神，最广大人民利益是过日子。三者不是三件事，而是统一整体。最后记三把钥匙：关键—与时俱进，核心—党的先进性，本质—执政为民；再加“立党之本、执政之基、力量之源”。答题先把三句原话写全，再逐句展开。"},{"id":"7-3","chapter":7,"chName":"第七章 “三个代表”重要思想","title":"“三个代表”重要思想的历史地位","short":"“三个代表”的历史地位","pages":"p.222-226","star":true,"q":"如何理解“三个代表”重要思想的历史地位？","qHtml":"<p>如何理解“三个代表”重要思想的历史地位？<\/p>","aHtml":"<p>“三个代表”重要思想是加强和改进党的建设、推进社会主义自我完善和发展的强大理论武器，是党和国家必须长期坚持的指导思想，是党和人民的宝贵精神财富。<\/p><p><span class=\"ans-h\">第一，<strong>中国特色社会主义理论体系的丰富发展<\/strong>。<\/span>一是坚持和发展马克思主义，实现党在指导思想上的又一次与时俱进。以正在做的事情为中心，着眼于马克思主义理论的运用、对实际问题的理论思考、新的实践和新的发展。二是丰富和发展马克思主义唯物史观，把最广大人民的根本利益作为出发点和归宿，强调最大多数人的利益是最紧要和最具有决定性的因素，丰富和发展了人民群众是历史创造者的观点。三是揭示社会主义社会全面发展、全面进步的规律，强调衡量党的方针政策必须坚持全面性标准，中国特色社会主义是物质文明、政治文明、精神文明的有机统一。四是丰富和发展马克思主义关于人的全面发展的思想，阐明经济文化发展与人的全面发展互为前提和基础。五是创造性地回答“建设什么样的党、怎样建设党”，把党的建设同世界发展趋势、我国社会主义自我完善和发展、中国特色社会主义宏伟目标和各项任务联系起来，揭示执政党建设规律，形成马克思主义建党学说。<\/p><p><span class=\"ans-h\">第二，<strong>加强和改进党的建设、推进中国特色社会主义事业的强大理论武器<\/strong>。<\/span>一是把发展先进生产力、发展先进文化和实现最广大人民根本利益统一起来，从物质基础、文化支撑和社会基础三方面揭示了社会主义制度自我完善和发展的途径。二是提出党的建设新要求：必须始终保持与时俱进的精神状态；必须把发展作为党执政兴国的第一要务；必须最广泛最充分地调动一切积极因素；必须以改革的精神推进党的建设。三是提出改进党的领导方式和执政方式的新要求：按照总揽全局、协调各方的原则，既保证党委领导核心作用，又发挥人大、政府、政协、人民团体等方面职能作用；提高驾驭社会主义市场经济、运用民主法制办法、按照科学规律办事的能力。<\/p><p>“三个代表”重要思想在邓小平理论基础上，进一步回答什么是社会主义、怎样建设社会主义，创造性回答建设什么样的党、怎样建设党，深化了对中国特色社会主义的认识。<\/p>","memHtml":"<p>把它想成“两个身份”：一是理论上的接续者，接着邓小平理论往下讲，在唯物史观、全面发展、人的全面发展、建党学说上都有贡献；二是实践上的工具箱，给党建和现代化建设指路。记数字：理论体系“五点”、党建新要求“四个必须”、执政能力“三种能力”。先理论、后实践，别答反。<\/p>","plain":"“三个代表”重要思想的历史地位 如何理解“三个代表”重要思想的历史地位？ “三个代表”重要思想是加强和改进党的建设、推进社会主义自我完善和发展的强大理论武器，是党和国家必须长期坚持的指导思想，是党和人民的宝贵精神财富。\n\n第一，**中国特色社会主义理论体系的丰富发展**。一是坚持和发展马克思主义，实现党在指导思想上的又一次与时俱进。以正在做的事情为中心，着眼于马克思主义理论的运用、对实际问题的理论思考、新的实践和新的发展。二是丰富和发展马克思主义唯物史观，把最广大人民的根本利益作为出发点和归宿，强调最大多数人的利益是最紧要和最具有决定性的因素，丰富和发展了人民群众是历史创造者的观点。三是揭示社会主义社会全面发展、全面进步的规律，强调衡量党的方针政策必须坚持全面性标准，中国特色社会主义是物质文明、政治文明、精神文明的有机统一。四是丰富和发展马克思主义关于人的全面发展的思想，阐明经济文化发展与人的全面发展互为前提和基础。五是创造性地回答“建设什么样的党、怎样建设党”，把党的建设同世界发展趋势、我国社会主义自我完善和发展、中国特色社会主义宏伟目标和各项任务联系起来，揭示执政党建设规律，形成马克思主义建党学说。\n\n第二，**加强和改进党的建设、推进中国特色社会主义事业的强大理论武器**。一是把发展先进生产力、发展先进文化和实现最广大人民根本利益统一起来，从物质基础、文化支撑和社会基础三方面揭示了社会主义制度自我完善和发展的途径。二是提出党的建设新要求：必须始终保持与时俱进的精神状态；必须把发展作为党执政兴国的第一要务；必须最广泛最充分地调动一切积极因素；必须以改革的精神推进党的建设。三是提出改进党的领导方式和执政方式的新要求：按照总揽全局、协调各方的原则，既保证党委领导核心作用，又发挥人大、政府、政协、人民团体等方面职能作用；提高驾驭社会主义市场经济、运用民主法制办法、按照科学规律办事的能力。\n\n“三个代表”重要思想在邓小平理论基础上，进一步回答什么是社会主义、怎样建设社会主义，创造性回答建设什么样的党、怎样建设党，深化了对中国特色社会主义的认识。 把它想成“两个身份”：一是理论上的接续者，接着邓小平理论往下讲，在唯物史观、全面发展、人的全面发展、建党学说上都有贡献；二是实践上的工具箱，给党建和现代化建设指路。记数字：理论体系“五点”、党建新要求“四个必须”、执政能力“三种能力”。先理论、后实践，别答反。"},{"id":"8-1","chapter":8,"chName":"第八章 科学发展观","title":"科学发展观的科学内涵","short":"科学发展观的科学内涵","pages":"p.228-240","star":true,"q":"如何理解科学发展观的科学内涵？","qHtml":"<p>如何理解科学发展观的科学内涵？<\/p>","aHtml":"<p>科学发展观，第一要义是发展，核心立场是以人为本，基本要求是全面协调可持续，根本方法是统筹兼顾。<\/p><p><span class=\"ans-h\">第一，<strong>推动经济社会发展是科学发展观的第一要义<\/strong>。<\/span>发展是解决中国一切问题的“总钥匙”。必须加快转变经济发展方式，把推动发展的立足点转到提高质量和效益上来；必须推动科学技术的跨越式发展，建设创新型国家；必须培养高素质创新型人才，实施人才强国战略；必须善于抓住和用好机遇，紧紧抓住并用好重要战略机遇期。<\/p><p><span class=\"ans-h\">第二，<strong>以人为本是科学发展观的核心立场<\/strong>。<\/span>它集中体现马克思主义基本原理，体现党全心全意为人民服务的根本宗旨和推动经济社会发展的根本目的，是社会主义的本质特征。“以人为本”的“人”是指人民群众，就是以工人、农民、知识分子等劳动者为主体、包括社会各阶层人民在内的中国最广大人民。其根本含义是坚持全心全意为人民服务、立党为公执政为民，把最广大人民根本利益作为党和国家一切工作的根本出发点和落脚点，坚持尊重社会发展规律和尊重人民历史主体地位的一致性、为崇高理想奋斗和为最广大人民谋利益的一致性、完成党的各项工作和实现人民利益的一致性，坚持发展为了人民、发展依靠人民、发展成果由人民共享，最终实现人的全面发展。<\/p><p><span class=\"ans-h\">第三，<strong>全面协调可持续是科学发展观的基本要求<\/strong>。<\/span>全面，指经济建设、政治建设、文化建设、社会建设、生态文明建设都要发展；协调，指各个方面、各个环节相互适应、相互促进；可持续，指发展要有持久性、连续性，不仅当前要发展，而且要保证长远发展。要坚持走生产发展、生活富裕、生态良好的文明发展道路，建设生态文明。<\/p><p><span class=\"ans-h\">第四，<strong>统筹兼顾是科学发展观的根本方法<\/strong>。<\/span>它体现了唯物辩证法，揭示了实现科学发展、促进社会和谐的基本途径。要坚持统筹城乡发展、区域发展、经济社会发展、人与自然和谐发展、国内发展和对外开放；党的十七大进一步提出统筹中央和地方关系，统筹个人利益和集体利益、局部利益和整体利益、当前利益和长远利益，统筹国内国际两个大局。要正确处理重大关系，掌握科学的思想方法，提高战略思维、创新思维、辩证思维能力。<\/p>","memHtml":"<p>四句口诀：发展是“总钥匙”，以人为本是“为谁干”，全面协调可持续是“怎么干”，统筹兼顾是“十个指头弹钢琴”。第一要义下再记四个“必须”：转方式、强科技、育人才、抓机遇；以人为本要落到人民，不是空话；全面不是单打一，可持续是别把子孙饭吃完。四句话顺序别记乱，考试先写原话。<\/p>","plain":"科学发展观的科学内涵 如何理解科学发展观的科学内涵？ 科学发展观，第一要义是发展，核心立场是以人为本，基本要求是全面协调可持续，根本方法是统筹兼顾。\n\n第一，**推动经济社会发展是科学发展观的第一要义**。发展是解决中国一切问题的“总钥匙”。必须加快转变经济发展方式，把推动发展的立足点转到提高质量和效益上来；必须推动科学技术的跨越式发展，建设创新型国家；必须培养高素质创新型人才，实施人才强国战略；必须善于抓住和用好机遇，紧紧抓住并用好重要战略机遇期。\n\n第二，**以人为本是科学发展观的核心立场**。它集中体现马克思主义基本原理，体现党全心全意为人民服务的根本宗旨和推动经济社会发展的根本目的，是社会主义的本质特征。“以人为本”的“人”是指人民群众，就是以工人、农民、知识分子等劳动者为主体、包括社会各阶层人民在内的中国最广大人民。其根本含义是坚持全心全意为人民服务、立党为公执政为民，把最广大人民根本利益作为党和国家一切工作的根本出发点和落脚点，坚持尊重社会发展规律和尊重人民历史主体地位的一致性、为崇高理想奋斗和为最广大人民谋利益的一致性、完成党的各项工作和实现人民利益的一致性，坚持发展为了人民、发展依靠人民、发展成果由人民共享，最终实现人的全面发展。\n\n第三，**全面协调可持续是科学发展观的基本要求**。全面，指经济建设、政治建设、文化建设、社会建设、生态文明建设都要发展；协调，指各个方面、各个环节相互适应、相互促进；可持续，指发展要有持久性、连续性，不仅当前要发展，而且要保证长远发展。要坚持走生产发展、生活富裕、生态良好的文明发展道路，建设生态文明。\n\n第四，**统筹兼顾是科学发展观的根本方法**。它体现了唯物辩证法，揭示了实现科学发展、促进社会和谐的基本途径。要坚持统筹城乡发展、区域发展、经济社会发展、人与自然和谐发展、国内发展和对外开放；党的十七大进一步提出统筹中央和地方关系，统筹个人利益和集体利益、局部利益和整体利益、当前利益和长远利益，统筹国内国际两个大局。要正确处理重大关系，掌握科学的思想方法，提高战略思维、创新思维、辩证思维能力。 四句口诀：发展是“总钥匙”，以人为本是“为谁干”，全面协调可持续是“怎么干”，统筹兼顾是“十个指头弹钢琴”。第一要义下再记四个“必须”：转方式、强科技、育人才、抓机遇；以人为本要落到人民，不是空话；全面不是单打一，可持续是别把子孙饭吃完。四句话顺序别记乱，考试先写原话。"},{"id":"8-3","chapter":8,"chName":"第八章 科学发展观","title":"科学发展观的历史地位","short":"科学发展观的历史地位","pages":"p.257-262","star":true,"q":"如何理解科学发展观的历史地位？","qHtml":"<p>如何理解科学发展观的历史地位？<\/p>","aHtml":"<p>科学发展观是中国特色社会主义理论体系在新世纪新阶段的接续发展，是全面建设小康社会、加快推进社会主义现代化的根本指针，是发展中国特色社会主义必须长期坚持的指导思想。<\/p><p><span class=\"ans-h\">第一，<strong>中国特色社会主义理论体系在新世纪新阶段的接续发展<\/strong>。<\/span>科学发展观是中国特色社会主义理论体系的重要组成部分，是马克思主义关于发展的世界观和方法论的集中体现，体现了历史唯物主义关于生产力是人类社会发展根本动力、人民是历史发展主体和人的全面发展的观点，体现了唯物辩证法关于普遍联系、辩证统一的原理以及关于人与自然关系的思想和整体观。它是中国共产党集体智慧的结晶，同邓小平理论、“三个代表”重要思想既一脉相承又与时俱进；科学发展观最鲜明的精神实质是解放思想、实事求是、与时俱进、求真务实。它进一步回答什么是社会主义、怎样建设社会主义和建设什么样的党、怎样建设党的问题，创造性回答了新形势下实现什么样的发展、怎样发展等问题，实现了党在指导思想上的又一次与时俱进。<\/p><p><span class=\"ans-h\">第二，<strong>全面建设小康社会、加快推进社会主义现代化的根本指针<\/strong>。<\/span>科学发展观不仅是指导经济建设的理论，而且是指导各方面建设的理论；不仅是指导发展的理论，而且是指导党和国家全部工作的理论；不仅是推动工作的有力武器，而且是认识把握社会发展规律的世界观和方法论。它指导我们正确处理一系列重大关系，深化了对共产党执政规律、社会主义建设规律、人类社会发展规律的认识。科学发展观同马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想既一脉相承又与时俱进，是马克思主义中国化时代化的重大成果，是中国共产党集体智慧的结晶，是发展中国特色社会主义必须长期坚持的指导思想。<\/p>","memHtml":"<p>把它分两半：对理论，它是“接续发展”，接在邓小平理论、“三个代表”之后，集中体现发展的世界观和方法论，精神实质是十六个字；对实践，它是“根本指针”，管全部工作，深化三大规律。最容易被问住的是：它创造性回答“实现什么样的发展、怎样发展”。两层别混，先理论后实践。<\/p>","plain":"科学发展观的历史地位 如何理解科学发展观的历史地位？ 科学发展观是中国特色社会主义理论体系在新世纪新阶段的接续发展，是全面建设小康社会、加快推进社会主义现代化的根本指针，是发展中国特色社会主义必须长期坚持的指导思想。\n\n第一，**中国特色社会主义理论体系在新世纪新阶段的接续发展**。科学发展观是中国特色社会主义理论体系的重要组成部分，是马克思主义关于发展的世界观和方法论的集中体现，体现了历史唯物主义关于生产力是人类社会发展根本动力、人民是历史发展主体和人的全面发展的观点，体现了唯物辩证法关于普遍联系、辩证统一的原理以及关于人与自然关系的思想和整体观。它是中国共产党集体智慧的结晶，同邓小平理论、“三个代表”重要思想既一脉相承又与时俱进；科学发展观最鲜明的精神实质是解放思想、实事求是、与时俱进、求真务实。它进一步回答什么是社会主义、怎样建设社会主义和建设什么样的党、怎样建设党的问题，创造性回答了新形势下实现什么样的发展、怎样发展等问题，实现了党在指导思想上的又一次与时俱进。\n\n第二，**全面建设小康社会、加快推进社会主义现代化的根本指针**。科学发展观不仅是指导经济建设的理论，而且是指导各方面建设的理论；不仅是指导发展的理论，而且是指导党和国家全部工作的理论；不仅是推动工作的有力武器，而且是认识把握社会发展规律的世界观和方法论。它指导我们正确处理一系列重大关系，深化了对共产党执政规律、社会主义建设规律、人类社会发展规律的认识。科学发展观同马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想既一脉相承又与时俱进，是马克思主义中国化时代化的重大成果，是中国共产党集体智慧的结晶，是发展中国特色社会主义必须长期坚持的指导思想。 把它分两半：对理论，它是“接续发展”，接在邓小平理论、“三个代表”之后，集中体现发展的世界观和方法论，精神实质是十六个字；对实践，它是“根本指针”，管全部工作，深化三大规律。最容易被问住的是：它创造性回答“实现什么样的发展、怎样发展”。两层别混，先理论后实践。"}],"quiz":[{"no":1,"type":"single","stem":"（ ）给中国送来了马克思列宁主义，给苦苦探寻救亡图存出路的中国人民指明了前进方向、提供了全新选择。","opts":[{"l":"A","t":"鸦片战争","c":false},{"l":"B","t":"新文化运动","c":false},{"l":"C","t":"五四运动","c":false},{"l":"D","t":"十月革命","c":true}],"answer":"D","ansText":"十月革命","exp":"十月革命给中国送来了马克思列宁主义。D对应十月革命，鸦片战争、新文化运动、五四运动都不是“送来”源头。","official":false,"pno":1},{"no":2,"type":"single","stem":"1938年，（ ）在党的六届六中全会上作了《论新阶段》的报告，强调：“没有抽象的马克思主义，只有具体的马克思主义……”","opts":[{"l":"A","t":"毛泽东","c":true},{"l":"B","t":"任弼时","c":false},{"l":"C","t":"刘少奇","c":false},{"l":"D","t":"周恩来","c":false}],"answer":"A","ansText":"毛泽东","exp":"1938年六届六中全会上作《论新阶段》报告、提出“马克思主义中国化”的是毛泽东。A对，其他三人不是该报告作者。","official":false,"pno":2},{"no":3,"type":"single","stem":"党的十八大以来，以习近平同志为核心的党中央明确提出要不断推进（ ）。","opts":[{"l":"A","t":"社会主义现代化","c":false},{"l":"B","t":"马克思主义中国化时代化","c":true},{"l":"C","t":"“两个结合”","c":false},{"l":"D","t":"社会主义现代化强国","c":false}],"answer":"B","ansText":"马克思主义中国化时代化","exp":"党的十八大以来，党中央明确要不断推进马克思主义中国化时代化。B是规范表述；A、D是现代化目标，C是路径，不是“推进”的对象。","official":false,"pno":3},{"no":4,"type":"single","stem":"（ ）明确把“不断谱写马克思主义中国化时代化新篇章”作为当代中国共产党人的庄严历史责任，并提出了继续推进马克思主义中国化时代化的新要求。","opts":[{"l":"A","t":"党的十七大","c":false},{"l":"B","t":"党的十八大","c":false},{"l":"C","t":"党的十九大","c":false},{"l":"D","t":"党的二十大","c":true}],"answer":"D","ansText":"党的二十大","exp":"党的二十大明确把“不断谱写马克思主义中国化时代化新篇章”作为当代中国共产党人的庄严历史责任。D对应二十大，时间最新。","official":false,"pno":4},{"no":5,"type":"single","stem":"（ ）是马克思主义中国化时代化的第一次历史性飞跃。","opts":[{"l":"A","t":"毛泽东思想","c":true},{"l":"B","t":"邓小平理论","c":false},{"l":"C","t":"“三个代表”重要思想","c":false},{"l":"D","t":"科学发展观","c":false}],"answer":"A","ansText":"毛泽东思想","exp":"毛泽东思想是马克思主义中国化时代化的第一次历史性飞跃。A对应第一次，后面的邓小平理论等属于后续发展。","official":false,"pno":5},{"no":6,"type":"single","stem":"马克思主义中国化时代化的理论成果是一脉相承又（ ）的关系。","opts":[{"l":"A","t":"实事求是","c":false},{"l":"B","t":"与时俱进","c":true},{"l":"C","t":"独立自主","c":false},{"l":"D","t":"精益求精","c":false}],"answer":"B","ansText":"与时俱进","exp":"马克思主义中国化时代化的理论成果既一脉相承，又与时俱进。A、C是立场和方法，D不是固定搭配；只有B体现继承与发展的统一。","official":false,"pno":6},{"no":7,"type":"single","stem":"马克思主义中国化时代化的最新理论成果是（ ）。","opts":[{"l":"A","t":"毛泽东思想","c":false},{"l":"B","t":"科学发展观","c":false},{"l":"C","t":"习近平新时代中国特色社会主义思想","c":true},{"l":"D","t":"邓小平理论","c":false}],"answer":"C","ansText":"习近平新时代中国特色社会主义思想","exp":"习近平新时代中国特色社会主义思想是马克思主义中国化时代化的最新理论成果。C对应“最新”，A、B、D都是此前的理论成果。","official":false,"pno":7},{"no":8,"type":"single","stem":"（ ）的召开，实现了新中国成立以来党的历史上具有深远意义的伟大转折，开启了改革开放和社会主义现代化建设历史新时期。","opts":[{"l":"A","t":"中共十一届三中全会","c":true},{"l":"B","t":"中共十二大","c":false},{"l":"C","t":"中共十三大","c":false},{"l":"D","t":"中共十一届六中全会","c":false}],"answer":"A","ansText":"中共十一届三中全会","exp":"十一届三中全会作出把党和国家工作中心转移到经济建设上来、实行改革开放的历史性决策，是伟大转折。A对，其他会议时间或主题不符。","official":false,"pno":8},{"no":9,"type":"single","stem":"中国特色社会主义理论体系不包括（ ）。","opts":[{"l":"A","t":"邓小平理论","c":false},{"l":"B","t":"科学发展观","c":false},{"l":"C","t":"习近平新时代中国特色社会主义思想","c":false},{"l":"D","t":"毛泽东思想","c":true}],"answer":"D","ansText":"毛泽东思想","exp":"中国特色社会主义理论体系包括邓小平理论、“三个代表”重要思想、科学发展观、习近平新时代中国特色社会主义思想，不包括毛泽东思想。D符合题意。","official":false,"pno":9},{"no":10,"type":"single","stem":"中国共产党一经诞生，就把为中国人民谋幸福、为中华民族谋复兴确立为自己的初心使命。一百年来，中国共产党团结带领中国人民进行的一切奋斗、一切牺牲、一切创造，归结起来就是一个主题（ ）。","opts":[{"l":"A","t":"实现共同富裕","c":false},{"l":"B","t":"实现全面建成小康社会","c":false},{"l":"C","t":"实现社会主义现代化","c":false},{"l":"D","t":"实现中华民族伟大复兴","c":true}],"answer":"D","ansText":"实现中华民族伟大复兴","exp":"中国共产党百年来一切奋斗、牺牲、创造，归结起来就是一个主题：实现中华民族伟大复兴。D对，其余是阶段性目标或具体任务。","official":false,"pno":10},{"no":11,"type":"single","stem":"在中国共产党历史上，最早提出“马克思主义中国化”这个命题的是","opts":[{"l":"A","t":"李大钊","c":false},{"l":"B","t":"陈独秀","c":false},{"l":"C","t":"毛泽东","c":true},{"l":"D","t":"张闻天","c":false}],"answer":"C","ansText":"毛泽东","exp":"1938年毛泽东在党的六届六中全会上强调马克思主义中国化，标志着这一命题正式提出。C对，其他人物时间不符。","official":true,"pno":17},{"no":12,"type":"single","stem":"新民主主义革命理论是毛泽东思想的重要组成部分。下列关于新民主主义革命的认识，不正确的是（ ）。","opts":[{"l":"A","t":"它是毛泽东思想初步形成的主要标志","c":true},{"l":"B","t":"它是具有独创性的关于中国人民革命的理论","c":false},{"l":"C","t":"它是马克思主义中国化的重要理论成果","c":false},{"l":"D","t":"它是反映中国新民主主义革命客观规律的完备理论","c":false}],"answer":"A","ansText":"它是毛泽东思想初步形成的主要标志","exp":"毛泽东思想初步形成的标志是“农村包围城市、武装夺取政权”道路理论，新民主主义理论标志其成熟。题目问“不正确”，A应选。","official":true,"pno":18},{"no":13,"type":"single","stem":"毛泽东在下列哪篇文章中提出了“没有调查，就没有发言权”的著名论断","opts":[{"l":"A","t":"《湖南农民运动考察报告》","c":false},{"l":"B","t":"《井冈山的斗争》","c":false},{"l":"C","t":"《反对本本主义》","c":true},{"l":"D","t":"《实践论》","c":false}],"answer":"C","ansText":"《反对本本主义》","exp":"《反对本本主义》强调调查研究，提出“没有调查，就没有发言权”。C对；A、B、D虽也是毛泽东著作，但不是该论断出处。","official":true,"pno":19},{"no":14,"type":"single","stem":"在下列著作中，毛泽东把教条主义者比喻为“墙上芦苇，头重脚轻根底浅；山间竹笋嘴尖皮厚腹中空”的是","opts":[{"l":"A","t":"《改造我们的学习》","c":true},{"l":"B","t":"《整顿党的作风》","c":false},{"l":"C","t":"《反对本本主义》","c":false},{"l":"D","t":"《为人民服务》","c":false}],"answer":"A","ansText":"《改造我们的学习》","exp":"毛泽东在《改造我们的学习》中用“墙上芦苇”“山间竹笋”批评教条主义。A对，其余三篇不是该比喻出处。","official":true,"pno":20},{"no":15,"type":"single","stem":"下列哪一项不是毛泽东总结的中国共产党人区别于其他任何政党的显著标志","opts":[{"l":"A","t":"理论和实践相结合 的作风","c":false},{"l":"B","t":"和人民群众紧密地联系在一起的作风","c":false},{"l":"C","t":"自我批评的作风","c":false},{"l":"D","t":"统一战线的作风","c":true}],"answer":"D","ansText":"统一战线的作风","exp":"党的三大优良作风是理论联系实际、密切联系群众、批评与自我批评；统一战线是重要法宝，不是作风。D当选。","official":true,"pno":21},{"no":16,"type":"single","stem":"中国共产党的根本宗旨和一切工作的根本出发点是","opts":[{"l":"A","t":"全心全意 为人民服务","c":true},{"l":"B","t":"实事求是","c":false},{"l":"C","t":"批评与自我批评","c":false},{"l":"D","t":"理论联系实际","c":false}],"answer":"A","ansText":"全心全意 为人民服务","exp":"全心全意为人民服务是党的根本宗旨，也是党一切行动的根本出发点和落脚点。A对，其他是思想路线或党内作风。","official":true,"pno":22},{"no":17,"type":"single","stem":"下列哪项不是毛泽东思想的主要内容？","opts":[{"l":"A","t":"社会主义市场经济理论","c":true},{"l":"B","t":"新民主主义革命理论","c":false},{"l":"C","t":"社会主义革命和建设的理论","c":false},{"l":"D","t":"政策和策略的理论","c":false}],"answer":"A","ansText":"社会主义市场经济理论","exp":"毛泽东思想主要内容包括新民主主义革命、社会主义革命和建设、军队和军事战略、政策和策略、思想政治和文化工作、党的建设等理论。社会主义市场经济理论不属于，选A。","official":true,"pno":23},{"no":18,"type":"single","stem":"下列选项哪个不是毛泽东思想的活的灵魂？","opts":[{"l":"A","t":"独立自主","c":false},{"l":"B","t":"实事求是","c":false},{"l":"C","t":"群众路线","c":false},{"l":"D","t":"调查研究","c":true}],"answer":"D","ansText":"调查研究","exp":"毛泽东思想活的灵魂是实事求是、群众路线、独立自主。调查研究是重要方法，但不是“活的灵魂”三内容之一，选D。","official":true,"pno":24},{"no":19,"type":"single","stem":"新民主主义革命道路指的是（ ）","opts":[{"l":"A","t":"十月革命式的城市暴动","c":false},{"l":"B","t":"游击战和有利条件下的运动战","c":false},{"l":"C","t":"改良主义的议会选举","c":false},{"l":"D","t":"农村包围城市，武装夺取政权","c":true}],"answer":"D","ansText":"农村包围城市，武装夺取政权","exp":"中国革命走的是农村包围城市、武装夺取政权的道路。D完整；A是俄国模式，B只是作战方式，C是改良道路。","official":true,"pno":25},{"no":20,"type":"single","stem":"建国初年我国用（ ）的方法改造资本主义工商业。","opts":[{"l":"A","t":"四马分肥","c":false},{"l":"B","t":"暴力剥夺","c":false},{"l":"C","t":"和平赎买","c":true},{"l":"D","t":"加工订货","c":false}],"answer":"C","ansText":"和平赎买","exp":"和平赎买是国家有偿地把私营企业逐步变为国营企业，不是一次性巨额补偿。C对；A、D是具体分配或经营形式，B与我国做法相反。","official":true,"pno":26},{"no":21,"type":"single","stem":"下列哪项不是我国社会主义改造的历史经验？","opts":[{"l":"A","t":"坚持社会主义工业化建设与社会主义改造同时并举","c":false},{"l":"B","t":"用和平方法进行改造","c":false},{"l":"C","t":"采取积极引导、逐步过渡的方式","c":false},{"l":"D","t":"暴力剥夺、行政强制的方式","c":true}],"answer":"D","ansText":"暴力剥夺、行政强制的方式","exp":"我国社会主义改造坚持工业化与改造同时并举、积极引导逐步过渡、用和平方法进行。题目问“不是”，D暴力剥夺、行政强制与史实相反。","official":true,"pno":27},{"no":22,"type":"single","stem":"（ ）标志着党探索中国社会主义建设道路的良好开端？","opts":[{"l":"A","t":"《论十大关系》","c":true},{"l":"B","t":"《关于正确处理人民内部矛盾的问题》","c":false},{"l":"C","t":"《关于国家资本主义经济》","c":false},{"l":"D","t":"《新民主主义论》","c":false}],"answer":"A","ansText":"《论十大关系》","exp":"《论十大关系》以苏联经验为鉴戒，初步总结我国社会主义建设经验，是探索适合中国情况的社会主义道路的良好开端。A对。","official":true,"pno":28},{"no":23,"type":"single","stem":"毛泽东认为对于人民内部矛盾的正确处理方法是（ ）","opts":[{"l":"A","t":"说服","c":true},{"l":"B","t":"专政","c":false},{"l":"C","t":"镇压","c":false},{"l":"D","t":"整风","c":false}],"answer":"A","ansText":"说服","exp":"人民内部矛盾是非对抗性的，要用民主方法处理，具体就是讨论、批评、说服教育。A“说服”对；专政、镇压是处理敌我矛盾的。","official":true,"pno":29},{"no":24,"type":"single","stem":"下列哪项不是毛泽东等第一代领导人提出的中国工业化思想？","opts":[{"l":"A","t":"以农业为基础，以工业为主导","c":false},{"l":"B","t":"为实现“四化”而实行“两步走”的发展战略","c":false},{"l":"C","t":"在综合平衡中稳步前进的方针","c":false},{"l":"D","t":"深化要素市场化改革","c":true}],"answer":"D","ansText":"深化要素市场化改革","exp":"第一代领导人讲的是以农为基础、以工为主导、综合平衡稳步前进、“两步走”实现四化等。D“深化要素市场化改革”是改革开放后的表述，不属于，选D。","official":true,"pno":30},{"no":25,"type":"single","stem":"下列哪项不是毛泽东提出的“两参一改三结合”的内容？","opts":[{"l":"A","t":"职工代表大会制度","c":true},{"l":"B","t":"干部参加劳动，工人参加管理","c":false},{"l":"C","t":"改革不合理的规章制度","c":false},{"l":"D","t":"工人群众、领导干部和技术人员三结合","c":false}],"answer":"A","ansText":"职工代表大会制度","exp":"“两参一改三结合”指干部参加劳动、工人参加管理，改革不合理规章制度，工人、干部和技术人员三结合。A职工代表大会不在其中。","official":true,"pno":31},{"no":26,"type":"single","stem":"党的八大确立的社会主要矛盾是（ ）","opts":[{"l":"A","t":"资产阶级和工人阶级之间的矛盾","c":false},{"l":"B","t":"地主阶级和农民阶级之间的矛盾","c":false},{"l":"C","t":"人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾","c":false},{"l":"D","t":"人民对于建立先进的工业国的要求同落后的农业国的现实之间的矛盾","c":true}],"answer":"D","ansText":"人民对于建立先进的工业国的要求同落后的农业国的现实之间的矛盾","exp":"党的八大指出，我国主要矛盾已是人民对先进工业国的要求同落后农业国现实之间的矛盾。D对；C是新时代主要矛盾，A、B不符合八大判断。","official":true,"pno":32},{"no":27,"type":"single","stem":"正式把毛泽东思想写入党章，并确立为党必须长期坚持的指导思想的是在（ ）","opts":[{"l":"A","t":"遵义会议","c":false},{"l":"B","t":"党的六届六中全会","c":false},{"l":"C","t":"党的七大","c":true},{"l":"D","t":"党的七届二中全会","c":false}],"answer":"C","ansText":"党的七大","exp":"1945年党的七大将毛泽东思想写入党章，确立为党必须长期坚持的指导思想。C对；遵义会议、六届六中全会、七届二中全会均未完成这一程序。","official":true,"pno":33},{"no":28,"type":"single","stem":"（）确定了实行土地革命和武装起义的方针","opts":[{"l":"A","t":"洛川会议","c":false},{"l":"B","t":"遵义会议","c":false},{"l":"C","t":"党的七大","c":false},{"l":"D","t":"八七会议","c":true}],"answer":"D","ansText":"八七会议","exp":"八七会议在革命危急关头确定土地革命和武装起义的方针。D对；洛川会议谈全面抗战路线，遵义会议解决军事和组织问题，七大在1945年。","official":true,"pno":34},{"no":29,"type":"single","stem":"（）是毛泽东思想的精髓","opts":[{"l":"A","t":"群众路线","c":false},{"l":"B","t":"实事求是","c":true},{"l":"C","t":"统一战线","c":false},{"l":"D","t":"独立自主","c":false}],"answer":"B","ansText":"实事求是","exp":"实事求是是毛泽东思想的基本点，也是毛泽东思想的精髓。B对；群众路线、独立自主是活的灵魂的其他方面，统一战线是重要法宝。","official":true,"pno":35},{"no":30,"type":"single","stem":"（）从组织上确立了党对军队的领导，是 建设无产阶级领导的新型人民军队的重要开端","opts":[{"l":"A","t":"秋收起义","c":false},{"l":"B","t":"延安整风","c":false},{"l":"C","t":"三湾改编","c":true},{"l":"D","t":"八七会议","c":false}],"answer":"C","ansText":"三湾改编","exp":"三湾改编把支部建在连上、成立士兵委员会，从组织上确立了党对军队的领导。C对；秋收起义是武装起义，八七会议定方针，延安整风是党内教育。","official":true,"pno":36},{"no":31,"type":"single","stem":"近代中国的基本国情是（ ）","opts":[{"l":"A","t":"半殖民地","c":false},{"l":"B","t":"半封建","c":false},{"l":"C","t":"半殖民地半封建","c":true},{"l":"D","t":"殖民地","c":false}],"answer":"C","ansText":"半殖民地半封建","exp":"近代中国社会性质是半殖民地半封建社会，既受帝国主义支配，又保留封建制度。C对；A、B各说一半，D错误。","official":true,"pno":45},{"no":32,"type":"single","stem":"近代中国最主要的矛盾是（ ）","opts":[{"l":"A","t":"帝国主义和中华民族的矛盾","c":true},{"l":"B","t":"封建主义和人民大众的矛盾","c":false},{"l":"C","t":"官僚资本主义和人民大众的矛盾","c":false},{"l":"D","t":"帝国主义和官僚资本主义的矛盾","c":false}],"answer":"A","ansText":"帝国主义和中华民族的矛盾","exp":"近代中国最主要的矛盾是帝国主义和中华民族的矛盾，封建主义与人民大众的矛盾也重要但不是最主要。A对。","official":true,"pno":46},{"no":33,"type":"single","stem":"中国资产阶级民主革命进入新民主主义革命的崭新阶段的标志是( )","opts":[{"l":"A","t":"十月革命","c":false},{"l":"B","t":"五四运动","c":true},{"l":"C","t":"新文化运动","c":false},{"l":"D","t":"辛亥革命","c":false}],"answer":"B","ansText":"五四运动","exp":"五四运动中工人阶级登上政治舞台，标志着中国资产阶级民主革命进入新民主主义革命阶段。B对；十月革命是外部影响，新文化运动和辛亥革命在此前。","official":true,"pno":47},{"no":34,"type":"single","stem":"新民主主义革命的总路线是在（ ）提出的","opts":[{"l":"A","t":"《中国革命和中国共产党》","c":false},{"l":"B","t":"《新民主主义论》","c":false},{"l":"C","t":"《在晋绥干部会议上的讲话》","c":true},{"l":"D","t":"《论联合政府》","c":false}],"answer":"C","ansText":"《在晋绥干部会议上的讲话》","exp":"1948年毛泽东《在晋绥干部会议上的讲话》完整提出新民主主义革命总路线。C对；A、B是理论形成重要文献，D是1945年讲联合政府。","official":true,"pno":48},{"no":35,"type":"single","stem":"新民主主义革命的首要对象是（ ）","opts":[{"l":"A","t":"帝国主义","c":true},{"l":"B","t":"封建主义","c":false},{"l":"C","t":"官僚资本主义","c":false},{"l":"D","t":"民族资本主义","c":false}],"answer":"A","ansText":"帝国主义","exp":"新民主主义革命的首要对象是帝国主义，因为帝国主义是中国近代贫穷落后的总根源。A对；封建主义、官僚资本主义也是对象，但不是首要。","official":true,"pno":49},{"no":36,"type":"single","stem":"帝国主义统治中国和封建军阀实行专制统治的社会基础是（ ）","opts":[{"l":"A","t":"帝国主义","c":false},{"l":"B","t":"封建地主阶级","c":true},{"l":"C","t":"官僚资本主义","c":false},{"l":"D","t":"民族资产阶级","c":false}],"answer":"B","ansText":"封建地主阶级","exp":"封建地主阶级是帝国主义统治中国和封建军阀实行专制统治的社会基础。B对；帝国主义是对象，官僚资产阶级、民族资产阶级不是这一基础。","official":true,"pno":50},{"no":37,"type":"single","stem":"中国革命最基本的动力是（ ）","opts":[{"l":"A","t":"无产阶级","c":true},{"l":"B","t":"农民","c":false},{"l":"C","t":"城市小资产阶级","c":false},{"l":"D","t":"民族资产阶级","c":false}],"answer":"A","ansText":"无产阶级","exp":"无产阶级是中国革命最基本的动力，代表先进生产力，且具有最坚决彻底的革命性。A对；农民是主力军，城市小资产阶级、民族资产阶级是同盟者。","official":true,"pno":51},{"no":38,"type":"single","stem":"中国革命的主力军是（ ）","opts":[{"l":"A","t":"无产阶级","c":false},{"l":"B","t":"农民","c":true},{"l":"C","t":"城市小资产阶级","c":false},{"l":"D","t":"民族资产阶级","c":false}],"answer":"B","ansText":"农民","exp":"农民占中国人口绝大多数，受压迫最深，是中国革命的主力军。B对；无产阶级是领导力量，城市小资产阶级和民族资产阶级是同盟者。","official":true,"pno":52},{"no":39,"type":"single","stem":"毛泽东建军思想的核心是（ ）","opts":[{"l":"A","t":"坚持党对军队的绝对领导","c":true},{"l":"B","t":"坚持全心全意为人民服务","c":false},{"l":"C","t":"开展革命的政治工作","c":false},{"l":"D","t":"坚持正确的战略战术原则","c":false}],"answer":"A","ansText":"坚持党对军队的绝对领导","exp":"毛泽东建军思想的核心是坚持党对军队的绝对领导，确保军队听党指挥。A对；为人民服务是宗旨，政治工作、战略战术都服务于这一核心。","official":true,"pno":53},{"no":40,"type":"single","stem":"新民主主义革命的领导力量是（ ）","opts":[{"l":"A","t":"无产阶级","c":true},{"l":"B","t":"农民","c":false},{"l":"C","t":"城市小资产阶级","c":false},{"l":"D","t":"民族资产阶级","c":false}],"answer":"A","ansText":"无产阶级","exp":"新民主主义革命由无产阶级领导，无产阶级通过中国共产党实现领导权。A对；农民、城市小资产阶级、民族资产阶级都是同盟者。","official":true,"pno":54},{"no":41,"type":"single","stem":"新民主主义革命的主要内容是（ ）","opts":[{"l":"A","t":"没收封建土地阶级的土地归农民所有","c":true},{"l":"B","t":"没收官僚资产阶级的垄断资本归新民主主义国家所有","c":false},{"l":"C","t":"保护民族工商业","c":false},{"l":"D","t":"推翻帝国主义统治","c":false}],"answer":"A","ansText":"没收封建土地阶级的土地归农民所有","exp":"新民主主义革命的主要内容是没收封建地主阶级的土地归农民所有，解决农民土地问题。A对；B、C是经济纲领的其他内容，D是革命对象。","official":true,"pno":55},{"no":42,"type":"single","stem":"新民主主义革命道路是（ ）","opts":[{"l":"A","t":"城市暴动","c":false},{"l":"B","t":"农村包围城市","c":false},{"l":"C","t":"武装夺取政权","c":false},{"l":"D","t":"农村包围城市，武装夺取政权","c":true}],"answer":"D","ansText":"农村包围城市，武装夺取政权","exp":"新民主主义革命道路是农村包围城市、武装夺取政权，把工作重心放在农村。D对；A是俄国模式，B、C只说了道路的一部分。","official":true,"pno":56},{"no":43,"type":"single","stem":"中华人民共和国的成立，标志着中国已从半殖民地半封建社会进入到","opts":[{"l":"A","t":"资本主义社会","c":false},{"l":"B","t":"新民主主义社会","c":true},{"l":"C","t":"社会主义社会","c":false},{"l":"D","t":"社会主义初级阶段","c":false}],"answer":"B","ansText":"新民主主义社会","exp":"1949年新中国成立，标志着中国从半殖民地半封建社会进入新民主主义社会。B对；社会主义制度是1956年改造基本完成后确立的。","official":false,"pno":62},{"no":44,"type":"single","stem":"新民主主义社会形态是","opts":[{"l":"A","t":"独立的社会形态","c":false},{"l":"B","t":"半独立的社会形态","c":false},{"l":"C","t":"过渡性的社会形态","c":true},{"l":"D","t":"半独立半过渡的社会形态","c":false}],"answer":"C","ansText":"过渡性的社会形态","exp":"新民主主义社会不是独立的社会形态，而是向社会主义过渡的过渡性社会。C对；A、B、D都不符合这一性质。","official":false,"pno":63},{"no":45,"type":"single","stem":"在新民主主义经济成分中，具有社会主义性质的是","opts":[{"l":"A","t":"国营经济","c":true},{"l":"B","t":"合作社经济","c":false},{"l":"C","t":"个体经济","c":false},{"l":"D","t":"国家资本主义经济和私人资本主义经济","c":false}],"answer":"A","ansText":"国营经济","exp":"新民主主义经济成分中，国营经济具有社会主义性质，掌握国家经济命脉。A对；合作社经济是半社会主义，个体经济属于个体私有，国家资本主义带有社会主义因素。","official":false,"pno":64},{"no":46,"type":"single","stem":"建国初期，随着土地改革的基本完成，我国社会主要矛盾逐步变为","opts":[{"l":"A","t":"工人阶级和地主阶级的矛盾","c":false},{"l":"B","t":"工人阶级和农民阶级的矛盾","c":false},{"l":"C","t":"工人阶级和小资产阶级的矛盾","c":false},{"l":"D","t":"工人阶级和资产阶级的矛盾","c":true}],"answer":"D","ansText":"工人阶级和资产阶级的矛盾","exp":"土地改革完成后，工人阶级和资产阶级的矛盾逐步成为国内主要矛盾。D对；A、B、C是土改前或土改中的矛盾。","official":false,"pno":65},{"no":47,"type":"single","stem":"过渡时期总路线的主体是","opts":[{"l":"A","t":"实现社会主义工业化","c":true},{"l":"B","t":"实现对农业的社会主义改造","c":false},{"l":"C","t":"实现对手工业的社会主义改造","c":false},{"l":"D","t":"实现对资本主义工商业的社会主义改造","c":false}],"answer":"A","ansText":"实现社会主义工业化","exp":"过渡时期总路线以社会主义工业化为主体，以三大改造为两翼。A对；B、C、D是三大改造的内容。","official":false,"pno":66},{"no":48,"type":"single","stem":"在农业社会主义改造中具有半社会主义性质的发展阶段是","opts":[{"l":"A","t":"发展互助组","c":false},{"l":"B","t":"建立初级社","c":true},{"l":"C","t":"发展高级社","c":false},{"l":"D","t":"实行家庭联产承包责任制","c":false}],"answer":"B","ansText":"建立初级社","exp":"农业改造中，互助组是社会主义萌芽，初级社是半社会主义性质，高级社是完全社会主义性质。B对。","official":false,"pno":67},{"no":49,"type":"single","stem":"我国对资本主义工商业社会主义改造采取的政策是","opts":[{"l":"A","t":"互助合作","c":false},{"l":"B","t":"计划订货","c":false},{"l":"C","t":"和平赎买","c":true},{"l":"D","t":"统购包销","c":false}],"answer":"C","ansText":"和平赎买","exp":"我国对资本主义工商业改造采取和平赎买政策，逐步把私有制变为公有制。C对；互助合作针对农民和手工业者，计划订货、统购包销是国家资本主义形式。","official":false,"pno":68},{"no":50,"type":"single","stem":"社会主义改造围绕的中心任务是","opts":[{"l":"A","t":"引导个体农业走集体化道路","c":false},{"l":"B","t":"引导个体手工业者走集体化道路","c":false},{"l":"C","t":"改造私人资本主义工商业","c":false},{"l":"D","t":"社会主义工业化建设","c":true}],"answer":"D","ansText":"社会主义工业化建设","exp":"社会主义改造围绕社会主义工业化这个中心任务展开，改造是为了更好发展生产力。D对；A、B、C是改造的具体方面。","official":false,"pno":69},{"no":51,"type":"single","stem":"高级形式的国家资本主义是","opts":[{"l":"A","t":"经销代销","c":false},{"l":"B","t":"统购包销","c":false},{"l":"C","t":"互助合作","c":false},{"l":"D","t":"公私合营","c":true}],"answer":"D","ansText":"公私合营","exp":"高级形式的国家资本主义是公私合营，从个别合营发展为全行业公私合营。D对；经销代销、统购包销等是初级形式。","official":false,"pno":70},{"no":52,"type":"single","stem":"在农业的社会主义改造中，党在农村的依靠力量是","opts":[{"l":"A","t":"富农","c":false},{"l":"B","t":"雇农","c":false},{"l":"C","t":"上中农","c":false},{"l":"D","t":"贫下中农","c":true}],"answer":"D","ansText":"贫下中农","exp":"农业改造中党在农村依靠贫农、下中农，团结中农。D对；富农是改造对象，上中农是团结对象，A、B、C均非“依靠力量”的标准答案。","official":false,"pno":71},{"no":53,"type":"single","stem":"我国社会主义改造基本完成是在","opts":[{"l":"A","t":"1949年","c":false},{"l":"B","t":"1952年","c":false},{"l":"C","t":"1956年","c":true},{"l":"D","t":"1978年","c":false}],"answer":"C","ansText":"1956年","exp":"1956年底我国社会主义改造基本完成，社会主义制度在中国基本建立。C对；1949年是新中国成立，1952年土改基本完成，1978年改革开放开始。","official":false,"pno":72},{"no":54,"type":"single","stem":"社会主义基本制度在中国的确立的标志是","opts":[{"l":"A","t":"新民主主义革命的胜利","c":false},{"l":"B","t":"社会主义改造的基本完成","c":true},{"l":"C","t":"新中国的成立","c":false},{"l":"D","t":"全国大陆的解放","c":false}],"answer":"B","ansText":"社会主义改造的基本完成","exp":"社会主义改造基本完成，公有制成为主体，标志着社会主义基本制度在中国确立。B对；新中国成立、新民主主义革命胜利、大陆解放都还没完成社会主义改造。","official":false,"pno":73},{"no":55,"type":"single","stem":"《中华人民共和国宪法》的制定和颁布施行是在","opts":[{"l":"A","t":"1949年","c":false},{"l":"B","t":"1952年","c":false},{"l":"C","t":"1954年","c":true},{"l":"D","t":"1956年","c":false}],"answer":"C","ansText":"1954年","exp":"1954年第一届全国人民代表大会通过《中华人民共和国宪法》，这是新中国第一部社会主义类型宪法。C对；1949年《共同纲领》起临时宪法作用。","official":false,"pno":74},{"no":56,"type":"single","stem":"我国阶级剥削制度被消灭的标志是","opts":[{"l":"A","t":"中华人民共和国的成立","c":false},{"l":"B","t":"全国大陆的解放","c":false},{"l":"C","t":"土地改革的完成","c":false},{"l":"D","t":"社会主义改造的基本完成","c":true}],"answer":"D","ansText":"社会主义改造的基本完成","exp":"社会主义改造基本完成，剥削制度被消灭，剥削阶级作为阶级不再存在。D对；新中国成立、大陆解放、土改完成都还没消灭私有制剥削。","official":false,"pno":75},{"no":57,"type":"single","stem":"对个体农业和手工业实行社会主义改造的方针是","opts":[{"l":"A","t":"趁热打铁，积极领导","c":false},{"l":"B","t":"自愿互利，国家帮助","c":false},{"l":"C","t":"积极领导，稳步前进","c":true},{"l":"D","t":"国家帮助，典型示范","c":false}],"answer":"C","ansText":"积极领导，稳步前进","exp":"对个体农业和手工业改造，党坚持积极领导、稳步前进的方针。C对；自愿互利、典型示范和国家帮助是原则或方法，不是方针表述。","official":false,"pno":76},{"no":58,"type":"single","stem":"对资本主义工商业进行社会主义改造的主要方法是","opts":[{"l":"A","t":"和平赎买","c":true},{"l":"B","t":"统购统销","c":false},{"l":"C","t":"公私合营","c":false},{"l":"D","t":"合作化","c":false}],"answer":"A","ansText":"和平赎买","exp":"对资本主义工商业改造的主要方法是和平赎买，通过国家资本主义逐步过渡。A对；统购统销、公私合营等是形式或具体做法。","official":false,"pno":77},{"no":59,"type":"single","stem":"调动一切积极因素为社会主义事业服务，必须坚持（）","opts":[{"l":"A","t":"独立自主","c":false},{"l":"B","t":"中国共产党的领导","c":true},{"l":"C","t":"社会主义","c":false},{"l":"D","t":"对外开放","c":false}],"answer":"B","ansText":"中国共产党的领导","exp":"调动一切积极因素为社会主义事业服务，必须坚持中国共产党的领导，这是根本保证。B对；独立自主、社会主义、对外开放都不是此处固定搭配。","official":false,"pno":87},{"no":60,"type":"single","stem":"调动一切积极因素为社会主义事业服务，必须发展（）","opts":[{"l":"A","t":"社会主义经济","c":false},{"l":"B","t":"社会主义文化","c":false},{"l":"C","t":"社会主义民主政治","c":true},{"l":"D","t":"社会主义德治","c":false}],"answer":"C","ansText":"社会主义民主政治","exp":"调动一切积极因素，必须发展社会主义民主政治，让人民当家作主、参与国家和社会管理。C对；经济、文化等是其他建设领域。","official":false,"pno":88},{"no":61,"type":"single","stem":"调动一切（）为社会主义事业服务，是党关于社会主义建设的一条极为重要的方针。","opts":[{"l":"A","t":"重要因素","c":false},{"l":"B","t":"积极因素","c":true},{"l":"C","t":"有利因素","c":false},{"l":"D","t":"有利条件","c":false}],"answer":"B","ansText":"积极因素","exp":"题干空格处的固定搭配是“一切积极因素”，指工人、农民、知识分子等一切可以团结的力量。B对，其他说法不搭配。","official":false,"pno":89},{"no":62,"type":"single","stem":"毛泽东所作的（）的报告，系统论述了社会主义社会矛盾的理论","opts":[{"l":"A","t":"《矛盾论》","c":false},{"l":"B","t":"《实践论》","c":false},{"l":"C","t":"《关于正确处理人民内部矛盾的问题》","c":true},{"l":"D","t":"《论十大关系》","c":false}],"answer":"C","ansText":"《关于正确处理人民内部矛盾的问题》","exp":"《关于正确处理人民内部矛盾的问题》系统论述了社会主义社会矛盾理论，区分两类矛盾。C对；《矛盾论》《实践论》是哲学著作，《论十大关系》讲建设道路。","official":false,"pno":90},{"no":63,"type":"single","stem":"党的八大正确分析了中国社会主要矛盾的变化，指出我国社会主要矛盾，已经是人民对于建立先进的工业国的要求同落后的（）的现实之间的矛盾","opts":[{"l":"A","t":"经济","c":false},{"l":"B","t":"农业经济","c":false},{"l":"C","t":"农业国","c":true},{"l":"D","t":"工业经济","c":false}],"answer":"C","ansText":"农业国","exp":"党的八大指出，我国主要矛盾是人民对建立先进工业国的要求同落后农业国现实之间的矛盾。C对，A、B、D都不是“落后”的规范搭配。","official":false,"pno":91},{"no":64,"type":"single","stem":"党的八大正确分析了中国社会主要矛盾的变化，指出我国社会主要矛盾，已经是人民对于（）迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾","opts":[{"l":"A","t":"经济","c":false},{"l":"B","t":"文化","c":false},{"l":"C","t":"生态","c":false},{"l":"D","t":"经济文化","c":true}],"answer":"D","ansText":"经济文化","exp":"八大同时指出，主要矛盾也是人民对经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾。D对，其他选项不完整。","official":false,"pno":92},{"no":65,"type":"single","stem":"敌我矛盾是根本利益对立基础上的矛盾，因而是（）的矛盾","opts":[{"l":"A","t":"对抗性","c":true},{"l":"B","t":"非对抗性","c":false},{"l":"C","t":"对立性","c":false},{"l":"D","t":"非对立性","c":false}],"answer":"A","ansText":"对抗性","exp":"敌我矛盾建立在根本利益对立基础上，因而是对抗性矛盾，要用专政方法解决。A对；非对抗性对应人民内部矛盾。","official":false,"pno":93},{"no":66,"type":"single","stem":"人民内部矛盾是在人民根本利益一致基础上的矛盾，因而是（）的矛盾","opts":[{"l":"A","t":"对抗性","c":false},{"l":"B","t":"非对抗性","c":true},{"l":"C","t":"对立性","c":false},{"l":"D","t":"非对立性","c":false}],"answer":"B","ansText":"非对抗性","exp":"人民内部矛盾建立在根本利益一致基础上，因而是非对抗性矛盾，要用民主方法解决。B对；A对应敌我矛盾。","official":false,"pno":94},{"no":67,"type":"single","stem":"关于正确处理人民内部矛盾的方针，用（）的方法解决人民内部矛盾，这是一个总方针","opts":[{"l":"A","t":"专政","c":false},{"l":"B","t":"法治","c":false},{"l":"C","t":"民主","c":true},{"l":"D","t":"德治","c":false}],"answer":"C","ansText":"民主","exp":"处理人民内部矛盾的总方针是民主，具体用讨论、批评、说服教育的方法。C对；专政针对敌我矛盾，法治、德治不是这里的总方针。","official":false,"pno":95},{"no":68,"type":"single","stem":"关于正确处理人民内部矛盾的问题是社会主义国家（）生活的主题。","opts":[{"l":"A","t":"经济","c":false},{"l":"B","t":"政治","c":true},{"l":"C","t":"文化","c":false},{"l":"D","t":"社会","c":false}],"answer":"B","ansText":"政治","exp":"正确处理人民内部矛盾是社会主义国家政治生活的主题。B对；经济、文化、社会不是这一命题的规范表述。","official":false,"pno":96},{"no":69,"type":"single","stem":"实现（）是中国近代以来历史发展的必然要求，也是民族独立和国家富强的必要条件。","opts":[{"l":"A","t":"现代化","c":false},{"l":"B","t":"工业化","c":true},{"l":"C","t":"机械化","c":false},{"l":"D","t":"信息化","c":false}],"answer":"B","ansText":"工业化","exp":"实现工业化是中国近代以来历史发展的必然要求，也是民族独立和国家富强的必要条件。B对；现代化、机械化、信息化都不是本题的固定表述。","official":false,"pno":97},{"no":70,"type":"single","stem":"（），为我国实现工业化提供了根本的政治前提。","opts":[{"l":"A","t":"中华人民共和国的成立","c":true},{"l":"B","t":"中华民族的独立","c":false},{"l":"C","t":"抗日战争胜利","c":false},{"l":"D","t":"解放战争胜利","c":false}],"answer":"A","ansText":"中华人民共和国的成立","exp":"中华人民共和国成立，结束了半殖民地半封建社会，为我国实现工业化提供了根本政治前提。A对；民族独立是重要条件，抗战胜利、解放战争胜利都不是“根本政治前提”的规范表述。","official":false,"pno":98},{"no":71,"type":"single","stem":"走中国工业化道路，必须调整和完善（）。","opts":[{"l":"A","t":"分配制度","c":false},{"l":"B","t":"所有制结构","c":true},{"l":"C","t":"经济体制","c":false},{"l":"D","t":"运行机制","c":false}],"answer":"B","ansText":"所有制结构","exp":"走中国工业化道路，必须调整和完善所有制结构，使国营、集体、个体等多种经济成分各得其所。B对；分配制度、经济体制、运行机制不是这里的规范表述。","official":false,"pno":99},{"no":72,"type":"single","stem":"（）是无产阶级政党的根本政治原则，是指导党内生活的基本准则。","opts":[{"l":"A","t":"党内民主","c":false},{"l":"B","t":"民主集中制","c":true},{"l":"C","t":"民主制度","c":false},{"l":"D","t":"代表制度","c":false}],"answer":"B","ansText":"民主集中制","exp":"民主集中制是无产阶级政党的根本政治原则，也是指导党内生活的基本准则。B对；党内民主是重要内容，民主制度、代表制度不是这一固定表述。","official":false,"pno":100},{"no":73,"type":"single","stem":"()以后，以邓小平同志为主要代表的中国共产党人，领导全党和全国人民，结合中国实际，不断探索和回答什么是社会主义、怎样建设社会主义这一基本问题，开创了中国特色社会主义的伟大事业。","opts":[{"l":"A","t":"党的七届二中全会","c":false},{"l":"B","t":"党的十一届三中全会","c":true},{"l":"C","t":"党的十二大","c":false},{"l":"D","t":"党的十三大","c":false}],"answer":"B","ansText":"党的十一届三中全会","exp":"党的十一届三中全会后，以邓小平为主要代表的中国共产党人开创了中国特色社会主义。B对；七届二中全会、十二大、十三大都在这之后或主题不同。","official":false,"pno":109},{"no":74,"type":"single","stem":"党的十八大以来，世界之变、时代之变、历史之变正以前所未有的方式展开，（）加速演进。","opts":[{"l":"A","t":"中华民族伟大复兴战略全局","c":false},{"l":"B","t":"世界百年未有之大变局","c":true},{"l":"C","t":"五位一体总体布局","c":false},{"l":"D","t":"多极化国际格局","c":false}],"answer":"B","ansText":"世界百年未有之大变局","exp":"党的十八大以来，世界百年未有之大变局加速演进。B对；A是民族复兴战略全局，C是总体布局，D是国际格局表述。","official":false,"pno":110},{"no":75,"type":"single","stem":"以江泽民同志为主要代表的中国共产党人科学判断党的历史方位、深刻总结历史经验，创造性地回答了（）这一重大问题。","opts":[{"l":"A","t":"什么是社会主义、怎样建设社会主义","c":false},{"l":"B","t":"建设什么样的党、怎样建设党","c":true},{"l":"C","t":"实现什么样的发展、怎样发展","c":false},{"l":"D","t":"坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义","c":false}],"answer":"B","ansText":"建设什么样的党、怎样建设党","exp":"以江泽民为主要代表的中国共产党人创造性地回答了建设什么样的党、怎样建设党这一重大问题。B对；A是邓小平理论，C是科学发展观，D是习近平新时代中国特色社会主义思想。","official":false,"pno":111},{"no":76,"type":"single","stem":"1984年，党的十二届三中全会作出了《中共中央关于经济体制改革的决定》，提出了社会主义经济是在公有制基础上的（）。","opts":[{"l":"A","t":"计划经济","c":false},{"l":"B","t":"有计划的商品经济","c":true},{"l":"C","t":"市场经济","c":false},{"l":"D","t":"商品经济","c":false}],"answer":"B","ansText":"有计划的商品经济","exp":"1984年党的十二届三中全会提出，社会主义经济是在公有制基础上的有计划的商品经济。B对；计划经济、市场经济、商品经济都不是完整规范表述。","official":false,"pno":112},{"no":77,"type":"single","stem":"1987年召开的党的十三大第一次比较系统地论述了我国（）理论。","opts":[{"l":"A","t":"改革开放新时期","c":false},{"l":"B","t":"社会主义建设新时期","c":false},{"l":"C","t":"中国特色社会主义新时代","c":false},{"l":"D","t":"社会主义初级阶段","c":true}],"answer":"D","ansText":"社会主义初级阶段","exp":"1987年党的十三大第一次比较系统地论述了社会主义初级阶段理论。D对；改革开放新时期、社会主义建设新时期、新时代都不是这一理论名称。","official":false,"pno":113},{"no":78,"type":"single","stem":"2007年，（）对科学发展观的理论定位、理论依据、理论内涵作了全面阐述，把科学发展观写入党章。","opts":[{"l":"A","t":"党的十五大","c":false},{"l":"B","t":"党的十六大","c":false},{"l":"C","t":"党的十七大","c":true},{"l":"D","t":"党的十八大","c":false}],"answer":"C","ansText":"党的十七大","exp":"2007年党的十七大对科学发展观的理论定位、理论依据和理论内涵作了全面阐述，并把科学发展观写入党章。C对。","official":false,"pno":114},{"no":79,"type":"single","stem":"党的（）正式提出“邓小平理论”这一概念，深刻阐述了邓小平理论的历史地位和指导意义","opts":[{"l":"A","t":"十二大","c":false},{"l":"B","t":"十三大","c":false},{"l":"C","t":"十四大","c":false},{"l":"D","t":"十五大","c":true}],"answer":"D","ansText":"十五大","exp":"1997年党的十五大正式提出“邓小平理论”概念，并深刻阐述其历史地位和指导意义。D对；十二大、十三大、十四大尚未使用这一概念。","official":false,"pno":115},{"no":80,"type":"single","stem":"邓小平( )南方谈话，科学总结党的十一届三中全会以来的实践探索和基本经验。","opts":[{"l":"A","t":"1991年","c":false},{"l":"B","t":"1992年","c":true},{"l":"C","t":"1993年","c":false},{"l":"D","t":"1994年","c":false}],"answer":"B","ansText":"1992年","exp":"1992年邓小平南方谈话，科学总结十一届三中全会以来的实践探索和基本经验，推动改革开放进入新阶段。B对。","official":false,"pno":121},{"no":81,"type":"single","stem":"( )把邓小平理论同马克思列宁主义、毛泽东思想一起作为党的指导思想写入党章。","opts":[{"l":"A","t":"党的十四大","c":false},{"l":"B","t":"党的十五大","c":true},{"l":"C","t":"党的十六大","c":false},{"l":"D","t":"党的十七大","c":false}],"answer":"B","ansText":"党的十五大","exp":"1997年党的十五大把邓小平理论同马克思列宁主义、毛泽东思想一起，作为党的指导思想写入党章。B对；十四大、十六大、十七大不是这一时间点。","official":false,"pno":122},{"no":82,"type":"single","stem":"1992年邓小平南方讲话，深刻回答了长期束缚人们思想的许多认识问题，突出的是（）","opts":[{"l":"A","t":"发展速度与提高经济效益的问题","c":false},{"l":"B","t":"依法治国与加强党的领导的问题","c":false},{"l":"C","t":"物质文明建设与精神文明建设问题","c":false},{"l":"D","t":"姓“资”姓“社”问题","c":true}],"answer":"D","ansText":"姓“资”姓“社”问题","exp":"1992年南方谈话突出回答了姓“资”姓“社”问题，提出“三个有利于”标准。D对；A、B、C不是南方谈话突出解决的核心认识问题。","official":false,"pno":123},{"no":83,"type":"single","stem":"邓小平指出：“我们现在所干的事业是一项新事业，马克思没有讲过，我们的前人没有做过，其他社会主义国家也没有干过，……我们只能在干中学，在实践中摸索。”这段话表明邓小平理论产生的（）","opts":[{"l":"A","t":"时代背景是当今世界的时代特征和国际形势","c":false},{"l":"B","t":"历史依据是中国和其他国家社会主义建设正反两方面的历史经验","c":false},{"l":"C","t":"现实依据是我国改革开放和现代化建设的崭新实践","c":true},{"l":"D","t":"理论依据是马列主义毛泽东思想","c":false}],"answer":"C","ansText":"现实依据是我国改革开放和现代化建设的崭新实践","exp":"邓小平这段话强调，改革开放和现代化建设没有现成经验，只能在干中学、在实践中摸索，说明邓小平理论的现实依据是我国改革开放和现代化建设的崭新实践。C对。","official":false,"pno":124},{"no":84,"type":"single","stem":"1975年，邓小平主持国务院工作，为扭转混乱局面，在经济领域的整顿以（）突破口。","opts":[{"l":"A","t":"铁路部门","c":true},{"l":"B","t":"工业部门","c":false},{"l":"C","t":"农业系统","c":false},{"l":"D","t":"军队系统","c":false}],"answer":"A","ansText":"铁路部门","exp":"1975年邓小平主持中央日常工作进行全面整顿，经济领域以铁路部门为突破口，扭转运输混乱局面。A对。","official":false,"pno":125},{"no":85,"type":"single","stem":"1978年3月，全国科学技术大会在北京召开，邓小平在开幕式上的讲话强调，四个现代化，关键是（）。","opts":[{"l":"A","t":"农业现代化","c":false},{"l":"B","t":"教育现代化","c":false},{"l":"C","t":"科学技术现代化","c":true},{"l":"D","t":"工业现代化","c":false}],"answer":"C","ansText":"科学技术现代化","exp":"1978年全国科学大会上，邓小平强调四个现代化关键是科学技术现代化。C对；农业、工业、国防现代化都离不开科技支撑。","official":false,"pno":126},{"no":86,"type":"single","stem":"在党的十一届三中全会前召开的中央工作会议上，邓小平发表了题为（）的纲领性讲话，实际上成为中国实行改革开放的政治宣言书。","opts":[{"l":"A","t":"《“两个凡是”不符合马克思主义》","c":false},{"l":"B","t":"《完整地准确地理解毛泽东思想》","c":false},{"l":"C","t":"《解放思想，实事求是，团结一致向前看》","c":true},{"l":"D","t":"《党和国家领导制度的改革》","c":false}],"answer":"C","ansText":"《解放思想，实事求是，团结一致向前看》","exp":"1978年中央工作会议上，邓小平作《解放思想，实事求是，团结一致向前看》讲话，实际上成为改革开放的政治宣言书。C对。","official":false,"pno":127},{"no":87,"type":"single","stem":"邓小平理论系统回答的重大时代课题是（）。","opts":[{"l":"A","t":"什么是马克思主义、怎么样发展马克思主义","c":false},{"l":"B","t":"什么是社会主义、怎样建设社会主义","c":true},{"l":"C","t":"建设什么样的党、怎么样建设党","c":false},{"l":"D","t":"实现什么样的发展、怎么样实现这样的发展","c":false}],"answer":"B","ansText":"什么是社会主义、怎样建设社会主义","exp":"邓小平理论系统回答的重大时代课题是什么是社会主义、怎样建设社会主义。B对；A、C、D分别是其他理论或问题的表述。","official":false,"pno":128},{"no":88,"type":"single","stem":"1979年3月30日，邓小平在党的理论工作务虚会上讲话强调，必须坚持（）。","opts":[{"l":"A","t":"四项基本原则","c":true},{"l":"B","t":"解放思想，实事求是","c":false},{"l":"C","t":"以经济建设为中心","c":false},{"l":"D","t":"改革开放","c":false}],"answer":"A","ansText":"四项基本原则","exp":"1979年党的理论工作务虚会上，邓小平强调必须坚持四项基本原则。A对；解放思想、实事求是，以经济建设为中心，改革开放是其他重要方针。","official":false,"pno":129},{"no":89,"type":"single","stem":"从1987年党的十三大到1992年邓小平南方谈话和党的十四大，邓小平理论（）。","opts":[{"l":"A","t":"处于萌芽时期","c":false},{"l":"B","t":"初步形成","c":false},{"l":"C","t":"逐步展开并形成轮廓","c":false},{"l":"D","t":"走向成熟并形成理论体系","c":true}],"answer":"D","ansText":"走向成熟并形成理论体系","exp":"从1987年党的十三大到1992年南方谈话和党的十四大，邓小平理论走向成熟并形成理论体系。D对；A、B、C分别对应更早阶段。","official":false,"pno":130},{"no":90,"type":"single","stem":"邓小平理论的精髓是（）。","opts":[{"l":"A","t":"改革开放","c":false},{"l":"B","t":"解放思想，实事求是","c":true},{"l":"C","t":"社会主义市场经济","c":false},{"l":"D","t":"抓住时机，发展自己","c":false}],"answer":"B","ansText":"解放思想，实事求是","exp":"邓小平理论的精髓是解放思想、实事求是。B对；改革开放、社会主义市场经济、抓住时机发展自己是重要内容或方针，不是精髓。","official":false,"pno":131},{"no":91,"type":"single","stem":"邓小平提出的“三个有利于”标准具有内在联系性，其中最基本的是（）。","opts":[{"l":"A","t":"生产力标准","c":true},{"l":"B","t":"人民生活水平标准","c":false},{"l":"C","t":"综合国力标准","c":false},{"l":"D","t":"社会文化标准","c":false}],"answer":"A","ansText":"生产力标准","exp":"“三个有利于”中最基本的是生产力标准，因为发展生产力是社会主义根本任务，其他两项最终也受生产力制约。A对。","official":false,"pno":132},{"no":92,"type":"single","stem":"坚持以经济建设为中心，从根本上说是由（）决定的。","opts":[{"l":"A","t":"当前的国际环境","c":false},{"l":"B","t":"社会主义初级阶段的主要矛盾","c":true},{"l":"C","t":"实现社会主义现代化的历史任务","c":false},{"l":"D","t":"实现社会主义建设发展战略的目标","c":false}],"answer":"B","ansText":"社会主义初级阶段的主要矛盾","exp":"坚持以经济建设为中心，从根本上说是由社会主义初级阶段的主要矛盾决定的，即人民日益增长的物质文化需要同落后的社会生产之间的矛盾。B对。","official":false,"pno":133},{"no":93,"type":"single","stem":"在经济发展中起第一位变革作用的是","opts":[{"l":"A","t":"科学技术","c":true},{"l":"B","t":"资源","c":false},{"l":"C","t":"人才","c":false},{"l":"D","t":"劳动工具","c":false}],"answer":"A","ansText":"科学技术","exp":"在经济发展中起第一位变革作用的是科学技术，科技是第一生产力。A对；资源、人才、劳动工具都重要，但第一位变革作用的是科技。","official":false,"pno":134},{"no":94,"type":"single","stem":"首先明确提出“一个国家，两种制度”概念的是","opts":[{"l":"A","t":"毛泽东","c":false},{"l":"B","t":"周恩来","c":false},{"l":"C","t":"邓小平","c":true},{"l":"D","t":"江泽民","c":false}],"answer":"C","ansText":"邓小平","exp":"“一个国家，两种制度”概念是邓小平首先明确提出的。C对；毛泽东、周恩来、江泽民都不是这一概念的首次提出者。","official":false,"pno":135},{"no":95,"type":"single","stem":"生产力最革命、最活跃的因素是：","opts":[{"l":"A","t":"生产资料","c":false},{"l":"B","t":"科学技术","c":false},{"l":"C","t":"人","c":true},{"l":"D","t":"劳动对象","c":false}],"answer":"C","ansText":"人","exp":"生产力中最革命、最活跃的因素是人，人是生产工具的创造者和使用者。C对；生产资料、科学技术、劳动对象都要通过人发挥作用。","official":false,"pno":141},{"no":96,"type":"single","stem":"我们全部工作的出发点和落脚点，就是：","opts":[{"l":"A","t":"构建人类命运共同体","c":false},{"l":"B","t":"建设社会主义精神文明","c":false},{"l":"C","t":"不断实现好维护好发展好最广大人民的根本利益","c":true},{"l":"D","t":"建立和谐世界","c":false}],"answer":"C","ansText":"不断实现好维护好发展好最广大人民的根本利益","exp":"我们全部工作的出发点和落脚点，是不断实现好、维护好、发展好最广大人民的根本利益。C对；构建人类命运共同体、精神文明、和谐世界都不符合这一表述。","official":false,"pno":142},{"no":97,"type":"single","stem":"党要承担起推动中国社会进步的历史责任，必须始终紧紧抓住：","opts":[{"l":"A","t":"战略机遇期","c":false},{"l":"B","t":"科教兴国战略","c":false},{"l":"C","t":"发展这个执政兴国的第一要务","c":true},{"l":"D","t":"社会主义政治文明建设","c":false}],"answer":"C","ansText":"发展这个执政兴国的第一要务","exp":"党要承担起推动中国社会进步的历史责任，必须始终紧紧抓住发展这个执政兴国的第一要务。C对；战略机遇期、科教兴国、政治文明建设是具体方面。","official":false,"pno":143},{"no":98,"type":"single","stem":"明确提出使用“社会主义市场经体制”这个提法的是：","opts":[{"l":"A","t":"邓小平","c":false},{"l":"B","t":"江泽民","c":true},{"l":"C","t":"胡锦涛","c":false},{"l":"D","t":"习近平","c":false}],"answer":"B","ansText":"江泽民","exp":"明确提出使用“社会主义市场经济体制”这一提法的是江泽民。B对；邓小平提出社会主义也可以搞市场经济，但这一规范提法出自江泽民。","official":false,"pno":144},{"no":99,"type":"single","stem":"社会主义(初级阶段)基本经济制度是：","opts":[{"l":"A","t":"公有制为主体、多种所有制经济共同发展","c":true},{"l":"B","t":"各类市场主体自由竞争","c":false},{"l":"C","t":"建立健全社会主义分配制度","c":false},{"l":"D","t":"国家保护一切财产安全和利益","c":false}],"answer":"A","ansText":"公有制为主体、多种所有制经济共同发展","exp":"社会主义初级阶段基本经济制度是公有制为主体、多种所有制经济共同发展。A对；B、C、D都不是基本经济制度的规范表述。","official":false,"pno":145},{"no":100,"type":"single","stem":"江泽民在（ ）把社会主义物质文明、政治文明、精神文明一起确立为社会主义现代化全面发展的三大基本目标。","opts":[{"l":"A","t":"党十五大报告中","c":false},{"l":"B","t":"党十六大报告中","c":true},{"l":"C","t":"建党八十周年讲话中","c":false},{"l":"D","t":"党十四届三中全会的讲话中","c":false}],"answer":"B","ansText":"党十六大报告中","exp":"江泽民在党的十六大报告中，把社会主义物质文明、政治文明、精神文明一起确立为社会主义现代化全面发展的三大基本目标。B对。","official":false,"pno":146},{"no":101,"type":"single","stem":"坚持党的领导，核心是：","opts":[{"l":"A","t":"坚持党要管党","c":false},{"l":"B","t":"坚持党的先进性","c":true},{"l":"C","t":"坚持党的优良传统","c":false},{"l":"D","t":"坚持党的阶级基础","c":false}],"answer":"B","ansText":"坚持党的先进性","exp":"坚持党的领导，核心是坚持党的先进性。B对；党要管党、优良传统、阶级基础都是党的建设的重要方面，不是这里的核心。","official":false,"pno":147},{"no":102,"type":"single","stem":"江泽民强调推进党的建设新的伟大工程，重点是加强：","opts":[{"l":"A","t":"党的群众基础","c":false},{"l":"B","t":"党的执政能力建设","c":true},{"l":"C","t":"党的阶级基础","c":false},{"l":"D","t":"党的组织建设","c":false}],"answer":"B","ansText":"党的执政能力建设","exp":"江泽民强调推进党的建设新的伟大工程，重点是加强党的执政能力建设。B对；群众基础、阶级基础、组织建设是其他重要方面。","official":false,"pno":148},{"no":103,"type":"single","stem":"江泽民强调，我们党执政后最大的危险是:","opts":[{"l":"A","t":"能力不足","c":false},{"l":"B","t":"精神懈怠","c":false},{"l":"C","t":"脱离群众","c":true},{"l":"D","t":"消极腐败","c":false}],"answer":"C","ansText":"脱离群众","exp":"江泽民强调，我们党执政后最大的危险是脱离群众。C对；能力不足、精神懈怠、消极腐败是风险，但不是“最大危险”的规范表述。","official":false,"pno":149},{"no":104,"type":"single","stem":"我们党的立党之本、执政之基、力量之源是：","opts":[{"l":"A","t":"始终进行理论创新","c":false},{"l":"B","t":"始终与时代同进步，与世界同发展","c":false},{"l":"C","t":"始终做到“三个代表”","c":true},{"l":"D","t":"始终做到独立自主、自力更生","c":false}],"answer":"C","ansText":"始终做到“三个代表”","exp":"始终做到“三个代表”，是我们党的立党之本、执政之基、力量之源。C对；理论创新、与时俱进、独立自主都不是这三个定位的完整表述。","official":false,"pno":150},{"no":105,"type":"single","stem":"“三个代表”重要思想在邓小平理论的基础上，创造性地回答了：","opts":[{"l":"A","t":"什么是社会主义、怎样建设社会主义的问题","c":false},{"l":"B","t":"进行什么样的革命，怎样进行革命的问题","c":false},{"l":"C","t":"实现什么样的发展，怎样发展的问题","c":false},{"l":"D","t":"建设什么样的党、怎样建设党的问题","c":true}],"answer":"D","ansText":"建设什么样的党、怎样建设党的问题","exp":"“三个代表”重要思想创造性地回答了建设什么样的党、怎样建设党的问题。D对；A是邓小平理论，B是革命问题，C是科学发展观。","official":false,"pno":151},{"no":106,"type":"single","stem":"科学发展观对新形势下对（）等重大问题作出了新的科学回答","opts":[{"l":"A","t":"什么是马克思主义、怎样对待马克思主义","c":false},{"l":"B","t":"什么是社会主义、怎样建设社会主义","c":false},{"l":"C","t":"建设什么样的党、怎样建设党","c":false},{"l":"D","t":"实现什么样的发展、怎样发展","c":true}],"answer":"D","ansText":"实现什么样的发展、怎样发展","exp":"科学发展观对新形势下实现什么样的发展、怎样发展等重大问题作出新的科学回答。D对；A、B、C分别是其他理论成果回答的问题。","official":false,"pno":157},{"no":107,"type":"single","stem":"科学发展观的第一要义是：（）","opts":[{"l":"A","t":"科教兴国","c":false},{"l":"B","t":"发展","c":true},{"l":"C","t":"发展战略","c":false},{"l":"D","t":"发展道路","c":false}],"answer":"B","ansText":"发展","exp":"科学发展观的第一要义是发展。B对；以人为本是核心立场，全面协调可持续是基本要求，统筹兼顾是根本方法。","official":false,"pno":158},{"no":108,"type":"single","stem":"科学发展观的核心立场是：（）","opts":[{"l":"A","t":"发展","c":false},{"l":"B","t":"以人为本","c":true},{"l":"C","t":"全面协调可持续","c":false},{"l":"D","t":"统筹兼顾","c":false}],"answer":"B","ansText":"以人为本","exp":"科学发展观的核心立场是以人为本，一切发展为了人民、依靠人民、成果由人民共享。B对；发展是第一要义，全面协调可持续是基本要求，统筹兼顾是根本方法。","official":false,"pno":159},{"no":109,"type":"single","stem":"科学发展观的基本要求是：（）","opts":[{"l":"A","t":"更快更好","c":false},{"l":"B","t":"高质量","c":false},{"l":"C","t":"全面协调可持续","c":true},{"l":"D","t":"以人为本","c":false}],"answer":"C","ansText":"全面协调可持续","exp":"科学发展观的基本要求是全面协调可持续。C对；发展是第一要义，以人为本是核心立场，统筹兼顾是根本方法。","official":false,"pno":160},{"no":110,"type":"single","stem":"科学发展观的根本方法是：（）","opts":[{"l":"A","t":"发展","c":false},{"l":"B","t":"以人为本","c":false},{"l":"C","t":"全面协调可持续","c":false},{"l":"D","t":"统筹兼顾","c":true}],"answer":"D","ansText":"统筹兼顾","exp":"科学发展观的根本方法是统筹兼顾，要兼顾各方面利益和发展需要。D对；发展、以人为本、全面协调可持续分别是第一要义、核心立场、基本要求。","official":false,"pno":161},{"no":111,"type":"single","stem":"（）是解决中国一切问题的“总钥匙”","opts":[{"l":"A","t":"改革","c":false},{"l":"B","t":"开放","c":false},{"l":"C","t":"发展","c":true},{"l":"D","t":"建设","c":false}],"answer":"C","ansText":"发展","exp":"发展是解决中国一切问题的“总钥匙”，是党执政兴国的第一要务。C对；改革、开放、建设都要围绕发展这个中心。","official":false,"pno":162},{"no":112,"type":"single","stem":"党的十七大报告指出，科学发展观是发展中国特色社会主义必须坚持和贯彻的（）","opts":[{"l":"A","t":"重大战略思想","c":true},{"l":"B","t":"行动指南","c":false},{"l":"C","t":"重大指导方针","c":false},{"l":"D","t":"指导思想","c":false}],"answer":"A","ansText":"重大战略思想","exp":"党的十七大报告指出，科学发展观是发展中国特色社会主义必须坚持和贯彻的重大战略思想。A对；行动指南、指导方针、指导思想不是十七大的这一规范定位。","official":false,"pno":163},{"no":113,"type":"single","stem":"中国共产党在党的文件中第一次提出科学发展观是在（）上","opts":[{"l":"A","t":"党的十六大","c":false},{"l":"B","t":"党的十六届三中全会","c":true},{"l":"C","t":"党的十六届四中全会","c":false},{"l":"D","t":"党的十七大","c":false}],"answer":"B","ansText":"党的十六届三中全会","exp":"中国共产党在党的文件中第一次提出科学发展观是在党的十六届三中全会上。B对；十六大、十六届四中全会、十七大都不是首次提出。","official":false,"pno":164},{"no":114,"type":"single","stem":"（）对科学发展观的理论定位、理论依据、理论内涵作了全面阐述。","opts":[{"l":"A","t":"党的十六大","c":false},{"l":"B","t":"党的十六届三中全会","c":false},{"l":"C","t":"党的十七大","c":true},{"l":"D","t":"党的十七届五中全会","c":false}],"answer":"C","ansText":"党的十七大","exp":"党的十七大对科学发展观的理论定位、理论依据、理论内涵作了全面阐述。C对；十六大、十六届三中全会、十七届五中全会都不是这一完整阐述的会议。","official":false,"pno":165},{"no":115,"type":"single","stem":"（）关于《中国共产党章程（修正案）》的决议，将科学发展观写入党章","opts":[{"l":"A","t":"党的十六大","c":false},{"l":"B","t":"党的十六届三中全会","c":false},{"l":"C","t":"党的十七大","c":true},{"l":"D","t":"党的十八大","c":false}],"answer":"C","ansText":"党的十七大","exp":"党的十七大关于《中国共产党章程（修正案）》的决议，将科学发展观写入党章。C对；十六大、十六届三中全会、党的十八大都不符合。","official":false,"pno":166},{"no":116,"type":"single","stem":"（）把科学发展观确立为党必须长期坚持的指导思想","opts":[{"l":"A","t":"党的十六大","c":false},{"l":"B","t":"党的十七大","c":false},{"l":"C","t":"党的十八大","c":true},{"l":"D","t":"党的十九大","c":false}],"answer":"C","ansText":"党的十八大","exp":"党的十八大把科学发展观确立为党必须长期坚持的指导思想。C对；十六大、十七大、十九大都不是这一确立时间。","official":false,"pno":167},{"no":117,"type":"single","stem":"科学发展观坚持以人为本，始终把实现好、维护好、发展好（）的根本利益作为党和国家一切工作的出发点和落脚点","opts":[{"l":"A","t":"全体党员","c":false},{"l":"B","t":"最广大人民","c":true},{"l":"C","t":"统治阶级","c":false},{"l":"D","t":"工人、农民、知识分子","c":false}],"answer":"B","ansText":"最广大人民","exp":"科学发展观坚持以人为本，始终把实现好、维护好、发展好最广大人民的根本利益作为党和国家一切工作的出发点和落脚点。B对。","official":false,"pno":168},{"no":118,"type":"single","stem":"科学发展观强调，（）是党执政后的一项根本建设","opts":[{"l":"A","t":"执政能力建设","c":true},{"l":"B","t":"政治建设","c":false},{"l":"C","t":"纪律建设","c":false},{"l":"D","t":"思想建设","c":false}],"answer":"A","ansText":"执政能力建设","exp":"科学发展观强调，执政能力建设是党执政后的一项根本建设。A对；政治建设、纪律建设、思想建设是党的建设其他方面。","official":false,"pno":169},{"no":119,"type":"single","stem":"科学发展观是以（）为主要代表的中国共产党人，在新世纪新阶段全面建设小康社会进程中，在新的历史起点上推进中国特色社会主义事业过程中形成和发展起来的","opts":[{"l":"A","t":"邓小平","c":false},{"l":"B","t":"江泽民","c":false},{"l":"C","t":"胡锦涛","c":true},{"l":"D","t":"习近平","c":false}],"answer":"C","ansText":"胡锦涛","exp":"科学发展观是以胡锦涛为主要代表的中国共产党人，在新世纪新阶段形成和发展起来的。C对；邓小平、江泽民、习近平对应其他理论成果。","official":false,"pno":170},{"no":120,"type":"multi","stem":"准确把握马克思主义中国化时代化的科学内涵，要做到坚持（ ）与（ ）相统一。","opts":[{"l":"A","t":"马克思主义","c":true},{"l":"B","t":"发展马克思主义","c":true},{"l":"C","t":"社会主义","c":false},{"l":"D","t":"中国特色社会主义","c":false}],"answer":"AB","ansText":"马克思主义；发展马克思主义","exp":"科学内涵强调坚持马克思主义与发展马克思主义相统一，既坚守基本原理，又结合实践发展理论。AB对；C、D只讲社会主义或中国特色社会主义，不合题意。","official":false,"pno":11},{"no":121,"type":"multi","stem":"推进马克思主义中国化时代化，是（ ）。","opts":[{"l":"A","t":"马克思主义唯物史观的要求","c":false},{"l":"B","t":"马克思主义理论本身发展的内在要求","c":true},{"l":"C","t":"解决中国实际问题的客观需要","c":true},{"l":"D","t":"社会主义经济社会发展的需要","c":false}],"answer":"BC","ansText":"马克思主义理论本身发展的内在要求；解决中国实际问题的客观需要","exp":"推进马克思主义中国化时代化，一方面因为马克思主义理论自身要发展，另一方面因为中国实际问题需要科学回答。BC对；AD是唯物史观或社会发展的一般表述，不是这里的直接原因。","official":false,"pno":12},{"no":122,"type":"multi","stem":"坚持和发展马克思主义，必须（ ）。","opts":[{"l":"A","t":"同中国具体实际相结合","c":true},{"l":"B","t":"同中华优秀传统文化相结合","c":true},{"l":"C","t":"同社会主义现代化发展相结合","c":false},{"l":"D","t":"同中华民族伟大复兴相结合","c":false}],"answer":"AB","ansText":"同中国具体实际相结合；同中华优秀传统文化相结合","exp":"坚持和发展马克思主义，必须同中国具体实际相结合、同中华优秀传统文化相结合，即“两个结合”。AB对；CD不是规范表述。","official":false,"pno":13},{"no":123,"type":"multi","stem":"要坚持解放思想、实事求是、与时俱进、求真务实，一切从实际出发，着眼解决革命、建设、改革中的实际问题，不断回答（ ），作出符合中国实际和时代要求的正确回答，得出符合客观规律的科学认识，形成与时俱进的理论成果，更好指导中国实践。","opts":[{"l":"A","t":"中国之问","c":true},{"l":"B","t":"世界之问","c":true},{"l":"C","t":"人民之问","c":true},{"l":"D","t":"时代之问","c":true}],"answer":"ABCD","ansText":"中国之问；世界之问；人民之问；时代之问","exp":"推进理论创新要不断回答中国之问、世界之问、人民之问、时代之问。四个选项都是规范表述，故全选ABCD。","official":false,"pno":14},{"no":124,"type":"multi","stem":"实践证明，中国共产党为什么能，中国特色社会主义为什么好，归根到底是（ ）。","opts":[{"l":"A","t":"马克思主义经典作家行","c":false},{"l":"B","t":"科学社会主义行","c":false},{"l":"C","t":"马克思主义行","c":true},{"l":"D","t":"中国化时代化的马克思主义行","c":true}],"answer":"CD","ansText":"马克思主义行；中国化时代化的马克思主义行","exp":"中国共产党为什么能、中国特色社会主义为什么好，归根到底是马克思主义行，是中国化时代化的马克思主义行。CD对；A、B说法不准确。","official":false,"pno":15},{"no":125,"type":"multi","stem":"马克思主义中国化时代化的内涵是（）","opts":[{"l":"A","t":"就是立足中国国情和时代特点","c":true},{"l":"B","t":"坚持把马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合，","c":true},{"l":"C","t":"深入研究和解决中国革命、建设、改革不同历史时期的实际问题","c":true},{"l":"D","t":"真正搞懂面临的时代课题，不断吸收新的时代内容，科学回答时代提出的重大理论和实践课题，创造新的理论成果。","c":true}],"answer":"ABCD","ansText":"就是立足中国国情和时代特点；坚持把马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合，；深入研究和解决中国革命、建设、改革不同历史时期的实际问题；真正搞懂面临的时代课题，不断吸收新的时代内容，科学回答时代提出的重大理论和实践课题，创造新的理论成果。","exp":"马克思主义中国化时代化要立足中国国情和时代特点，坚持“两个结合”，解决中国革命、建设、改革实际问题，回答时代课题并创造新成果。四项都对，选ABCD。","official":false,"pno":16},{"no":126,"type":"multi","stem":"1939年和1940年，毛泽东完整地提出新民主主义革命的理论，标志毛泽东思想发展和成熟的主要文献是：","opts":[{"l":"A","t":"《〈共产党人〉发刊词》","c":true},{"l":"B","t":"《论人民民主专政》","c":false},{"l":"C","t":"《新民主主义论》","c":true},{"l":"D","t":"《中国革命和中国共产党》","c":true}],"answer":"ACD","ansText":"《〈共产党人〉发刊词》；《新民主主义论》；《中国革命和中国共产党》","exp":"1939—1940年发表的《〈共产党人〉发刊词》《中国革命和中国共产党》《新民主主义论》标志毛泽东思想成熟。ACD对；《论人民民主专政》写于1949年，排除B。","official":true,"pno":37},{"no":127,"type":"multi","stem":"在土地革命前期，毛泽东撰写了形成农村包围城市道路理论的着名着作有：","opts":[{"l":"A","t":"《中国的红色政权为什么能够存在》","c":true},{"l":"B","t":"《星星之火，可以燎原》","c":true},{"l":"C","t":"《井冈山的斗争》","c":true},{"l":"D","t":"《反对本本主义》","c":true}],"answer":"ABCD","ansText":"《中国的红色政权为什么能够存在》；《星星之火，可以燎原》；《井冈山的斗争》；《反对本本主义》","exp":"土地革命前期毛泽东写《中国红色政权为什么能够存在》《井冈山的斗争》《星星之火可以燎原》《反对本本主义》，形成农村包围城市道路理论。四项全选。","official":true,"pno":38},{"no":128,"type":"multi","stem":"以下关于中国化了的马克思主义的基本内涵的表述中不正确的是：","opts":[{"l":"A","t":"中国化的马克思主义就是马克思主义与中国传统文化的结合","c":true},{"l":"B","t":"中国化的马克思主义就是被中国传统文化包装了的马克思主义","c":true},{"l":"C","t":"中国化的马克思主义就是坚持马克思主义基本原理与中国具体实际相结合","c":false},{"l":"D","t":"中国化的马克思主义就是毛泽东思想","c":true}],"answer":"ABD","ansText":"中国化的马克思主义就是马克思主义与中国传统文化的结合；中国化的马克思主义就是被中国传统文化包装了的马克思主义；中国化的马克思主义就是毛泽东思想","exp":"中国化马克思主义是马克思主义基本原理同中国具体实际、同中华优秀传统文化有机结合，不等于只同传统文化结合，也不是“包装”，更不等同于毛泽东思想。A、B、D表述有误，C正确，选ABD。","official":true,"pno":39},{"no":129,"type":"multi","stem":"在近现代中国的历史上，毛泽东思想的历史地位和历史作用体现在：","opts":[{"l":"A","t":"毛泽东思想是夺取中国革命胜利的理论武器","c":true},{"l":"B","t":"毛泽东思想是社会主义中国立国建国的理论基础","c":true},{"l":"C","t":"毛泽东思想是邓小平理论的思想渊源和理论先导","c":true},{"l":"D","t":"毛泽东思想是中华民族团结和振兴的精神支柱","c":true}],"answer":"ABCD","ansText":"毛泽东思想是夺取中国革命胜利的理论武器；毛泽东思想是社会主义中国立国建国的理论基础；毛泽东思想是邓小平理论的思想渊源和理论先导；毛泽东思想是中华民族团结和振兴的精神支柱","exp":"毛泽东思想是中国革命的武器、立国建国的理论基础、邓小平理论的思想渊源，也是民族振兴的精神支柱。四项都对，选ABCD。","official":true,"pno":40},{"no":130,"type":"multi","stem":"中国共产党在中国革命中战胜敌人的主要法宝是（ ）。","opts":[{"l":"A","t":"党的建设","c":true},{"l":"B","t":"武装斗争","c":true},{"l":"C","t":"整风","c":false},{"l":"D","t":"统一战线","c":true}],"answer":"ABD","ansText":"党的建设；武装斗争；统一战线","exp":"中国革命战胜敌人的三大法宝是统一战线、武装斗争、党的建设。ABD对；C整风是党内教育形式，不属于“三大法宝”。","official":true,"pno":41},{"no":131,"type":"multi","stem":"习近平总书记在同中央党校第一期县委书记研修班学员进行座谈时强调，做县委书记就要做焦裕禄的县委书记，始终做到","opts":[{"l":"A","t":"心中有党","c":true},{"l":"B","t":"心中有民","c":true},{"l":"C","t":"心中有责","c":true},{"l":"D","t":"心中有戒","c":true}],"answer":"ABCD","ansText":"心中有党；心中有民；心中有责；心中有戒","exp":"县委书记要始终做到心中有党、心中有民、心中有责、心中有戒。四个“心中有”是完整要求，ABCD全选。","official":false,"pno":42},{"no":132,"type":"multi","stem":"（）关系党的生死存亡","opts":[{"l":"A","t":"党同人民群众的联系问题","c":true},{"l":"B","t":"党风问题","c":true},{"l":"C","t":"实践创新问题","c":false},{"l":"D","t":"文化自信问题","c":false}],"answer":"AB","ansText":"党同人民群众的联系问题；党风问题","exp":"党风问题、党同人民群众的联系问题关系党的生死存亡。AB对；实践创新、文化自信很重要，但不是这一命题的固定表述。","official":true,"pno":43},{"no":133,"type":"multi","stem":"无产阶级及其政党要实现自己对同盟者的领导，必须具备两个条件（）","opts":[{"l":"A","t":"率领被领导者向着共同的敌人作坚决斗争并取得胜利","c":true},{"l":"B","t":"对被领导者给以物质利益。至少不损 害其利益，同时给以政治教育","c":true},{"l":"C","t":"战略上要藐视敌人 ，战术上要重视敌人","c":false},{"l":"D","t":"实行利用矛盾、争取多数、反对少数","c":false}],"answer":"AB","ansText":"率领被领导者向着共同的敌人作坚决斗争并取得胜利；对被领导者给以物质利益。至少不损 害其利益，同时给以政治教育","exp":"无产阶级政党要实现领导，既要率同盟者同敌人斗争并取得胜利，也要给同盟者物质利益和政治教育。AB对；C、D是战略战术和策略原则，不是领导同盟者的两个条件。","official":true,"pno":44},{"no":134,"type":"multi","stem":"新民主主义革命的对象是（ ）","opts":[{"l":"A","t":"帝国主义","c":true},{"l":"B","t":"封建主义","c":true},{"l":"C","t":"官僚资本主义","c":true},{"l":"D","t":"民族资本主义","c":false}],"answer":"ABC","ansText":"帝国主义；封建主义；官僚资本主义","exp":"新民主主义革命对象是帝国主义、封建主义、官僚资本主义，即“三座大山”。ABC对；民族资本主义不是对象，民族资产阶级是动力之一。","official":true,"pno":57},{"no":135,"type":"multi","stem":"新民主主义革命的动力是（ ）","opts":[{"l":"A","t":"无产阶级","c":true},{"l":"B","t":"农民","c":true},{"l":"C","t":"城市小资产阶级","c":true},{"l":"D","t":"民族资产阶级","c":true}],"answer":"ABCD","ansText":"无产阶级；农民；城市小资产阶级；民族资产阶级","exp":"新民主主义革命动力包括无产阶级、农民、城市小资产阶级和民族资产阶级。ABCD全选；他们地位不同，但都属于革命动力。","official":true,"pno":58},{"no":136,"type":"multi","stem":"新民主主义革命的经济纲领是（ ）","opts":[{"l":"A","t":"没收封建地主阶级的土地归农民所有","c":true},{"l":"B","t":"没收官僚资产阶级的垄断资本归新民主主义国家所有","c":true},{"l":"C","t":"保护民族工商业","c":true},{"l":"D","t":"推翻帝国主义统治","c":false}],"answer":"ABC","ansText":"没收封建地主阶级的土地归农民所有；没收官僚资产阶级的垄断资本归新民主主义国家所有；保护民族工商业","exp":"新民主主义经济纲领是没收封建地主土地归农民、没收官僚资本归新民主主义国家、保护民族工商业。ABC对；D“推翻帝国主义统治”属于政治/革命对象，不是经济纲领。","official":true,"pno":59},{"no":137,"type":"multi","stem":"新民主主义革命的三大法宝是（ ）","opts":[{"l":"A","t":"统一战线","c":true},{"l":"B","t":"群众路线","c":false},{"l":"C","t":"武装斗争","c":true},{"l":"D","t":"党的建设","c":true}],"answer":"ACD","ansText":"统一战线；武装斗争；党的建设","exp":"新民主主义革命三大法宝是统一战线、武装斗争、党的建设。ACD对；B群众路线是党的工作方法，不在“三大法宝”之列。","official":true,"pno":60},{"no":138,"type":"multi","stem":"新民主主义革命属于（）","opts":[{"l":"A","t":"资产阶级民主主义革命","c":true},{"l":"B","t":"无产阶级社会主义革命 性质","c":false},{"l":"C","t":"世界资产阶级革命范畴","c":false},{"l":"D","t":"世界无产阶级社会主义革命的一部分","c":true}],"answer":"AD","ansText":"资产阶级民主主义革命；世界无产阶级社会主义革命的一部分","exp":"新民主主义革命性质上是资产阶级民主主义革命，但它属于世界无产阶级社会主义革命的一部分。AD对；B、C表述相反。","official":true,"pno":61},{"no":139,"type":"multi","stem":"初级形式的国家资本主义对资本主义私营商业采取的形式是","opts":[{"l":"A","t":"经销代销","c":true},{"l":"B","t":"委托加工","c":true},{"l":"C","t":"统购包销","c":true},{"l":"D","t":"计划订货","c":true}],"answer":"ABCD","ansText":"经销代销；委托加工；统购包销；计划订货","exp":"初级形式国家资本主义主要有委托加工、计划订货、统购包销、经销代销等，都是国家与私营经济的外部合作。题干四项齐全，全选ABCD。","official":false,"pno":78},{"no":140,"type":"multi","stem":"建国初期的新民主主义经济成分有","opts":[{"l":"A","t":"合作社经济","c":true},{"l":"B","t":"国家资本主义经济和私人资本经济","c":true},{"l":"C","t":"个体经济","c":true},{"l":"D","t":"国营经济","c":true}],"answer":"ABCD","ansText":"合作社经济；国家资本主义经济和私人资本经济；个体经济；国营经济","exp":"建国初期新民主主义经济包括国营经济、合作社经济、个体经济、私人资本主义经济和国家资本主义经济。四项都对，选ABCD。","official":false,"pno":79},{"no":141,"type":"multi","stem":"关于过渡时期总路线主要内容“一化”和“三改”关系的正确阐述是","opts":[{"l":"A","t":"“主体”和“两翼”的关系","c":true},{"l":"B","t":"社会主义工业化和社会主义改造紧密结合","c":true},{"l":"C","t":"二者互相牵制、互为矛盾","c":false},{"l":"D","t":"二者相辅相成、互相促进","c":true}],"answer":"ABD","ansText":"“主体”和“两翼”的关系；社会主义工业化和社会主义改造紧密结合；二者相辅相成、互相促进","exp":"“一化”是主体，“三改”是两翼，两者紧密结合、相辅相成，不能理解成互相牵制或矛盾。ABD对，C错。","official":false,"pno":80},{"no":142,"type":"multi","stem":"“四马分肥”是指企业的利润按以下几方面进行分配","opts":[{"l":"A","t":"国家所得税","c":true},{"l":"B","t":"资方红利","c":true},{"l":"C","t":"企业公积金","c":true},{"l":"D","t":"工人福利费","c":true}],"answer":"ABCD","ansText":"国家所得税；资方红利；企业公积金；工人福利费","exp":"“四马分肥”把企业利润分给国家所得税、企业公积金、工人福利费和资方红利四部分。四项都对，选ABCD。","official":false,"pno":81},{"no":143,"type":"multi","stem":"手工业的社会主义改造经历的主要步骤有","opts":[{"l":"A","t":"办手工业供销小组","c":true},{"l":"B","t":"办手工业供销合作社","c":true},{"l":"C","t":"建立手工业生产合作社","c":true},{"l":"D","t":"实行全行业公私合营","c":false}],"answer":"ABC","ansText":"办手工业供销小组；办手工业供销合作社；建立手工业生产合作社","exp":"手工业改造从供销小组、供销合作社再到生产合作社，由低到高逐步过渡。ABC对；全行业公私合营是对资本主义工商业的形式，D错。","official":false,"pno":82},{"no":144,"type":"multi","stem":"对农业社会主义改造遵循的原则是","opts":[{"l":"A","t":"和平赎买","c":false},{"l":"B","t":"国家帮助","c":true},{"l":"C","t":"自愿互利","c":true},{"l":"D","t":"典型示范","c":true}],"answer":"BCD","ansText":"国家帮助；自愿互利；典型示范","exp":"对农业改造遵循自愿互利、典型示范、国家帮助的原则，不能强迫命令。BCD对；A和平赎买针对资本主义工商业，不是农业改造原则。","official":false,"pno":83},{"no":145,"type":"multi","stem":"农业社会主义大体上经历了（）发展阶段","opts":[{"l":"A","t":"互助组","c":true},{"l":"B","t":"初级社","c":true},{"l":"C","t":"中级社","c":false},{"l":"D","t":"高级社","c":true}],"answer":"ABD","ansText":"互助组；初级社；高级社","exp":"农业社会主义改造大体经历互助组、初级社、高级社三个阶段，由萌芽到半社会主义再到完全社会主义。ABD对；没有“中级社”，C错。","official":false,"pno":84},{"no":146,"type":"multi","stem":"在进行社会主义改造、向社会主义过渡的进程中，中国共产党积累了丰富的历史经验，包括","opts":[{"l":"A","t":"坚持社会主义工业化建设与社会主义改造同时并举","c":true},{"l":"B","t":"采取积极引导、逐步过渡的方式","c":true},{"l":"C","t":"用和平方法进行改造","c":true},{"l":"D","t":"采用从低级到高级的国家资本主义的过渡形式","c":false}],"answer":"ABC","ansText":"坚持社会主义工业化建设与社会主义改造同时并举；采取积极引导、逐步过渡的方式；用和平方法进行改造","exp":"社会主义改造的历史经验是工业化与改造并举、积极引导逐步过渡、用和平方法改造。ABC对；D全行业公私合营等是国家资本主义的具体形式，不属于这三条经验。","official":false,"pno":85},{"no":147,"type":"multi","stem":"对资本主义工商业实行和平赎买，有利于","opts":[{"l":"A","t":"发挥私营工商业在国计民生方面的积极作用，促进国民经济发展","c":true},{"l":"B","t":"争取和团结民族资产阶级，有利于团结各民主党派和各界爱国民主人士，巩固和发展统一战线","c":true},{"l":"C","t":"发挥民族资产阶级中大多数人的知识、才能、技术专长和管理经验","c":true},{"l":"D","t":"争取和团结那些原来同资产阶级相联系的知识分子为社会主义建设服务","c":true}],"answer":"ABCD","ansText":"发挥私营工商业在国计民生方面的积极作用，促进国民经济发展；争取和团结民族资产阶级，有利于团结各民主党派和各界爱国民主人士，巩固和发展统一战线；发挥民族资产阶级中大多数人的知识、才能、技术专长和管理经验；争取和团结那些原来同资产阶级相联系的知识分子为社会主义建设服务","exp":"和平赎买有利于发挥私营工商业积极作用、团结民族资产阶级和民主党派、利用其知识技术管理经验，并团结相关知识分子。ABCD都有利，全选。","official":false,"pno":86},{"no":148,"type":"multi","stem":"毛泽东提出，在探索中国社会主义建设道路的过程中，社会主义又可分为两个阶段，第一个阶段是（），第二个阶段是（）","opts":[{"l":"A","t":"不发达的社会主义","c":true},{"l":"B","t":"欠发达的社会主义","c":false},{"l":"C","t":"比较发达的社会主义","c":true},{"l":"D","t":"发达的社会主义","c":false}],"answer":"AC","ansText":"不发达的社会主义；比较发达的社会主义","exp":"毛泽东把社会主义分为两个阶段：第一阶段是不发达的社会主义，第二阶段是比较发达的社会主义。AC对；B、D不是规范表述。","official":false,"pno":101},{"no":149,"type":"multi","stem":"关于社会主义社会两类性质的矛盾，毛泽东强调，在我们面前有两类社会矛盾，这就是（）和（）","opts":[{"l":"A","t":"阶级矛盾","c":false},{"l":"B","t":"敌我矛盾","c":true},{"l":"C","t":"人民内部矛盾","c":true},{"l":"D","t":"外部矛盾","c":false}],"answer":"BC","ansText":"敌我矛盾；人民内部矛盾","exp":"毛泽东强调，社会主义社会有两类不同性质的矛盾：敌我矛盾和人民内部矛盾。BC对；阶级矛盾、外部矛盾不是这里的规范划分。","official":false,"pno":102},{"no":150,"type":"multi","stem":"关于中国工业化道路，毛泽东提出了以（）为基础，以（）为主导，以（）为序发展国民经济的总方针。","opts":[{"l":"A","t":"农业","c":true},{"l":"B","t":"工业","c":true},{"l":"C","t":"农轻重","c":true},{"l":"D","t":"服务业","c":false}],"answer":"ABC","ansText":"农业；工业；农轻重","exp":"中国工业化道路的总方针是以农业为基础、以工业为主导，按农轻重次序发展国民经济。ABC对；服务业不在这一表述中。","official":false,"pno":103},{"no":151,"type":"multi","stem":"社会主义现代化的战略目标，是要把中国建设成为一个具有（）、（）、（）和（）的强国。","opts":[{"l":"A","t":"现代农业","c":true},{"l":"B","t":"现代工业","c":true},{"l":"C","t":"现代国防","c":true},{"l":"D","t":"现代科学技术","c":true},{"l":"E","t":"现代服务业","c":false}],"answer":"ABCD","ansText":"现代农业；现代工业；现代国防；现代科学技术","exp":"社会主义现代化战略目标是把中国建设成具有现代农业、现代工业、现代国防和现代科学技术的强国。ABCD对，E现代服务业不是“四个现代化”内容。","official":false,"pno":104},{"no":152,"type":"multi","stem":"走中国工业化道路，必须发展（）和（）。","opts":[{"l":"A","t":"科学技术","c":true},{"l":"B","t":"经济文化","c":false},{"l":"C","t":"社会政治","c":false},{"l":"D","t":"文化教育","c":true}],"answer":"AD","ansText":"科学技术；文化教育","exp":"走中国工业化道路必须发展科学技术和文化教育，为工业提供人才和技术支撑。AD对；经济文化、社会政治不是本题规范搭配。","official":false,"pno":105},{"no":153,"type":"multi","stem":"走中国现代化道路，必须积极探索适合我国情况的（）和（）。","opts":[{"l":"A","t":"分配制度","c":false},{"l":"B","t":"经济体制","c":true},{"l":"C","t":"运行机制","c":true},{"l":"D","t":"所有制","c":false}],"answer":"BC","ansText":"经济体制；运行机制","exp":"走中国现代化道路，必须探索适合我国情况的经济体制和运行机制。BC对；所有制、分配制度属于经济制度其他层面，不是本题固定搭配。","official":false,"pno":106},{"no":154,"type":"multi","stem":"社会主义建设道路初步探索，为开创中国特色社会主义提供了（）、（）、（）","opts":[{"l":"A","t":"宝贵经验","c":true},{"l":"B","t":"有利条件","c":false},{"l":"C","t":"理论准备","c":true},{"l":"D","t":"物质基础","c":true}],"answer":"ACD","ansText":"宝贵经验；理论准备；物质基础","exp":"社会主义建设道路初步探索为开创中国特色社会主义提供了宝贵经验、理论准备和物质基础。ACD对；B有利条件不是这里的规范三项。","official":false,"pno":107},{"no":155,"type":"multi","stem":"社会主义建设道路探索实践证明，中国要实现社会主义现代化，必须发展（），加强（）。","opts":[{"l":"A","t":"社会主义民主","c":true},{"l":"B","t":"社会主义文化","c":false},{"l":"C","t":"社会主义法制","c":true},{"l":"D","t":"社会主义经济","c":false}],"answer":"AC","ansText":"社会主义民主；社会主义法制","exp":"中国要实现社会主义现代化，必须发展社会主义民主、加强社会主义法制。AC对；文化、经济虽重要，但不是本题的固定搭配。","official":false,"pno":108},{"no":156,"type":"multi","stem":"党的十九大、十九届六中全会提出的（）概括了习近平新时代中国特色社会主义思想的主要内容。","opts":[{"l":"A","t":"“十个明确”","c":true},{"l":"B","t":"“十四个坚持”","c":true},{"l":"C","t":"“十三个方面成就”","c":true},{"l":"D","t":"“四个全面”","c":false}],"answer":"ABC","ansText":"“十个明确”；“十四个坚持”；“十三个方面成就”","exp":"习近平新时代中国特色社会主义思想的主要内容，由党的十九大、十九届六中全会提出的“十个明确”“十四个坚持”“十三个方面成就”概括。ABC对；“四个全面”是战略布局。","official":false,"pno":116},{"no":157,"type":"multi","stem":"2000年5月14日，江泽民在江苏、浙江、上海党建工作座谈会上明确提出，推进党的（），都应该贯穿“三个代表”要求，要把“三个代表”要求贯彻落实到党的全部工作中去。","opts":[{"l":"A","t":"思想建设","c":true},{"l":"B","t":"政治建设","c":true},{"l":"C","t":"组织建设","c":true},{"l":"D","t":"作风建设","c":true}],"answer":"ABCD","ansText":"思想建设；政治建设；组织建设；作风建设","exp":"江泽民强调，推进党的思想建设、政治建设、组织建设、作风建设，都要贯穿“三个代表”要求。ABCD全选。","official":false,"pno":117},{"no":158,"type":"multi","stem":"20世纪70年代，整个世界发生着大变动大调整，最显著的变化，就是（）成为时代主题。","opts":[{"l":"A","t":"和平","c":true},{"l":"B","t":"世界多极化","c":false},{"l":"C","t":"经济全球化","c":false},{"l":"D","t":"发展","c":true}],"answer":"AD","ansText":"和平；发展","exp":"20世纪70年代，和平与发展逐渐成为时代主题。AD对；世界多极化、经济全球化是趋势，不是“时代主题”的规范表述。","official":false,"pno":118},{"no":159,"type":"multi","stem":"中国特色社会主义理论体系，是在（）的基础上形成并不断发展的。","opts":[{"l":"A","t":"认真总结我国社会主义建设正反两方面的历史经验","c":true},{"l":"B","t":"应对全球共同挑战","c":false},{"l":"C","t":"解决人类发展重大问题","c":false},{"l":"D","t":"科学判断党和国家发展所处历史方位","c":true}],"answer":"AD","ansText":"认真总结我国社会主义建设正反两方面的历史经验；科学判断党和国家发展所处历史方位","exp":"中国特色社会主义理论体系是在总结我国社会主义建设正反两方面经验、科学判断党和国家发展所处历史方位的基础上形成发展的。AD对；BC不是这一表述的固定内容。","official":false,"pno":119},{"no":160,"type":"multi","stem":"习近平新时代中国特色社会主义思想科学回答了（）等重大时代课题","opts":[{"l":"A","t":"建设什么样的长期执政的马克思主义政党，怎样建设长期执政的马克思主义政党","c":true},{"l":"B","t":"建设什么样的社会主义现代化强国，怎样建设社会主义现代化强国","c":true},{"l":"C","t":"建成和发展什么样的中国特色社会主义，怎样建成和发展中国特色社会主义","c":true},{"l":"D","t":"实现什么样的发展，怎样发展","c":false}],"answer":"ABC","ansText":"建设什么样的长期执政的马克思主义政党，怎样建设长期执政的马克思主义政党；建设什么样的社会主义现代化强国，怎样建设社会主义现代化强国；建成和发展什么样的中国特色社会主义，怎样建成和发展中国特色社会主义","exp":"习近平新时代中国特色社会主义思想科学回答了建设什么样的长期执政的马克思主义政党、社会主义现代化强国和中国特色社会主义等重大时代课题。ABC对；D是科学发展观回答的问题。","official":false,"pno":120},{"no":161,"type":"multi","stem":"1977年8月，邓小平主持召开科学和教育工作座谈会。这次座谈会提出的要求包括（）","opts":[{"l":"A","t":"澄清对教育战线“两个估计”的是非","c":true},{"l":"B","t":"重新树立全民族尊重知识的风尚","c":true},{"l":"C","t":"改善科技人员生活和工作待遇","c":true},{"l":"D","t":"建设社会主义“四个现代化”","c":false},{"l":"E","t":"改革高等学校现行招生制度，立即恢复文化考试","c":true}],"answer":"ABCE","ansText":"澄清对教育战线“两个估计”的是非；重新树立全民族尊重知识的风尚；改善科技人员生活和工作待遇；改革高等学校现行招生制度，立即恢复文化考试","exp":"1977年科学和教育工作座谈会提出：澄清“两个估计”、树立尊重知识风尚、改善科技人员待遇、改革高校招生制度并恢复文化考试。ABCE对；D是社会主义建设总目标，不是座谈会具体要求。","official":false,"pno":136},{"no":162,"type":"multi","stem":"1979年3月30日，邓小平代表中共中央在北京召开的理论工作务虚会上作了题为《坚持四项基本原则》的讲话。邓小平在讲话中提出必须坚持的“四项基本原则”，具体内容是（）","opts":[{"l":"A","t":"必须坚持社会主义道路","c":true},{"l":"B","t":"必须坚持一个中国原则","c":false},{"l":"C","t":"必须坚持无产阶级专政","c":true},{"l":"D","t":"必须坚持中国共产党的领导","c":true},{"l":"E","t":"必须坚持马列主义、毛泽东思想","c":true}],"answer":"ACDE","ansText":"必须坚持社会主义道路；必须坚持无产阶级专政；必须坚持中国共产党的领导；必须坚持马列主义、毛泽东思想","exp":"四项基本原则是坚持社会主义道路、坚持无产阶级专政、坚持中国共产党领导、坚持马列主义毛泽东思想。ACDE对；B“一个中国原则”不是四项基本原则内容。","official":false,"pno":137},{"no":163,"type":"multi","stem":"邓小平指出：“我们坚信马克思主义，但是马克思主义必须与中国实际相结合。只有结合中国实际的马克思主义，才是我们所需要的真正的马克思主义。”这说明（）","opts":[{"l":"A","t":"马克思主义具有与时俱进的理论品质","c":true},{"l":"B","t":"离开中国的具体国情谈马克思主义没有意义","c":true},{"l":"C","t":"邓小平理论与马克思主义的理论观点是一致的","c":false},{"l":"D","t":"强烈的现实性是邓小平理论的本质特征","c":true}],"answer":"ABD","ansText":"马克思主义具有与时俱进的理论品质；离开中国的具体国情谈马克思主义没有意义；强烈的现实性是邓小平理论的本质特征","exp":"这段话说明马克思主义具有与时俱进的理论品质，离开中国具体国情谈马克思主义没有意义，邓小平理论有强烈现实性。ABD对；C把二者简单画等号，不当。","official":false,"pno":138},{"no":164,"type":"multi","stem":"1978年中共十一届三中全会实现的三大历史转变是（）","opts":[{"l":"A","t":"从以“阶级斗争为纲”转到以经济建设为中心","c":true},{"l":"B","t":"从封闭半封闭转向对外开放","c":true},{"l":"C","t":"从“两个凡是”转到实事求是、一切从实际出发","c":false},{"l":"D","t":"从僵化半僵化到全面改革","c":true}],"answer":"ABD","ansText":"从以“阶级斗争为纲”转到以经济建设为中心；从封闭半封闭转向对外开放；从僵化半僵化到全面改革","exp":"三大历史转变是从“阶级斗争为纲”转到经济建设为中心、从封闭半封闭转到对外开放、从僵化半僵化转到全面改革。ABD对；C实事求是属于思想路线转变。","official":false,"pno":139},{"no":165,"type":"multi","stem":"邓小平理论是与马克思列宁主义、毛泽东思想一脉相承的、统一的科学体系，因此，邓小平理论是一个（）","opts":[{"l":"A","t":"绝对完整的科学体系","c":false},{"l":"B","t":"开放的理论体系","c":true},{"l":"C","t":"需要不断丰富和发展的理论体系","c":true},{"l":"D","t":"指导社会主义国家革命和建设的理论体系","c":false}],"answer":"BC","ansText":"开放的理论体系；需要不断丰富和发展的理论体系","exp":"邓小平理论与马列主义、毛泽东思想一脉相承，又是开放的理论体系，需要不断丰富和发展。BC对；A“绝对完整”太绝对，D它主要指导中国而非所有国家革命建设。","official":false,"pno":140},{"no":166,"type":"multi","stem":"“三个代表”重要思想的核心观点是：我们党必须始终代表______？","opts":[{"l":"A","t":"中国先进生产力的发展要求","c":true},{"l":"B","t":"中国先进文化的前进方向","c":true},{"l":"C","t":"中国最广大人民的根本利益","c":true},{"l":"D","t":"社会全面进步的根本力量","c":false},{"l":"E","t":"全心全意为人民服务","c":false}],"answer":"ABC","ansText":"中国先进生产力的发展要求；中国先进文化的前进方向；中国最广大人民的根本利益","exp":"“三个代表”的核心观点是党始终代表中国先进生产力的发展要求、中国先进文化的前进方向、中国最广大人民的根本利益。ABC对；D、E不是“三个代表”的完整表述。","official":false,"pno":152},{"no":167,"type":"multi","stem":"江泽民强调，（）是发展生产力的决定因素","opts":[{"l":"A","t":"科技进步","c":true},{"l":"B","t":"人才","c":false},{"l":"C","t":"创新","c":true},{"l":"D","t":"教育","c":false},{"l":"E","t":"文化","c":false}],"answer":"AC","ansText":"科技进步；创新","exp":"江泽民强调，科技进步和创新是发展生产力的决定因素。AC对；人才、教育、文化都很重要，但不是本题的固定搭配。","official":false,"pno":153},{"no":168,"type":"multi","stem":"（）始终是推动我国先进生产力发展和社会全面进步的根本力量","opts":[{"l":"A","t":"中国共产党","c":false},{"l":"B","t":"广大工人","c":true},{"l":"C","t":"农民","c":true},{"l":"D","t":"知识分子","c":true},{"l":"E","t":"其他劳动群众","c":false}],"answer":"BCD","ansText":"广大工人；农民；知识分子","exp":"广大工人、农民和知识分子始终是推动我国先进生产力发展和社会全面进步的根本力量。BCD对；中国共产党是领导核心，其他劳动群众不是这里的“根本力量”表述。","official":false,"pno":154},{"no":169,"type":"multi","stem":"始终做到“三个代表”，是我们党的（）","opts":[{"l":"A","t":"立党之本","c":true},{"l":"B","t":"时代要求","c":false},{"l":"C","t":"执政之基","c":true},{"l":"D","t":"力量之源","c":true},{"l":"E","t":"历史经验","c":false}],"answer":"ACD","ansText":"立党之本；执政之基；力量之源","exp":"始终做到“三个代表”，是党的立党之本、执政之基、力量之源。ACD对；时代要求、历史经验不是这一定位的规范表述。","official":false,"pno":155},{"no":170,"type":"multi","stem":"江泽民强调推进党的建设新的伟大工程，重点是加强党的执政能力建设，不断提高：","opts":[{"l":"A","t":"科学判断形势的能力","c":true},{"l":"B","t":"驾驭市场经济的能力","c":true},{"l":"C","t":"应对复杂局面的能力","c":true},{"l":"D","t":"依法执政的能力","c":true},{"l":"E","t":"总揽全局的能力","c":true}],"answer":"ABCDE","ansText":"科学判断形势的能力；驾驭市场经济的能力；应对复杂局面的能力；依法执政的能力；总揽全局的能力","exp":"加强党的执政能力建设，要不断提高科学判断形势、驾驭市场经济、应对复杂局面、依法执政和总揽全局五种能力。ABCDE全选。","official":false,"pno":156},{"no":171,"type":"multi","stem":"构建社会主义和谐社会，应该是民主法治、公平正义、（）、人与自然和谐相处的社会","opts":[{"l":"A","t":"自由平等","c":false},{"l":"B","t":"诚信友爱","c":true},{"l":"C","t":"充满活力","c":true},{"l":"D","t":"安定有序","c":true}],"answer":"BCD","ansText":"诚信友爱；充满活力；安定有序","exp":"社会主义和谐社会是民主法治、公平正义、诚信友爱、充满活力、安定有序、人与自然和谐相处的社会。BCD对；A“自由平等”不在这一规范表述中。","official":false,"pno":171},{"no":172,"type":"multi","stem":"发展观是关于发展的（）的总体看法和根本观点","opts":[{"l":"A","t":"本质","c":true},{"l":"B","t":"目的","c":true},{"l":"C","t":"内涵","c":true},{"l":"D","t":"要求","c":true}],"answer":"ABCD","ansText":"本质；目的；内涵；要求","exp":"发展观是关于发展的本质、目的、内涵和要求的总体看法和根本观点。ABCD全对，四个词共同构成对发展的整体认识。","official":false,"pno":172},{"no":173,"type":"multi","stem":"科学发展观的深刻内涵体现在（）","opts":[{"l":"A","t":"推动经济社会发展是科学发展观的第一要义","c":true},{"l":"B","t":"以人为本是科学发展观的核心立场","c":true},{"l":"C","t":"全面协调可持续是科学发展观的基本要求","c":true},{"l":"D","t":"统筹兼顾是科学发展观的根本方法","c":true}],"answer":"ABCD","ansText":"推动经济社会发展是科学发展观的第一要义；以人为本是科学发展观的核心立场；全面协调可持续是科学发展观的基本要求；统筹兼顾是科学发展观的根本方法","exp":"科学发展观的内涵包括第一要义是发展、核心立场是以人为本、基本要求是全面协调可持续、根本方法是统筹兼顾。ABCD全对。","official":false,"pno":173},{"no":174,"type":"multi","stem":"实现科学发展，必须加快转变经济发展方式，发展社会主义民主政治，（）","opts":[{"l":"A","t":"推进社会主义文化强国建设","c":true},{"l":"B","t":"构建社会主义和谐社会","c":true},{"l":"C","t":"推进生态文明建设","c":true},{"l":"D","t":"全面提高党的建设科学化水平","c":true}],"answer":"ABCD","ansText":"推进社会主义文化强国建设；构建社会主义和谐社会；推进生态文明建设；全面提高党的建设科学化水平","exp":"实现科学发展，要加快转变经济发展方式，发展社会主义民主政治，推进文化强国、和谐社会、生态文明建设和党的建设科学化。ABCD全对。","official":false,"pno":174},{"no":175,"type":"multi","stem":"（）是科学发展观最鲜明的精神实质","opts":[{"l":"A","t":"解放思想","c":true},{"l":"B","t":"实事求是","c":true},{"l":"C","t":"与时俱进","c":true},{"l":"D","t":"求真务实","c":true}],"answer":"ABCD","ansText":"解放思想；实事求是；与时俱进；求真务实","exp":"科学发展观最鲜明的精神实质是解放思想、实事求是、与时俱进、求真务实。四项全对，ABCD全选。","official":false,"pno":175}],"plenum":{"parts":[{"n":"一","title":"持之以恒推进全面从严治党的重要性紧迫性和总体要求","sub":"讲“为什么必须从严”和“总要求是什么”；提出七条原则，回答跳出治乱兴衰历史周期率的两个答案。","note":"两个答案 · 七条原则 · 习近平党建思想","focus":false},{"n":"二","title":"增强共产党人的党性","sub":"增强党性是全面从严治党的根本性任务；把党性修养作为终身课题，在六方面下功夫，五个小标题展开。","note":"根本性任务 · 终身课题 · 六方面 · 五个小标题","focus":true},{"n":"三","title":"严格贯彻执行民主集中制","sub":"民主集中制是党的根本组织原则和领导制度；坚持党中央集中统一领导，发扬党内民主，实行正确集中。","note":"根本组织原则 · 四个服从 · 请示报告","focus":false},{"n":"四","title":"锻造堪当民族复兴重任的高素质干部队伍","sub":"全面从严治党关键在从严治吏；坚持正确用人导向，精准科学选人用人，严管厚爱结合、激励约束并重。","note":"关键在从严治吏 · 德才兼备 · 正确用人导向","focus":false},{"n":"五","title":"建设上下贯通、执行有力的严密组织体系","sub":"党的各级组织是全面从严治党的主体；强化政治功能和组织功能，让党中央决策部署上下协同、精准高效。","note":"组织体系 · 政治功能 · 执行力","focus":false},{"n":"六","title":"驰而不息正风肃纪","sub":"正风肃纪是全面从严治党的有力举措；坚持党性党风党纪一起抓，走好新时代党的群众路线，严明纪律。","note":"党性党风党纪一起抓 · 群众路线 · 纪律","focus":false},{"n":"七","title":"坚定不移一体推进不敢腐不能腐不想腐","sub":"一体推进“三不腐”是全面从严治党的重要方略和反腐败斗争的基本方针；坚持标本兼治、系统施治。","note":"三不腐 · 高压态势 · 标本兼治","focus":false},{"n":"八","title":"坚持制度治党、依规治党","sub":"加强党内法规制度建设是全面从严治党的长远之策、根本之策；完善党内法规制度体系，增强制度执行力。","note":"长远之策 · 根本之策 · 制度执行力","focus":false}],"six":["坚定理想信念","铸牢对党忠诚","厚植为民情怀","坚持实事求是","纯正道德品质","保持清正廉洁"],"five":[{"title":"强化对党忠诚教育","desc":"把对党忠诚摆在党性修养的突出位置，深刻领悟“两个确立”，增强“四个意识”、坚定“四个自信”、做到“两个维护”，提高政治判断力、政治领悟力、政治执行力，坚决防止“七个有之”。"},{"title":"坚持用党的创新理论凝心铸魂","desc":"学习、领悟、运用党的创新理论是加强党性修养的根本途径；深入学习贯彻习近平党建思想，坚持和完善“第一议题”制度。"},{"title":"用党的优良传统和中华优秀传统文化涵养党性","desc":"深化党史、新中国史、改革开放史、社会主义发展史教育；弘扬以伟大建党精神为源头的中国共产党人精神谱系；明大德、守公德、严私德。"},{"title":"在实践中锤炼党性","desc":"党内政治生活是锤炼党性的“大熔炉”；用好批评和自我批评武器，开好民主生活会、组织生活会。"},{"title":"加强党性鉴别","desc":"把党性作为干部考察和党员民主评议的重要内容；重点了解党员干部的境界格局和忠诚度廉洁度。"}],"phrases":[["根本途径","学习、领悟、运用党的创新理论"],["突出位置","把对党忠诚摆在党性修养的突出位置"],["第一议题","坚持和完善“第一议题”制度"],["大熔炉","党内政治生活是锤炼党性的“大熔炉”"],["党性鉴别","重点了解境界格局和忠诚度廉洁度"],["七个有之 / 两个确立","对党忠诚教育中的关键词"]],"self":[{"q":"二十届五中全会通过的《决定》，主题是（ ）。","opts":["进一步全面深化改革、推进中国式现代化","持之以恒推进全面从严治党","制定国民经济和社会发展第十五个五年规划","全面推进依法治国"],"ans":"B","why":"《决定》全称即《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》。"},{"q":"《决定》指出，增强党性是全面从严治党的（ ）。","opts":["首要任务","根本性任务","中心工作","基础性工程"],"ans":"B","why":"原文：“增强党性是全面从严治党的根本性任务。”"},{"q":"《决定》要求，把加强党性修养作为（ ）。","opts":["阶段性任务","终身课题","专项教育","考核内容"],"ans":"B","why":"原文：“把加强党性修养作为终身课题。”"},{"q":"《决定》提出在六个方面下功夫。下列不属于这六个方面的是（ ）。","opts":["坚定理想信念","铸牢对党忠诚","厚植为民情怀","勇于自我革命"],"ans":"D","why":"六方面是：坚定理想信念、铸牢对党忠诚、厚植为民情怀、坚持实事求是、纯正道德品质、保持清正廉洁。“勇于自我革命”不在其中。"},{"q":"《决定》要求，把对党忠诚摆在党性修养的（ ）。","opts":["基础位置","突出位置","一般位置","辅助位置"],"ans":"B","why":"原文：“坚持把对党忠诚摆在党性修养的突出位置。”"},{"q":"加强党性修养的根本途径是（ ）。","opts":["学习、领悟、运用党的创新理论","参加组织生活会","学习党史、新中国史","开展批评和自我批评"],"ans":"A","why":"原文：“学习、领悟、运用党的创新理论是加强党性修养的根本途径。”"},{"q":"《决定》提出，坚持和完善（ ）制度，推动学习贯彻党的创新理论走深走实。","opts":["“三会一课”","“第一议题”","民主生活会","双重组织生活"],"ans":"B","why":"原文要求坚持和完善“第一议题”制度。"},{"q":"《决定》强调，党内政治生活是锤炼党性的（ ）。","opts":["“大熔炉”","“大课堂”","“主阵地”","“主渠道”"],"ans":"A","why":"原文：“党内政治生活是锤炼党性的‘大熔炉’。”"},{"q":"《决定》要求加强党性鉴别，重点了解党员、干部的（ ）。","opts":["政治能力和业务水平","工作实绩和群众口碑","境界格局和忠诚度廉洁度","理论水平和道德品质"],"ans":"C","why":"原文：重点了解党员、干部的境界格局和忠诚度廉洁度。"},{"q":"《决定》要求党员干部明大德、（ ）、严私德。","opts":["守公德","立品德","讲道德","重品行"],"ans":"A","why":"原文：“明大德、守公德、严私德。”"},{"q":"《决定》提出深化（ ）教育，弘扬以伟大建党精神为源头的中国共产党人精神谱系。","opts":["理想信念","党史、新中国史、改革开放史、社会主义发展史","党性党风党纪","党的创新理论"],"ans":"B","why":"原文要求深化党史、新中国史、改革开放史、社会主义发展史教育。"},{"q":"《决定》共8个部分，其中第二部分是（ ）。","opts":["严格贯彻执行民主集中制","增强共产党人的党性","驰而不息正风肃纪","坚持制度治党、依规治党"],"ans":"B","why":"8个部分中，第二部分的标题是“增强共产党人的党性”，也是老师点名的重点。"}],"stats":[["1","根本性任务","增强党性"],["1","终身课题","党性修养"],["6","方面下功夫","原文顺序"],["5","小标题","第二部分展开"]]}};</script>
+<script>(function () {
+  'use strict';
+  var DB = window.__MAOGAI_DATA__ || { subj: [], quiz: [], plenum: {} };
+  var KEY = 'maogai_slim_v1';
+  var state = loadState();
+  var currentView = 'home';
+  var subj = { filter: 'all', q: '', open: {}, recite: null, lastId: null };
+  var obj = { mode: 'seq', scope: 'all', queue: [], i: 0, picked: {}, answered: false, phase: 'question', sessionCorrect: 0, sessionTotal: 0, exam: null };
+  var examTimer = null;
+  var SUBJ_BY_ID = {};
+  DB.subj.forEach(function (q) { SUBJ_BY_ID[q.id] = q; });
+
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function esc(v) {
+    return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function pad(n, len) { var s = String(n); while (s.length < len) s = '0' + s; return s; }
+  function fmtTime(ms) {
+    if (ms < 0) ms = 0;
+    var t = Math.floor(ms / 1000), m = Math.floor(t / 60), s = t % 60;
+    return (m < 10 ? '0' + m : m) + ':' + (s < 10 ? '0' + s : s);
+  }
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = a[i]; a[i] = a[j]; a[j] = x; }
+    return a;
+  }
+  function toast(msg) {
+    var el = $('#toast'); if (!el) return;
+    el.textContent = msg; el.classList.add('on');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { el.classList.remove('on'); }, 1900);
+  }
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(KEY);
+      var s = raw ? JSON.parse(raw) : {};
+      return { mastered: s.mastered || {}, obj: s.obj || {}, self: s.self || {}, last: (s.last && typeof s.last === 'object') ? s.last : null };
+    } catch (e) { return { mastered: {}, obj: {}, self: {}, last: null }; }
+  }
+  function save() {
+    captureLast();
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+    refreshHomeStats();
+  }
+  function valId(v) { return (typeof v === 'string') ? v : ''; }
+  function captureLast() {
+    if (currentView !== 'subj' && currentView !== 'obj' && currentView !== 'plenum') return;
+    var last = { view: currentView, at: Date.now(), obj: null, subj: null };
+    if (currentView === 'obj') {
+      if (!obj.exam && obj.queue && obj.queue.length) {
+        last.obj = {
+          mode: obj.mode, scope: obj.scope,
+          queue: obj.queue.map(function (q) { return q.no; }),
+          i: obj.i, picked: obj.picked, answered: !!obj.answered, phase: obj.phase,
+          sessionCorrect: obj.sessionCorrect, sessionTotal: obj.sessionTotal
+        };
+      } else if (state.last && state.last.obj) {
+        last.obj = state.last.obj;
+      }
+    } else if (currentView === 'subj') {
+      var openId = valId(subj.lastId);
+      if (!openId) { for (var k in subj.open) { if (subj.open[k]) { openId = k; break; } } }
+      last.subj = {
+        filter: subj.filter, openId: openId || null,
+        recite: subj.recite ? { ids: subj.recite.ids.slice(), i: subj.recite.i, revealed: !!subj.recite.revealed, done: !!subj.recite.done } : null
+      };
+    }
+    state.last = last;
+  }
+  function fmtWhen(ts) {
+    if (!ts) return '';
+    var d = new Date(ts); if (isNaN(d.getTime())) return '';
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    return (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日 ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+  function resumeText() {
+    var l = state.last; if (!l || VIEWS.indexOf(l.view) < 0 || l.view === 'home') return '';
+    if (l.view === 'obj' && l.obj && l.obj.queue && l.obj.queue.length) {
+      var n = l.obj.queue.length, idx = Math.min(n, (parseInt(l.obj.i, 10) || 0) + 1);
+      var phase = l.obj.phase === 'done' ? '上一轮已完成' : ('第 ' + idx + ' / ' + n + ' 题');
+      return '客观题 · ' + phase;
+    }
+    if (l.view === 'subj' && l.subj) {
+      if (l.subj.recite && l.subj.recite.ids && l.subj.recite.ids.length) {
+        return '主观题 · 背题模式 第 ' + Math.min(l.subj.recite.ids.length, (parseInt(l.subj.recite.i, 10) || 0) + 1) + ' / ' + l.subj.recite.ids.length + ' 题';
+      }
+      var q = l.subj.openId ? SUBJ_BY_ID[l.subj.openId] : null;
+      return q ? ('主观题 · ' + q.id + ' ' + q.title) : '主观题 · 题目列表';
+    }
+    if (l.view === 'plenum') return '五中全会专项 · 党性自测';
+    return '';
+  }
+  function renderResumeCard() {
+    var el = $('#resumeCard'); if (!el) return;
+    var l = state.last, txt = resumeText();
+    var heroMain = $('#heroMain');
+    if (heroMain) heroMain.innerHTML = (txt ? '继续上次' : '开始刷客观题') + ' <span>→</span>';
+    var m = masteredCount(), a = answeredCount(), c = correctCount(), acc = a ? Math.round(c / a * 100) : 0;
+    if (txt) {
+      var extra = '';
+      if (l.view === 'obj') extra = '已刷 ' + a + ' / ' + DB.quiz.length + ' 题 · 正确率 ' + (a ? acc : 0) + '%';
+      else if (l.view === 'subj') extra = '已背会 ' + m + ' / ' + DB.subj.length + ' 题';
+      else if (l.view === 'plenum') { var done = 0, ok = 0; (state.self || {}); Object.keys(state.self || {}).forEach(function (k) { done++; if (state.self[k] && state.self[k].ok) ok++; }); extra = '已答 ' + done + ' / ' + ((DB.plenum && DB.plenum.self || []).length) + ' 题 · 答对 ' + ok; }
+      el.innerHTML = '<div class="resume-copy"><div class="resume-kicker">CONTINUE / 学习记录</div>' +
+        '<b>上次学到：' + esc(txt) + '</b>' +
+        '<span>' + esc(extra + (l.at ? '　' + fmtWhen(l.at) : '') + '　进度存在本机') + '</span></div>' +
+        '<button class="btn btn-primary btn-sm" type="button" data-resume="1">继续上次 <span>→</span></button>';
+    } else {
+      el.innerHTML = '<div class="resume-copy"><div class="resume-kicker">CONTINUE / 学习记录</div>' +
+        '<b>还没有学习记录</b><span>从客观题第 1 题或主观题 1-1 开始；之后这里会记住你学到哪，下次点开就能接着学。</span></div>' +
+        '<button class="btn btn-ghost btn-sm" type="button" data-resume="1">开始学习 <span>→</span></button>';
+    }
+  }
+  function entryKeys() { return Object.keys(state.obj); }
+  function answeredCount() {
+    var n = 0; entryKeys().forEach(function (k) { var x = state.obj[k]; if (x && x.picked && x.picked.length) n++; }); return n;
+  }
+  function correctCount() {
+    var n = 0; entryKeys().forEach(function (k) { var x = state.obj[k]; if (x && x.ok) n++; }); return n;
+  }
+  function wrongCount() {
+    var n = 0; entryKeys().forEach(function (k) { var x = state.obj[k]; if (x && x.picked && x.picked.length && !x.ok) n++; }); return n;
+  }
+  function masteredCount() { var n = 0; DB.subj.forEach(function (q) { if (state.mastered[q.id]) n++; }); return n; }
+
+  function refreshHomeStats() {
+    var m = masteredCount(), a = answeredCount(), c = correctCount(), acc = a ? Math.round(c / a * 100) : 0;
+    var box = $('#homeSnapshot');
+    if (box) {
+      box.innerHTML =
+        '<div class="snap"><strong>主观题背会</strong><b>' + m + '</b><span>/ ' + DB.subj.length + ' 题</span></div>' +
+        '<div class="snap"><strong>客观题已刷</strong><b>' + a + '</b><span>/ ' + DB.quiz.length + ' 题</span></div>' +
+        '<div class="snap"><strong>客观题正确率</strong><b>' + (a ? acc : 0) + '</b><span>%</span></div>' +
+        '<div class="snap"><strong>错题本</strong><b>' + wrongCount() + '</b><span>题待回看</span></div>';
+    }
+    $all('[data-subj-count]').forEach(function (el) {
+      var k = el.getAttribute('data-subj-count');
+      if (k === 'all') el.textContent = DB.subj.length;
+      else if (k === 'star') el.textContent = DB.subj.filter(function (q) { return q.star; }).length;
+      else if (k === 'mastered') el.textContent = m;
+      else if (k === 'unmastered') el.textContent = DB.subj.length - m;
+    });
+    var pt = $('#subjProgressText'); if (pt) pt.textContent = '背会 ' + m + ' / ' + DB.subj.length;
+    var pb = $('#subjProgressBar'); if (pb) pb.style.width = (DB.subj.length ? Math.round(m / DB.subj.length * 100) : 0) + '%';
+    renderResumeCard();
+  }
+
+  function renderHomeStars() {
+    var el = $('#starGrid'); if (!el) return;
+    var html = '';
+    DB.subj.filter(function (q) { return q.star; }).forEach(function (q) {
+      html += '<button class="star-chip" type="button" data-subj-open="' + q.id + '">' +
+        '<span class="sid">' + q.id + '</span><span>' + esc(q.title) + '</span><em>→</em></button>';
+    });
+    el.innerHTML = html;
+  }
+
+  var VIEWS = ['home', 'subj', 'obj', 'plenum'];
+  function showView(name, push) {
+    if (VIEWS.indexOf(name) < 0) name = 'home';
+    $all('.view').forEach(function (v) { v.classList.toggle('active', v.id === 'view-' + name); });
+    $all('.tab').forEach(function (t) { t.classList.toggle('active', t.getAttribute('data-view') === name); });
+    currentView = name;
+    if (push !== false) {
+      try { history.replaceState(null, '', '#' + name); } catch (e) {}
+    }
+    if (name !== 'home') save(); else refreshHomeStats();
+    window.scrollTo(0, 0);
+  }
+  function restoreObj(o) {
+    if (!o || !Array.isArray(o.queue) || !o.queue.length) return false;
+    var byNo = {};
+    DB.quiz.forEach(function (q) { byNo[q.no] = q; });
+    var qs = [];
+    for (var i = 0; i < o.queue.length; i++) { var q = byNo[o.queue[i]]; if (!q) return false; qs.push(q); }
+    if (obj.exam) { clearExamTimer(); obj.exam = null; }
+    obj.mode = (['seq', 'random', 'wrong'].indexOf(o.mode) >= 0) ? o.mode : 'seq';
+    obj.scope = (['all', 'single', 'multi'].indexOf(o.scope) >= 0) ? o.scope : 'all';
+    obj.queue = qs;
+    obj.i = Math.max(0, Math.min(qs.length - 1, parseInt(o.i, 10) || 0));
+    obj.picked = (o.picked && typeof o.picked === 'object') ? o.picked : {};
+    obj.answered = !!o.answered;
+    obj.phase = (o.phase === 'done') ? 'done' : 'question';
+    obj.sessionCorrect = parseInt(o.sessionCorrect, 10) || 0;
+    obj.sessionTotal = parseInt(o.sessionTotal, 10) || 0;
+    return true;
+  }
+  function restoreSubj(s) {
+    subj.filter = 'all'; subj.q = ''; subj.open = {}; subj.recite = null; subj.lastId = null;
+    if (!s || typeof s !== 'object') return;
+    subj.filter = (['all', 'star', 'unmastered', 'mastered'].indexOf(s.filter) >= 0) ? s.filter : 'all';
+    if (s.openId && SUBJ_BY_ID[s.openId]) { subj.open[s.openId] = true; subj.lastId = s.openId; }
+    if (s.recite && Array.isArray(s.recite.ids)) {
+      var ids = s.recite.ids.filter(function (id) { return !!SUBJ_BY_ID[id]; });
+      if (ids.length) {
+        subj.recite = { ids: ids, i: Math.max(0, Math.min(ids.length - 1, parseInt(s.recite.i, 10) || 0)), revealed: !!s.recite.revealed, done: !!s.recite.done };
+      }
+    }
+  }
+  function resumeLast() {
+    var l = state.last;
+    if (!l || VIEWS.indexOf(l.view) < 0 || l.view === 'home') { showView('obj'); startObj('seq'); return; }
+    if (l.view === 'obj') {
+      var ok = restoreObj(l.obj);
+      showView('obj');
+      if (!ok) startObj('seq'); else renderObj();
+      return;
+    }
+    if (l.view === 'subj') {
+      restoreSubj(l.subj);
+      showView('subj');
+      var inp = $('#subjSearch'); if (inp) inp.value = '';
+      renderSubj();
+      return;
+    }
+    showView('plenum');
+  }
+
+  /* ---------------- subjective ---------------- */
+  function subjList() {
+    var q = subj.q.trim().toLowerCase();
+    return DB.subj.filter(function (item) {
+      if (subj.filter === 'star' && !item.star) return false;
+      if (subj.filter === 'unmastered' && state.mastered[item.id]) return false;
+      if (subj.filter === 'mastered' && !state.mastered[item.id]) return false;
+      if (q) {
+        var hay = (item.id + ' ' + item.title + ' ' + item.short + ' ' + item.q + ' ' + item.plain).toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+  }
+  function updateSubjUI() {
+    $all('[data-subj-filter]').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-subj-filter') === subj.filter); });
+    refreshHomeStats();
+  }
+  function subjCard(q) {
+    var open = !!subj.open[q.id], mastered = !!state.mastered[q.id];
+    return '<article class="subj-card ' + (open ? 'open ' : '') + (mastered ? 'mastered' : '') + '" id="card-' + q.id + '">' +
+      '<div class="subj-head">' +
+        '<button class="subj-toggle" type="button" data-subj-toggle="' + q.id + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+          '<span class="sid">' + q.id + '</span>' +
+          (q.star ? '<span class="star-badge">★ 老师点名</span>' : '') +
+          '<span class="subj-title">' + esc(q.title) + '</span>' +
+          '<span class="subj-pages">教材 ' + esc(String(q.pages).replace('-', '–')) + '</span>' +
+          '<span class="chev">＋</span>' +
+        '</button>' +
+        '<button class="master-btn ' + (mastered ? 'on' : '') + '" type="button" data-subj-master="' + q.id + '">' + (mastered ? '✓ 已背会' : '标记背会') + '</button>' +
+      '</div>' +
+      '<div class="subj-body"' + (open ? '' : ' hidden') + '>' +
+        '<div class="block-label">题目原文 <em>QUESTION</em></div>' +
+        '<div class="qtext">' + q.qHtml + '</div>' +
+        '<div class="block-label">参考答案 <em>MODEL ANSWER</em></div>' +
+        '<div class="ans">' + q.aHtml + '</div>' +
+        '<div class="memory"><div class="mem-head"><b>大白话记忆</b><em>先记这个理，再背要点</em></div><div class="mem-text">' + q.memHtml + '</div></div>' +
+      '</div>' +
+    '</article>';
+  }
+  function reciteHtml() {
+    var r = subj.recite, q = SUBJ_BY_ID[r.ids[r.i]];
+    if (!q) { subj.recite = null; return ''; }
+    var total = r.ids.length, pct = Math.round((r.i + 1) / total * 100);
+    if (r.done) {
+      var good = r.ids.filter(function (id) { return state.mastered[id]; }).length;
+      return '<div class="recite-done"><div class="big">' + good + ' / ' + total + '</div>' +
+        '<h3>这一轮背完了</h3>' +
+        '<p>这组题里现在有 ' + good + ' 题标记为“背会了”。背题模式只记关键词，考场上还要展开成“观点 + 依据 + 一句解释”。</p>' +
+        '<div class="actions"><button class="btn btn-primary" type="button" data-subj-recite-again="1">再背一轮</button>' +
+        '<button class="btn btn-ghost" type="button" data-subj-recite-close="1">回到题目列表</button></div></div>';
+    }
+    var html = '<div class="recite-top"><div class="rt">背题模式 · 第 ' + (r.i + 1) + ' / ' + total + ' 题 · 先自己说一遍，再翻答案</div>' +
+      '<button class="btn btn-soft btn-sm" type="button" data-subj-recite-close="1">退出背诵</button></div>' +
+      '<div class="recite-progress"><i style="width:' + pct + '%"></i></div>' +
+      '<div class="flash-card">' +
+        '<div class="flash-meta"><span class="sid">' + q.id + '</span>' +
+          (q.star ? '<span class="star-badge">★ 老师点名</span>' : '') +
+          '<span>' + esc(q.title) + '</span><span>教材 ' + esc(String(q.pages).replace('-', '–')) + '</span></div>' +
+        '<div class="flash-q">' + esc(q.q) + '</div>';
+    if (!r.revealed) {
+      html += '<div class="flash-actions"><button class="btn btn-primary" type="button" data-subj-reveal="1">看答案</button>' +
+        '<span class="flash-hint">先在心里列 3–5 个关键词，别急着翻</span></div>';
+    } else {
+      html += '<div class="flash-answer">' +
+        '<div class="block-label">参考答案 <em>MODEL ANSWER</em></div>' +
+        '<div class="ans">' + q.aHtml + '</div>' +
+        '<div class="memory"><div class="mem-head"><b>大白话记忆</b><em>先记这个理，再背要点</em></div><div class="mem-text">' + q.memHtml + '</div></div>' +
+        '<div class="rate-row"><span class="rh">这一题背得怎么样？</span>' +
+          '<button class="rate-btn bad" type="button" data-subj-rate="bad">没记住</button>' +
+          '<button class="rate-btn mid" type="button" data-subj-rate="mid">有印象</button>' +
+          '<button class="rate-btn good" type="button" data-subj-rate="good">背会了</button>' +
+        '</div></div>';
+    }
+    html += '</div>';
+    return html;
+  }
+  function renderSubj() {
+    updateSubjUI();
+    var stage = $('#subjStage'); if (!stage) return;
+    if (subj.recite) { stage.innerHTML = reciteHtml(); return; }
+    var list = subjList();
+    if (!list.length) {
+      stage.innerHTML = '<div class="empty"><b>没有符合条件的题</b><p>换个关键词，或者把筛选切回“全部”。</p>' +
+        '<div style="margin-top:14px"><button class="btn btn-ghost btn-sm" type="button" data-subj-filter="all">清除筛选</button></div></div>';
+      return;
+    }
+    var html = '';
+    list.forEach(function (q) { html += subjCard(q); });
+    stage.innerHTML = html;
+  }
+  function startRecite() {
+    var list = subjList();
+    if (!list.length) list = DB.subj.slice();
+    subj.recite = { ids: list.map(function (q) { return q.id; }), i: 0, revealed: false, done: false };
+    renderSubj();
+    save();
+    window.scrollTo(0, 0);
+  }
+  function scrollStage() {
+    var st = $('#subjStage'); if (!st) return;
+    var y = st.getBoundingClientRect().top + window.pageYOffset - 92;
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  }
+  function revealRecite() {
+    if (!subj.recite || subj.recite.revealed) return;
+    subj.recite.revealed = true; renderSubj(); save();
+    setTimeout(function () {
+      var el = $('.flash-answer');
+      if (el) {
+        var y = el.getBoundingClientRect().top + window.pageYOffset - 92;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }, 30);
+  }
+  function rateRecite(level) {
+    var r = subj.recite; if (!r || r.done) return;
+    var id = r.ids[r.i];
+    if (level === 'good') state.mastered[id] = true; else delete state.mastered[id];
+    if (r.i >= r.ids.length - 1) { r.done = true; renderSubj(); window.scrollTo(0, 0); }
+    else { r.i++; r.revealed = false; renderSubj(); scrollStage(); }
+    save();
+  }
+  function openSubjective(id) {
+    showView('subj');
+    subj.filter = 'all'; subj.q = ''; subj.recite = null; subj.open[id] = true; subj.lastId = id;
+    var inp = $('#subjSearch'); if (inp) inp.value = '';
+    renderSubj();
+    save();
+    setTimeout(function () {
+      var card = $('#card-' + id);
+      if (card) { var y = card.getBoundingClientRect().top + window.pageYOffset - 92; window.scrollTo({ top: y, behavior: 'smooth' }); }
+    }, 80);
+  }
+
+  /* ---------------- objective ---------------- */
+  function scopeQs() {
+    return DB.quiz.filter(function (q) { return obj.scope === 'all' || q.type === obj.scope; });
+  }
+  function startObj(mode) {
+    obj.mode = mode; obj.exam = null; clearExamTimer();
+    obj.sessionCorrect = 0; obj.sessionTotal = 0; obj.answered = false; obj.picked = {};
+    var base = scopeQs();
+    if (mode === 'wrong') {
+      obj.queue = base.filter(function (q) { var st = state.obj[q.no]; return st && st.picked && st.picked.length && !st.ok; });
+      obj.i = 0;
+    } else if (mode === 'random') {
+      obj.queue = shuffle(base); obj.i = 0;
+    } else {
+      obj.queue = base; obj.i = 0;
+      for (var k = 0; k < base.length; k++) {
+        var st2 = state.obj[base[k].no];
+        if (!st2 || !st2.picked || !st2.picked.length) { obj.i = k; break; }
+      }
+    }
+    obj.phase = obj.queue.length ? 'question' : 'empty';
+    renderObj();
+    save();
+  }
+  function typeLabel(t) { return t === 'multi' ? '多选' : '单选'; }
+  function fmtAnswerText(q) {
+    var text = q.ansText || '';
+    return text ? '<span>选项内容：' + esc(text) + '</span>' : '';
+  }
+  function optHtml(q, o, picked, showResult, disabled) {
+    var sel = !!picked[o.l], cls = 'opt', mark = '';
+    if (showResult) {
+      if (o.c) { cls += ' correct'; mark = '<span class="mark">✓</span>'; }
+      else if (sel) { cls += ' wrong'; mark = '<span class="mark">✕</span>'; }
+      if (sel) cls += ' selected';
+    } else if (sel) { cls += ' selected'; }
+    return '<button type="button" class="' + cls + '" data-opt="' + o.l + '"' + (disabled ? ' disabled' : '') + '>' +
+      '<span class="letter">' + o.l + '</span><span class="ot">' + esc(o.t) + '</span>' + mark + '</button>';
+  }
+  function feedbackHtml(q, ok, picked) {
+    return '<div class="feedback">' +
+      '<div class="verdict ' + (ok ? 'ok' : 'bad') + '"><span class="ic">' + (ok ? '✓' : '✕') + '</span>' + (ok ? '回答正确' : '回答错误') + '</div>' +
+      '<div class="answer-line">正确答案 <b>' + q.answer + '</b> ' + fmtAnswerText(q) + '</div>' +
+      '<div class="expl-box"><span class="elabel">白话解释</span>' + esc(q.exp) + '</div>' +
+    '</div>';
+  }
+  function objMetricsHtml() {
+    var a = answeredCount(), c = correctCount(), acc = a ? Math.round(c / a * 100) : 0;
+    return '<div class="obj-metrics">' +
+      '<div class="metric"><b>' + a + '</b><div><strong>已刷题数</strong><span>共 ' + DB.quiz.length + ' 题 · 已答 ' + a + '</span></div></div>' +
+      '<div class="metric"><b>' + c + '</b><div><strong>累计答对</strong><span>按最新一次作答计</span></div></div>' +
+      '<div class="metric"><b>' + (a ? acc : 0) + '<small style="font-size:13px">%</small></b><div><strong>正确率</strong><span>错题自动收进错题本</span></div></div>' +
+    '</div>';
+  }
+  function objToolbarHtml() {
+    var wrongN = wrongCount();
+    return '<div class="obj-toolbar">' +
+      '<div class="seg">' +
+        '<button type="button" class="' + (obj.mode === 'seq' ? 'active' : '') + '" data-ob="mode" data-mode="seq">顺序练习</button>' +
+        '<button type="button" class="' + (obj.mode === 'random' ? 'active' : '') + '" data-ob="mode" data-mode="random">随机练习</button>' +
+        '<button type="button" class="' + (obj.mode === 'wrong' ? 'active' : '') + '" data-ob="mode" data-mode="wrong">错题本 ' + wrongN + '</button>' +
+      '</div>' +
+      '<div class="scope-row">' +
+        '<button type="button" class="chip ' + (obj.scope === 'all' ? 'active' : '') + '" data-ob="scope" data-scope="all">全部 ' + DB.quiz.length + '</button>' +
+        '<button type="button" class="chip ' + (obj.scope === 'single' ? 'active' : '') + '" data-ob="scope" data-scope="single">单选 ' + DB.quiz.filter(function (q) { return q.type === 'single'; }).length + '</button>' +
+        '<button type="button" class="chip ' + (obj.scope === 'multi' ? 'active' : '') + '" data-ob="scope" data-scope="multi">多选 ' + DB.quiz.filter(function (q) { return q.type === 'multi'; }).length + '</button>' +
+      '</div>' +
+      '<button type="button" class="btn btn-primary btn-sm exam-cta" data-ob="exam">模拟卷 · 15 题</button>' +
+    '</div>';
+  }
+  function objStageHtml() {
+    if (obj.phase === 'empty') {
+      return '<div class="empty"><b>错题本还是空的</b><p>先去顺序练习或模拟卷做几题。答错的题会自动收进来，历史错题可以反复刷。</p>' +
+        '<div style="margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">' +
+        '<button class="btn btn-primary btn-sm" type="button" data-ob="mode" data-mode="seq">去顺序练习</button>' +
+        '<button class="btn btn-ghost btn-sm" type="button" data-ob="mode" data-mode="random">随机练 20 题？</button></div></div>';
+    }
+    if (obj.phase === 'done') {
+      var total = obj.sessionTotal, good = obj.sessionCorrect, pct = total ? Math.round(good / total * 100) : 0;
+      return '<div class="done-card"><div class="big">' + good + ' / ' + total + '</div><h3>这一轮完成</h3>' +
+        '<p>正确率 ' + pct + '%。答错的题已经在错题本里，回看解释比再刷一遍更有用。</p>' +
+        '<div class="actions"><button class="btn btn-primary" type="button" data-ob="restart">再练一轮</button>' +
+        '<button class="btn btn-ghost" type="button" data-ob="to-wrong">看错题本' + (wrongCount() ? '（' + wrongCount() + '）' : '') + '</button>' +
+        '<button class="btn btn-ghost" type="button" data-go="home">回首页</button></div></div>';
+    }
+    var q = obj.queue[obj.i]; if (!q) return '';
+    var picked = obj.picked, isMulti = q.type === 'multi';
+    var pickedKeys = Object.keys(picked).sort();
+    var pct2 = Math.round((obj.i + 1) / obj.queue.length * 100);
+    var opts = '';
+    q.opts.forEach(function (o) { opts += optHtml(q, o, picked, obj.answered, obj.answered); });
+    var html = '<div class="quiz-card" id="quizCard">' +
+      '<div class="quiz-top"><span class="q-index">第 ' + (obj.i + 1) + ' / ' + obj.queue.length + ' 题</span>' +
+        '<div class="q-tags"><span class="tag ' + (isMulti ? 'red' : '') + '">' + typeLabel(q.type) + '</span><span class="platform">平台 ' + pad(q.pno, 3) + '</span></div></div>' +
+      '<div class="quiz-progress"><i style="width:' + pct2 + '%"></i></div>' +
+      '<div class="q-stem">' + esc(q.stem) + '</div>' +
+      '<div class="opts">' + opts + '</div>';
+    if (!obj.answered) {
+      if (isMulti) {
+        html += '<div class="quiz-foot"><span class="hint">多选题：选出所有正确项后提交；少选、错选均不得分。</span>' +
+          '<button class="btn btn-primary btn-sm" type="button" data-ob="submit" style="margin-left:auto"' + (pickedKeys.length ? '' : ' disabled') + '>提交答案</button></div>';
+      } else {
+        html += '<div class="quiz-foot"><span class="hint">单选题：点选项即判定，不需要再点提交。</span></div>';
+      }
+    } else {
+      var ok = pickedKeys.join('') === q.answer;
+      html += feedbackHtml(q, ok, picked);
+      html += '<div class="quiz-next"><span class="left">答错会自动收进错题本 · 解释比字母重要</span><div class="right">' +
+        (obj.i < obj.queue.length - 1
+          ? '<button class="btn btn-primary" type="button" data-ob="next">下一题 →</button>'
+          : '<button class="btn btn-primary" type="button" data-ob="next">完成本轮 →</button>') +
+      '</div></div>';
+    }
+    html += '</div>';
+    return html;
+  }
+  function renderObj() {
+    var app = $('#objApp'); if (!app) return;
+    if (obj.exam) { renderExam(app); return; }
+    app.innerHTML = objMetricsHtml() + objToolbarHtml() + '<div id="objStage">' + objStageHtml() + '</div>';
+  }
+  function submitObj() {
+    if (obj.answered || obj.exam) return;
+    var q = obj.queue[obj.i]; if (!q) return;
+    var letters = Object.keys(obj.picked).sort();
+    if (!letters.length) return;
+    var ok = letters.join('') === q.answer;
+    state.obj[q.no] = { picked: letters, ok: ok, ts: Date.now() };
+    obj.answered = true; obj.sessionTotal++; if (ok) obj.sessionCorrect++;
+    renderObj();
+    save();
+  }
+  function nextObj() {
+    if (obj.i < obj.queue.length - 1) {
+      obj.i++; obj.picked = {}; obj.answered = false; obj.phase = 'question';
+      renderObj();
+      save();
+      var card = $('#quizCard');
+      if (card) { var y = card.getBoundingClientRect().top + window.pageYOffset - 92; window.scrollTo({ top: y, behavior: 'smooth' }); }
+    } else {
+      obj.phase = 'done'; obj.answered = false; renderObj();
+      save();
+      window.scrollTo(0, 0);
+    }
+  }
+  function onOptionClick(letter) {
+    if (obj.exam) {
+      var ex = obj.exam; if (ex.submitted) return;
+      var q = ex.qs[ex.i], cur = ex.picks[q.no] || [];
+      if (q.type === 'single') ex.picks[q.no] = [letter];
+      else {
+        if (cur.indexOf(letter) >= 0) ex.picks[q.no] = cur.filter(function (x) { return x !== letter; });
+        else ex.picks[q.no] = cur.concat(letter).sort();
+      }
+      renderObj();
+      return;
+    }
+    if (obj.answered) return;
+    var q2 = obj.queue[obj.i]; if (!q2) return;
+    if (q2.type === 'single') { obj.picked = {}; obj.picked[letter] = true; submitObj(); }
+    else { if (obj.picked[letter]) delete obj.picked[letter]; else obj.picked[letter] = true; renderObj(); save(); }
+  }
+
+  /* ---------------- exam ---------------- */
+  function clearExamTimer() { if (examTimer) { clearInterval(examTimer); examTimer = null; } }
+  function startExam() {
+    clearExamTimer();
+    var singles = shuffle(DB.quiz.filter(function (q) { return q.type === 'single'; })).slice(0, 10);
+    var multis = shuffle(DB.quiz.filter(function (q) { return q.type === 'multi'; })).slice(0, 5);
+    obj.exam = { qs: shuffle(singles.concat(multis)), i: 0, picks: {}, submitted: false, started: Date.now(), rows: null, onlyWrong: false, score: 0, correct: 0, elapsed: 0 };
+    renderObj();
+    examTimer = setInterval(function () {
+      if (!obj.exam || obj.exam.submitted) return;
+      var el = $('#examClock'); if (el) el.textContent = '用时 ' + fmtTime(Date.now() - obj.exam.started);
+    }, 1000);
+    window.scrollTo(0, 0);
+  }
+  function examQuestionHtml() {
+    var ex = obj.exam, q = ex.qs[ex.i];
+    var pickedArr = ex.picks[q.no] || [], picked = {};
+    pickedArr.forEach(function (l) { picked[l] = true; });
+    var pct = Math.round((ex.i + 1) / ex.qs.length * 100);
+    var pal = '';
+    ex.qs.forEach(function (qq, idx) {
+      var done = ex.picks[qq.no] && ex.picks[qq.no].length;
+      pal += '<button type="button" class="pal ' + (done ? 'done ' : '') + (idx === ex.i ? 'cur' : '') + '" data-ob="exam-jump" data-idx="' + idx + '" title="第 ' + (idx + 1) + ' 题">' + (idx + 1) + '</button>';
+    });
+    var opts = '';
+    q.opts.forEach(function (o) { opts += optHtml(q, o, picked, false, false); });
+    var nextLabel = ex.i < ex.qs.length - 1 ? '下一题 →' : '交卷';
+    var answeredN = 0; ex.qs.forEach(function (qq) { if (ex.picks[qq.no] && ex.picks[qq.no].length) answeredN++; });
+    var submitDisabled = ex.i === ex.qs.length - 1 && answeredN < ex.qs.length;
+    return '<div class="exam-header">' +
+        '<div class="exam-title">模拟卷 <small>随机 10 单选 + 5 多选 · 满分 30 分 · 每题 2 分</small></div>' +
+        '<div class="exam-clock" id="examClock">用时 ' + fmtTime(Date.now() - ex.started) + '</div>' +
+        '<button class="btn btn-ghost btn-sm" type="button" data-ob="exam-exit">退出模拟</button>' +
+      '</div>' +
+      '<div class="exam-palette">' + pal + '</div>' +
+      '<div class="exam-note">点题号可以跳题，已答的题号会变深色。选好就换题，最后统一交卷；多选少选、错选均不得分。模拟卷按考试规则记分，也会计入刷题进度与错题本。</div>' +
+      '<div class="quiz-card" id="quizCard">' +
+        '<div class="quiz-top"><span class="q-index">第 ' + (ex.i + 1) + ' / ' + ex.qs.length + ' 题</span>' +
+          '<div class="q-tags"><span class="tag ' + (q.type === 'multi' ? 'red' : '') + '">' + typeLabel(q.type) + '</span><span class="platform">平台 ' + pad(q.pno, 3) + '</span></div></div>' +
+        '<div class="quiz-progress"><i style="width:' + pct + '%"></i></div>' +
+        '<div class="q-stem">' + esc(q.stem) + '</div>' +
+        '<div class="opts">' + opts + '</div>' +
+        '<div class="quiz-foot"><span class="hint">已答 ' + answeredN + ' / 15 题 · 交卷后统一判分并给出解释</span></div>' +
+        '<div class="quiz-next"><span class="left">' + (ex.i === ex.qs.length - 1 && answeredN < ex.qs.length ? '还有 ' + (ex.qs.length - answeredN) + ' 题没答，点上方题号补完再交卷' : '') + '</span>' +
+          '<div class="right">' +
+            (ex.i > 0 ? '<button class="btn btn-ghost" type="button" data-ob="exam-prev">← 上一题</button>' : '') +
+            (ex.i < ex.qs.length - 1
+              ? '<button class="btn btn-primary" type="button" data-ob="exam-next">' + nextLabel + '</button>'
+              : '<button class="btn btn-primary" type="button" data-ob="exam-submit"' + (submitDisabled ? ' disabled' : '') + '>交卷 · 查看成绩</button>') +
+          '</div></div>' +
+      '</div>';
+  }
+  function examReportHtml() {
+    var ex = obj.exam;
+    var rows = ex.rows.filter(function (r) { return !ex.onlyWrong || !r.ok; });
+    var body = '';
+    if (!rows.length) {
+      body = '<div class="empty" style="margin-top:16px"><b>没有错题</b><p>这套全对，换一套继续，或者回到顺序练习。</p></div>';
+    } else {
+      rows.forEach(function (r) {
+        var q = r.q, picked = {};
+        r.picked.forEach(function (l) { picked[l] = true; });
+        var opts = '';
+        q.opts.forEach(function (o) { opts += optHtml(q, o, picked, true, true); });
+        body += '<div class="review-item">' +
+          '<div class="review-top"><span class="review-no">' + (ex.qs.indexOf(q) + 1) + '</span>' +
+            '<span class="tag ' + (q.type === 'multi' ? 'red' : '') + '">' + typeLabel(q.type) + '</span>' +
+            '<span class="platform">平台 ' + pad(q.pno, 3) + '</span>' +
+            '<span class="tag ' + (r.ok ? 'green' : 'red') + '">' + (r.ok ? '答对' : '答错') + '</span></div>' +
+          '<div class="review-stem">' + esc(q.stem) + '</div>' +
+          '<div class="opts">' + opts + '</div>' +
+          '<div class="answer-line">正确答案 <b>' + q.answer + '</b> ' + fmtAnswerText(q) + '</div>' +
+          '<div class="expl-box"><span class="elabel">白话解释</span>' + esc(q.exp) + '</div>' +
+        '</div>';
+      });
+    }
+    return '<div class="report">' +
+      '<div class="report-head">' +
+        '<div class="score-wrap"><span class="score-big">' + ex.score + '</span><span class="score-max">/ 30</span></div>' +
+        '<div class="report-info"><h3>模拟卷成绩</h3>' +
+          '<p>答对 ' + ex.correct + ' / 15 题 · 用时 ' + fmtTime(ex.elapsed) + ' · 客观题每题 2 分，多选少选、错选不得分。</p>' +
+          '<p>已计入刷题进度，答错的题自动收进错题本；下面可以逐题回看。</p></div>' +
+        '<div class="report-actions"><label class="only-wrong"><input type="checkbox" data-exam-only="1"' + (ex.onlyWrong ? ' checked' : '') + '> 只看错题</label></div>' +
+      '</div>' +
+      '<div class="review-list">' + body + '</div>' +
+      '<div class="quiz-next"><span class="left">模拟卷只覆盖 15 题；正式考试的 1–2 道时政题另看“五中全会”页。</span>' +
+        '<div class="right"><button class="btn btn-ghost btn-sm" type="button" data-ob="exam-again">再来一套</button>' +
+        '<button class="btn btn-primary btn-sm" type="button" data-ob="exam-back">返回刷题</button></div></div>' +
+    '</div>';
+  }
+  function renderExam(app) {
+    if (obj.exam.submitted) { app.innerHTML = examReportHtml(); return; }
+    app.innerHTML = examQuestionHtml();
+  }
+  function submitExam() {
+    var ex = obj.exam; if (!ex || ex.submitted) return;
+    var answeredN = 0; ex.qs.forEach(function (qq) { if (ex.picks[qq.no] && ex.picks[qq.no].length) answeredN++; });
+    if (answeredN < ex.qs.length) { toast('还有 ' + (ex.qs.length - answeredN) + ' 题没答'); return; }
+    var rows = [], correct = 0;
+    ex.qs.forEach(function (q) {
+      var picked = (ex.picks[q.no] || []).slice().sort();
+      var ok = picked.join('') === q.answer;
+      if (ok) correct++;
+      state.obj[q.no] = { picked: picked, ok: ok, ts: Date.now() };
+      rows.push({ q: q, picked: picked, ok: ok });
+    });
+    ex.rows = rows; ex.correct = correct; ex.score = correct * 2; ex.elapsed = Date.now() - ex.started; ex.submitted = true;
+    clearExamTimer(); save(); renderObj(); window.scrollTo(0, 0);
+  }
+
+  /* ---------------- plenum ---------------- */
+  function renderPlenum() {
+    var app = $('#plenumApp'); if (!app) return;
+    var p = DB.plenum || {};
+    var parts = '';
+    (p.parts || []).forEach(function (x) {
+      parts += '<div class="part-card ' + (x.focus ? 'focus' : '') + '">' +
+        '<div class="part-no">' + esc(x.n) + '</div>' +
+        '<div class="part-body"><b>' + esc(x.title) + '</b><span>' + esc(x.sub || '') + '</span>' +
+          (x.note ? '<em>' + esc(x.note) + '</em>' : '') + '</div></div>';
+    });
+    var six = '';
+    (p.six || []).forEach(function (s) { six += '<div class="six-chip">' + esc(s) + '</div>'; });
+    var five = '';
+    (p.five || []).forEach(function (f, i) {
+      five += '<li><span class="n">' + (i + 1) + '</span><div><b>' + esc(f.title) + '</b>' +
+        (f.desc ? '<span>' + esc(f.desc) + '</span>' : '') + '</div></li>';
+    });
+    var phrases = '';
+    (p.phrases || []).forEach(function (x) {
+      phrases += '<div class="phrase"><b>' + esc(x[0]) + '</b> · ' + esc(x[1]) + '</div>';
+    });
+    var stats = p.stats || [
+      ['1', '根本性任务', '增强党性'], ['1', '终身课题', '党性修养'], ['6', '方面下功夫', '原文顺序'], ['5', '小标题', '第二部分展开']
+    ];
+    var statHtml = '';
+    stats.forEach(function (s) { statHtml += '<div class="p-stat"><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '<br>' + esc(s[2]) + '</span></div>'; });
+    var top =
+      '<div class="plenum-top">' +
+        '<div class="plenum-card">' +
+          '<div class="p-blocktitle">《决定》八个部分 <em>老师说的“七个板块” = 第二至第八部分</em></div>' +
+          '<div class="part-grid">' + parts + '</div>' +
+          '<div class="p-callout"><b>老师原话：</b>客观题可能 1–2 道不来自 175 题库，考本年度最新会议精神。范围就是《决定》；重点看全文，尤其是“增强共产党人的党性”。</div>' +
+        '</div>' +
+        '<div class="plenum-card dark">' +
+          '<div class="p-dark-kicker">DECISION · PART TWO</div>' +
+          '<h3>增强共产党人的党性</h3>' +
+          '<p>《决定》第二部分标题。先记“一个根本性任务、一个终身课题、六个方面下功夫、五个小标题”，再往下看原文关键词。</p>' +
+          '<div class="p-stats">' + statHtml + '</div>' +
+          '<div class="p-blocktitle">六个方面下功夫 <em>原文顺序</em></div>' +
+          '<div class="six-grid">' + six + '</div>' +
+          '<div class="p-blocktitle">五个小标题 <em>第二部分展开</em></div>' +
+          '<ul class="subs-list">' + five + '</ul>' +
+        '</div>' +
+      '</div>' +
+      '<div class="plenum-card" style="margin-top:16px">' +
+        '<div class="p-blocktitle">容易出客观题的原话 <em>关键词对齐，不用背整段</em></div>' +
+        '<div class="phrase-grid">' + phrases + '</div>' +
+      '</div>' +
+      '<div class="plenum-card" style="margin-top:16px">' +
+        '<div class="p-blocktitle">党性自测 12 题 <em>依据原文自编 · 非官方 · 不押题</em></div>' +
+        '<div class="self-score">已答 <b id="selfDone">0</b> / 12 · 答对 <b id="selfOk">0</b>' +
+          '<span>· 先读原文，再来检验；不要只记字母</span>' +
+          '<button class="linkbtn" type="button" data-pl="self-reset">重做自测</button></div>' +
+        '<div class="self-grid" id="selfGrid"></div>' +
+        '<div class="self-note">自测是依据《决定》原文自编，不是老师出的题，也不押题；点击选项立即判定，答错会显示一句话依据。</div>' +
+      '</div>';
+    app.innerHTML = top;
+    renderSelf();
+  }
+  function renderSelf() {
+    var grid = $('#selfGrid'); if (!grid) return;
+    var data = (DB.plenum && DB.plenum.self) || [];
+    var done = 0, ok = 0;
+    data.forEach(function (q, i) { var st = state.self[i]; if (st) { done++; if (st.ok) ok++; } });
+    var dEl = $('#selfDone'), oEl = $('#selfOk');
+    if (dEl) dEl.textContent = done; if (oEl) oEl.textContent = ok;
+    var html = '';
+    data.forEach(function (q, i) {
+      var st = state.self[i], answered = !!st;
+      var opts = '';
+      q.opts.forEach(function (t, idx) {
+        var letter = String.fromCharCode(65 + idx), cls = 'self-opt';
+        if (answered) {
+          if (letter === q.ans) cls += ' correct';
+          else if (st.picked === letter) cls += ' wrong';
+        }
+        opts += '<button type="button" class="' + cls + '" data-pl-opt="' + letter + '" data-pl-idx="' + i + '"' + (answered ? ' disabled' : '') + '>' +
+          '<span class="l">' + letter + '</span><span>' + esc(t) + '</span></button>';
+      });
+      html += '<div class="self-card">' +
+        '<div class="self-top"><span class="self-n">' + pad(i + 1, 2) + '</span><p class="self-q">' + esc(q.q) + '</p></div>' +
+        '<div class="self-opts">' + opts + '</div>' +
+        (answered ? '<div class="self-expl"><b>答案 ' + q.ans + '。</b>' + esc(q.why || '') + '</div>' : '') +
+      '</div>';
+    });
+    grid.innerHTML = html;
+  }
+
+  /* ---------------- events ---------------- */
+  document.addEventListener('click', function (e) {
+    var t = e.target; if (!t || !t.closest) return;
+    var el;
+    if ((el = t.closest('.tab'))) { e.preventDefault(); showView(el.getAttribute('data-view')); return; }
+    if ((el = t.closest('[data-go]'))) { e.preventDefault(); showView(el.getAttribute('data-go')); return; }
+    if ((el = t.closest('[data-subj-open]'))) { openSubjective(el.getAttribute('data-subj-open')); return; }
+    if ((el = t.closest('[data-resume]'))) { e.preventDefault(); resumeLast(); return; }
+    if ((el = t.closest('[data-subj-filter]'))) {
+      subj.filter = el.getAttribute('data-subj-filter');
+      subj.recite = null;
+      renderSubj();
+      save();
+      return;
+    }
+    if ((el = t.closest('[data-subj-toggle]'))) {
+      var id = el.getAttribute('data-subj-toggle');
+      subj.open[id] = !subj.open[id];
+      if (subj.open[id]) subj.lastId = id;
+      renderSubj();
+      save();
+      return;
+    }
+    if ((el = t.closest('[data-subj-master]'))) {
+      var mid = el.getAttribute('data-subj-master');
+      if (state.mastered[mid]) { delete state.mastered[mid]; toast('已取消“背会”标记'); }
+      else { state.mastered[mid] = true; toast('已标记为“背会”'); }
+      save(); renderSubj();
+      return;
+    }
+    if ((el = t.closest('[data-subj-recite]'))) { startRecite(); return; }
+    if ((el = t.closest('[data-subj-reveal]'))) { revealRecite(); return; }
+    if ((el = t.closest('[data-subj-rate]'))) { rateRecite(el.getAttribute('data-subj-rate')); return; }
+    if ((el = t.closest('[data-subj-recite-close]'))) { subj.recite = null; renderSubj(); save(); window.scrollTo(0, 0); return; }
+    if ((el = t.closest('[data-subj-recite-again]'))) {
+      if (subj.recite) { subj.recite.i = 0; subj.recite.revealed = false; subj.recite.done = false; }
+      renderSubj(); save(); window.scrollTo(0, 0);
+      return;
+    }
+    if ((el = t.closest('[data-ob]'))) {
+      var act = el.getAttribute('data-ob');
+      if (act === 'mode') { startObj(el.getAttribute('data-mode')); return; }
+      if (act === 'scope') { obj.scope = el.getAttribute('data-scope'); startObj(obj.mode); return; }
+      if (act === 'exam') { startExam(); return; }
+      if (act === 'submit') { submitObj(); return; }
+      if (act === 'next') { nextObj(); return; }
+      if (act === 'restart') { startObj(obj.mode); return; }
+      if (act === 'to-wrong') { startObj('wrong'); return; }
+      if (act === 'exam-exit') { clearExamTimer(); obj.exam = null; startObj(obj.mode); toast('已退出模拟卷'); return; }
+      if (act === 'exam-jump') { if (obj.exam && !obj.exam.submitted) { obj.exam.i = parseInt(el.getAttribute('data-idx'), 10); renderObj(); window.scrollTo(0, 0); } return; }
+      if (act === 'exam-prev') { if (obj.exam && obj.exam.i > 0) { obj.exam.i--; renderObj(); window.scrollTo(0, 0); } return; }
+      if (act === 'exam-next') { if (obj.exam && obj.exam.i < obj.exam.qs.length - 1) { obj.exam.i++; renderObj(); window.scrollTo(0, 0); } return; }
+      if (act === 'exam-submit') { submitExam(); return; }
+      if (act === 'exam-again') { startExam(); return; }
+      if (act === 'exam-back') { clearExamTimer(); obj.exam = null; startObj(obj.mode); return; }
+      return;
+    }
+    if ((el = t.closest('[data-opt]'))) {
+      if (el.disabled) return;
+      onOptionClick(el.getAttribute('data-opt'));
+      return;
+    }
+    if ((el = t.closest('[data-pl-opt]'))) {
+      if (el.disabled) return;
+      var idx = parseInt(el.getAttribute('data-pl-idx'), 10);
+      var letter = el.getAttribute('data-pl-opt');
+      if (state.self[idx]) return;
+      var q = DB.plenum.self[idx];
+      state.self[idx] = { picked: letter, ok: letter === q.ans };
+      save(); renderSelf();
+      return;
+    }
+    if ((el = t.closest('[data-pl]'))) {
+      if (el.getAttribute('data-pl') === 'self-reset') {
+        state.self = {}; save(); renderSelf(); toast('自测已重置');
+      }
+      return;
+    }
+    if ((el = t.closest('[data-reset]'))) {
+      if (!window.confirm('确定清空本机上的背题进度、刷题记录与自测答案吗？此操作不可撤销。')) return;
+      state = { mastered: {}, obj: {}, self: {}, last: null };
+      subj.open = {}; subj.recite = null; subj.lastId = null;
+      if (obj.exam) { clearExamTimer(); obj.exam = null; }
+      save();
+      try { localStorage.removeItem(KEY); } catch (err) {}
+      startObj('seq'); renderSubj(); renderPlenum(); refreshHomeStats();
+      toast('已清空本机进度');
+      return;
+    }
+  });
+  document.addEventListener('input', function (e) {
+    if (e.target && e.target.id === 'subjSearch') { subj.q = e.target.value; renderSubj(); }
+  });
+  document.addEventListener('change', function (e) {
+    if (e.target && e.target.getAttribute('data-exam-only') && obj.exam) {
+      obj.exam.onlyWrong = e.target.checked; renderObj();
+    }
+  });
+  window.addEventListener('hashchange', function () {
+    var h = (location.hash || '').replace('#', '');
+    if (VIEWS.indexOf(h) >= 0) showView(h, false);
+  });
+
+  function init() {
+    renderHomeStars();
+    renderSubj();
+    startObj('seq');
+    renderPlenum();
+    refreshHomeStats();
+    var h = (location.hash || '').replace('#', '');
+    if (VIEWS.indexOf(h) >= 0) showView(h, false);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
+</body>
+</html>
