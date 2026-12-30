@@ -103,6 +103,8 @@ main{padding-bottom:20px;min-height:70vh}
 .snap b{font-family:var(--num);font-size:27px;font-weight:400;color:var(--red);line-height:1}
 .snap span{font-size:12px;color:var(--muted)}
 .snap strong{display:block;width:100%;font-size:11.5px;font-weight:600;color:var(--ink-2);letter-spacing:.04em;margin-bottom:2px}
+.snap-btn{font:inherit;text-align:left;cursor:pointer;appearance:none;transition:border-color .16s,background .16s,box-shadow .16s,transform .16s}
+.snap-btn:hover{border-color:#d8b99a;background:#fffdf9;box-shadow:0 8px 20px rgba(90,16,22,.06);transform:translateY(-1px)}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:44px 0 18px}
 .sec-kicker{font-size:10px;letter-spacing:.18em;color:var(--gold);font-weight:700}
 .sec-head h2{font-family:var(--serif);font-size:28px;line-height:1.3;margin:6px 0 0;color:var(--ink);letter-spacing:.02em}
@@ -343,6 +345,42 @@ main{padding-bottom:20px;min-height:70vh}
 .done-card p{font-size:12.5px;color:var(--muted);margin:0 auto 18px;max-width:540px}
 .done-card .actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
 
+/* wrong book */
+.wrong-hero{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding:22px 24px;border:1px solid rgba(140,30,38,.16);border-radius:18px;background:linear-gradient(150deg,#fffdf8,#fbf2e4);box-shadow:0 8px 22px rgba(90,16,22,.05);margin:4px 0 16px}
+.wrong-hero-copy{max-width:690px}
+.wrong-kicker{font-family:var(--num);font-size:10px;letter-spacing:.16em;color:var(--red);text-transform:uppercase}
+.wrong-hero h2{font-family:var(--serif);font-size:26px;line-height:1.35;margin:6px 0 4px;color:var(--ink)}
+.wrong-hero p{font-size:12.5px;line-height:1.8;color:var(--muted);margin:0}
+.wrong-counts{display:flex;gap:16px;margin-top:12px;font-size:11.5px;color:var(--muted);flex-wrap:wrap}
+.wrong-counts b{font-family:var(--num);font-size:18px;color:var(--red);font-weight:400;margin-right:3px}
+.wrong-hero-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.wrong-hero-actions .btn{white-space:nowrap}
+.wrong-hero-actions .btn:disabled,.wrong-actions .btn:disabled{opacity:.45;cursor:not-allowed}
+.wrong-filterbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.wrong-filter-note{font-size:10.5px;color:var(--muted);letter-spacing:.02em}
+.wrong-list{display:grid;gap:14px}
+.wrong-item{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:16px;padding:18px 20px;box-shadow:0 6px 18px rgba(74,42,20,.04);animation:pop .24s ease both}
+.wrong-item.is-fixed{border-left-color:var(--green)}
+.wrong-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:9px}
+.wrong-badge{font-size:10.5px;font-weight:700;border-radius:999px;padding:2px 9px;letter-spacing:.03em;white-space:nowrap}
+.wrong-badge.pending{background:var(--red-soft);color:var(--red)}
+.wrong-badge.fixed{background:var(--green-soft);color:var(--green)}
+.wrong-meta{font-size:10.5px;color:var(--muted);letter-spacing:.02em}
+.wrong-stem{font-family:var(--serif);font-size:16px;font-weight:700;line-height:1.75;color:var(--ink);margin:0 0 8px}
+.wrong-picked{font-size:11px;color:var(--muted);margin:0 0 9px}
+.wrong-picked b{color:#a44037;font-family:var(--num);font-size:13px;letter-spacing:.02em}
+.wrong-item .opts{gap:6px}
+.wrong-item .opt{padding:8px 11px;font-size:12.5px;border-radius:9px}
+.wrong-item .opt .letter{width:20px;height:20px;font-size:10px}
+.wrong-item .answer-line{font-size:12px;margin:12px 0 0}
+.wrong-item .expl-box{margin-top:9px;font-size:12.5px;padding:9px 12px}
+.wrong-actions{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.wrong-remove{color:var(--muted)}
+.wrong-remove:hover{color:var(--red);border-color:#d8ada6}
+.wrong-empty{margin-top:2px}
+.wrong-empty-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.wrong-filter-empty{margin-top:2px}
+
 /* exam */
 .exam-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .exam-title{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--ink)}
@@ -460,7 +498,15 @@ main{padding-bottom:20px;min-height:70vh}
   .brand-text b{font-size:15px}
   .tabs{order:3;width:100%;margin-left:0;overflow-x:auto;border-radius:13px;justify-content:flex-start;padding:4px;scrollbar-width:none}
   .tabs::-webkit-scrollbar{display:none}
-  .tab{padding:7px 12px;font-size:12.5px}
+  .tab{padding:7px 10px;font-size:12px}
+  .wrong-hero{padding:16px;gap:14px}
+  .wrong-hero h2{font-size:22px}
+  .wrong-hero-actions{width:100%}
+  .wrong-hero-actions .btn{flex:1;min-width:130px}
+  .wrong-filter-note{display:none}
+  .wrong-item{padding:15px 14px}
+  .wrong-item .opt{font-size:12.5px}
+  .wrong-actions .btn{flex:1}
   .hero h1{font-size:clamp(38px,12vw,54px)}
   .hero .lead{font-size:14px}
   .sec-head{flex-direction:column;align-items:flex-start;gap:6px;margin-top:34px}
@@ -556,6 +602,7 @@ main{padding-bottom:20px;min-height:70vh}
       <button class="tab active" type="button" data-view="home">首页</button>
       <button class="tab" type="button" data-view="subj">主观题 <em>15</em></button>
       <button class="tab" type="button" data-view="obj">客观题 <em>175</em></button>
+      <button class="tab" type="button" data-view="wrong">错题本 <em id="navWrongCount">0</em></button>
       <button class="tab" type="button" data-view="plenum">五中全会</button>
     </nav>
     <span class="head-note">离线可用 · 进度自动保存</span>
@@ -639,10 +686,22 @@ main{padding-bottom:20px;min-height:70vh}
       <div class="view-head">
         <div class="eyebrow">PART TWO / 客观题</div>
         <h1>一百七十五道，<span class="soft">刷到条件反射</span></h1>
-        <p class="lead">单选 119 + 多选 56。每题配一句说人话的解释；答错的题自动进错题本。顺序、随机、错题本、模拟卷四种刷法。</p>
+        <p class="lead">单选 119 + 多选 56。每题配一句说人话的解释；答错自动进错题本，可以逐题重做、标记已订正、手动移出。顺序、随机、模拟卷三种刷法。</p>
         <div class="meta">答案来自平台练习卷官方 review · 选项字母按原卷排序 A–E · 平台每次打乱顺序，考试以选项内容为准</div>
       </div>
       <div id="objApp"></div>
+    </div>
+  </section>
+
+  <section class="view" id="view-wrong">
+    <div class="wrap">
+      <div class="view-head">
+        <div class="eyebrow">WRONG BOOK / 错题本</div>
+        <h1>做错的题，<span class="soft">单独过一遍</span></h1>
+        <p class="lead">答错自动收录，并记下当时选错的选项。重做答对会标为“已订正”，但不会自动消失；确认掌握了，再手动移出。筛出待复习的题，集中重做比盲目刷新题更有用。</p>
+        <div class="meta">错题本保存在本机浏览器 · 再次答错会累计次数并回到“待复习” · 换设备或清站点数据会重置</div>
+      </div>
+      <div id="wrongApp"></div>
     </div>
   </section>
 
@@ -678,9 +737,11 @@ main{padding-bottom:20px;min-height:70vh}
   var currentView = 'home';
   var subj = { filter: 'all', q: '', open: {}, recite: null, lastId: null };
   var obj = { mode: 'seq', scope: 'all', queue: [], i: 0, picked: {}, answered: false, phase: 'question', sessionCorrect: 0, sessionTotal: 0, exam: null };
+  var wrongView = { filter: 'all' };
   var examTimer = null;
-  var SUBJ_BY_ID = {};
+  var SUBJ_BY_ID = {}, QUIZ_BY_NO = {};
   DB.subj.forEach(function (q) { SUBJ_BY_ID[q.id] = q; });
+  DB.quiz.forEach(function (q) { QUIZ_BY_NO[q.no] = q; });
 
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
@@ -708,8 +769,18 @@ main{padding-bottom:20px;min-height:70vh}
     try {
       var raw = localStorage.getItem(KEY);
       var s = raw ? JSON.parse(raw) : {};
-      return { mastered: s.mastered || {}, obj: s.obj || {}, self: s.self || {}, last: (s.last && typeof s.last === 'object') ? s.last : null };
-    } catch (e) { return { mastered: {}, obj: {}, self: {}, last: null }; }
+      var wrong = (s.wrong && typeof s.wrong === 'object') ? s.wrong : null;
+      if (!wrong) {
+        wrong = {};
+        Object.keys(s.obj || {}).forEach(function (no) {
+          var x = s.obj[no];
+          if (x && x.picked && x.picked.length && !x.ok) {
+            wrong[no] = { picked: x.picked.slice(), ts: x.ts || Date.now(), times: 1, fixed: false };
+          }
+        });
+      }
+      return { mastered: s.mastered || {}, obj: s.obj || {}, wrong: wrong, self: s.self || {}, last: (s.last && typeof s.last === 'object') ? s.last : null };
+    } catch (e) { return { mastered: {}, obj: {}, wrong: {}, self: {}, last: null }; }
   }
   function save() {
     captureLast();
@@ -792,8 +863,28 @@ main{padding-bottom:20px;min-height:70vh}
   function correctCount() {
     var n = 0; entryKeys().forEach(function (k) { var x = state.obj[k]; if (x && x.ok) n++; }); return n;
   }
-  function wrongCount() {
-    var n = 0; entryKeys().forEach(function (k) { var x = state.obj[k]; if (x && x.picked && x.picked.length && !x.ok) n++; }); return n;
+  function wrongEntries() {
+    var out = [];
+    Object.keys(state.wrong || {}).forEach(function (no) {
+      var e = state.wrong[no], q = QUIZ_BY_NO[no];
+      if (q && e) out.push({ no: no, q: q, entry: e });
+    });
+    out.sort(function (a, b) { return (b.entry.ts || 0) - (a.entry.ts || 0); });
+    return out;
+  }
+  function wrongTotal() { return wrongEntries().length; }
+  function wrongPending() { return wrongEntries().filter(function (x) { return !x.entry.fixed; }).length; }
+  function wrongFixed() { return wrongEntries().filter(function (x) { return !!x.entry.fixed; }).length; }
+  function wrongCount() { return wrongTotal(); }
+  function recordWrong(q, picked, ok) {
+    if (!q || !q.no) return;
+    if (!ok) {
+      var prev = state.wrong[q.no];
+      state.wrong[q.no] = { picked: (picked || []).slice(), ts: Date.now(), times: ((prev && prev.times) || 0) + 1, fixed: false };
+    } else if (state.wrong[q.no]) {
+      state.wrong[q.no].fixed = true;
+      state.wrong[q.no].fixedTs = Date.now();
+    }
   }
   function masteredCount() { var n = 0; DB.subj.forEach(function (q) { if (state.mastered[q.id]) n++; }); return n; }
 
@@ -805,8 +896,10 @@ main{padding-bottom:20px;min-height:70vh}
         '<div class="snap"><strong>主观题背会</strong><b>' + m + '</b><span>/ ' + DB.subj.length + ' 题</span></div>' +
         '<div class="snap"><strong>客观题已刷</strong><b>' + a + '</b><span>/ ' + DB.quiz.length + ' 题</span></div>' +
         '<div class="snap"><strong>客观题正确率</strong><b>' + (a ? acc : 0) + '</b><span>%</span></div>' +
-        '<div class="snap"><strong>错题本</strong><b>' + wrongCount() + '</b><span>题待回看</span></div>';
+        '<button class="snap snap-btn" type="button" data-go="wrong"><strong>错题本</strong><b>' + wrongPending() + '</b><span>题待复习 / 共 ' + wrongTotal() + ' 题</span></button>';
     }
+    var navW = $('#navWrongCount');
+    if (navW) navW.textContent = wrongPending();
     $all('[data-subj-count]').forEach(function (el) {
       var k = el.getAttribute('data-subj-count');
       if (k === 'all') el.textContent = DB.subj.length;
@@ -843,7 +936,7 @@ main{padding-bottom:20px;min-height:70vh}
     el.innerHTML = html;
   }
 
-  var VIEWS = ['home', 'subj', 'obj', 'plenum'];
+  var VIEWS = ['home', 'subj', 'obj', 'wrong', 'plenum'];
   function showView(name, push) {
     if (VIEWS.indexOf(name) < 0) name = 'home';
     $all('.view').forEach(function (v) { v.classList.toggle('active', v.id === 'view-' + name); });
@@ -853,6 +946,7 @@ main{padding-bottom:20px;min-height:70vh}
       try { history.replaceState(null, '', '#' + name); } catch (e) {}
     }
     if (name !== 'home') save(); else refreshHomeStats();
+    if (name === 'wrong') renderWrong();
     window.scrollTo(0, 0);
   }
   function restoreObj(o) {
@@ -862,7 +956,7 @@ main{padding-bottom:20px;min-height:70vh}
     var qs = [];
     for (var i = 0; i < o.queue.length; i++) { var q = byNo[o.queue[i]]; if (!q) return false; qs.push(q); }
     if (obj.exam) { clearExamTimer(); obj.exam = null; }
-    obj.mode = (['seq', 'random', 'wrong'].indexOf(o.mode) >= 0) ? o.mode : 'seq';
+    obj.mode = (['seq', 'random', 'wrong', 'wrongall'].indexOf(o.mode) >= 0) ? o.mode : 'seq';
     obj.scope = (['all', 'single', 'multi'].indexOf(o.scope) >= 0) ? o.scope : 'all';
     obj.queue = qs;
     obj.i = Math.max(0, Math.min(qs.length - 1, parseInt(o.i, 10) || 0));
@@ -1059,7 +1153,10 @@ main{padding-bottom:20px;min-height:70vh}
     obj.sessionCorrect = 0; obj.sessionTotal = 0; obj.answered = false; obj.picked = {};
     var base = scopeQs();
     if (mode === 'wrong') {
-      obj.queue = base.filter(function (q) { var st = state.obj[q.no]; return st && st.picked && st.picked.length && !st.ok; });
+      obj.queue = base.filter(function (q) { var w = state.wrong[q.no]; return w && !w.fixed; });
+      obj.i = 0;
+    } else if (mode === 'wrongall') {
+      obj.queue = base.filter(function (q) { return !!state.wrong[q.no]; });
       obj.i = 0;
     } else if (mode === 'random') {
       obj.queue = shuffle(base); obj.i = 0;
@@ -1105,12 +1202,12 @@ main{padding-bottom:20px;min-height:70vh}
     '</div>';
   }
   function objToolbarHtml() {
-    var wrongN = wrongCount();
+    var wrongN = wrongPending();
     return '<div class="obj-toolbar">' +
       '<div class="seg">' +
         '<button type="button" class="' + (obj.mode === 'seq' ? 'active' : '') + '" data-ob="mode" data-mode="seq">顺序练习</button>' +
         '<button type="button" class="' + (obj.mode === 'random' ? 'active' : '') + '" data-ob="mode" data-mode="random">随机练习</button>' +
-        '<button type="button" class="' + (obj.mode === 'wrong' ? 'active' : '') + '" data-ob="mode" data-mode="wrong">错题本 ' + wrongN + '</button>' +
+        '<button type="button" class="' + ((obj.mode === 'wrong' || obj.mode === 'wrongall') ? 'active' : '') + '" data-go="wrong">错题本 ' + wrongN + '</button>' +
       '</div>' +
       '<div class="scope-row">' +
         '<button type="button" class="chip ' + (obj.scope === 'all' ? 'active' : '') + '" data-ob="scope" data-scope="all">全部 ' + DB.quiz.length + '</button>' +
@@ -1122,17 +1219,21 @@ main{padding-bottom:20px;min-height:70vh}
   }
   function objStageHtml() {
     if (obj.phase === 'empty') {
-      return '<div class="empty"><b>错题本还是空的</b><p>先去顺序练习或模拟卷做几题。答错的题会自动收进来，历史错题可以反复刷。</p>' +
+      var isWrongEmpty = (obj.mode === 'wrong' || obj.mode === 'wrongall');
+      return '<div class="empty"><b>' + (isWrongEmpty ? '没有可重做的错题' : '题库暂时是空的') + '</b><p>' +
+        (isWrongEmpty ? '待复习的错题已经清空。去错题本查看已订正的题，或换顺序、随机继续刷。' : '先去做几道题；答错的题会自动收进错题本。') + '</p>' +
         '<div style="margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">' +
-        '<button class="btn btn-primary btn-sm" type="button" data-ob="mode" data-mode="seq">去顺序练习</button>' +
-        '<button class="btn btn-ghost btn-sm" type="button" data-ob="mode" data-mode="random">随机练 20 题？</button></div></div>';
+        (isWrongEmpty ? '<button class="btn btn-primary btn-sm" type="button" data-go="wrong">打开错题本</button>' : '') +
+        '<button class="btn ' + (isWrongEmpty ? 'btn-ghost' : 'btn-primary') + ' btn-sm" type="button" data-ob="mode" data-mode="seq">顺序练习</button>' +
+        '<button class="btn btn-ghost btn-sm" type="button" data-ob="mode" data-mode="random">随机练习</button></div></div>';
     }
     if (obj.phase === 'done') {
       var total = obj.sessionTotal, good = obj.sessionCorrect, pct = total ? Math.round(good / total * 100) : 0;
+      var wrongSession = (obj.mode === 'wrong' || obj.mode === 'wrongall');
       return '<div class="done-card"><div class="big">' + good + ' / ' + total + '</div><h3>这一轮完成</h3>' +
-        '<p>正确率 ' + pct + '%。答错的题已经在错题本里，回看解释比再刷一遍更有用。</p>' +
+        '<p>' + (wrongSession ? '正确率 ' + pct + '%。答对的题已标为“已订正”，仍保留在错题本里；确认掌握后去手动移出。' : '正确率 ' + pct + '%。答错的题已经在错题本里，回看解释比再刷一遍更有用。') + '</p>' +
         '<div class="actions"><button class="btn btn-primary" type="button" data-ob="restart">再练一轮</button>' +
-        '<button class="btn btn-ghost" type="button" data-ob="to-wrong">看错题本' + (wrongCount() ? '（' + wrongCount() + '）' : '') + '</button>' +
+        '<button class="btn btn-ghost" type="button" data-ob="to-wrong">看错题本' + (wrongPending() ? '（' + wrongPending() + '）' : '') + '</button>' +
         '<button class="btn btn-ghost" type="button" data-go="home">回首页</button></div></div>';
     }
     var q = obj.queue[obj.i]; if (!q) return '';
@@ -1178,6 +1279,7 @@ main{padding-bottom:20px;min-height:70vh}
     if (!letters.length) return;
     var ok = letters.join('') === q.answer;
     state.obj[q.no] = { picked: letters, ok: ok, ts: Date.now() };
+    recordWrong(q, letters, ok);
     obj.answered = true; obj.sessionTotal++; if (ok) obj.sessionCorrect++;
     renderObj();
     save();
@@ -1211,6 +1313,85 @@ main{padding-bottom:20px;min-height:70vh}
     var q2 = obj.queue[obj.i]; if (!q2) return;
     if (q2.type === 'single') { obj.picked = {}; obj.picked[letter] = true; submitObj(); }
     else { if (obj.picked[letter]) delete obj.picked[letter]; else obj.picked[letter] = true; renderObj(); save(); }
+  }
+
+  /* ---------------- wrong book ---------------- */
+  function wrongItemHtml(item) {
+    var q = item.q, e = item.entry, picked = {};
+    (e.picked || []).forEach(function (l) { picked[l] = true; });
+    var opts = '';
+    q.opts.forEach(function (o) { opts += optHtml(q, o, picked, true, true); });
+    var pickedText = (e.picked || []).slice().sort().join('、') || '未记录';
+    var badge = e.fixed ? '<span class="wrong-badge fixed">已订正</span>' : '<span class="wrong-badge pending">待复习</span>';
+    var meta = '错 ' + (e.times || 1) + ' 次' + (e.ts ? ' · ' + fmtWhen(e.ts) : '');
+    return '<article class="wrong-item' + (e.fixed ? ' is-fixed' : '') + '" data-wrong-no="' + esc(q.no) + '">' +
+      '<div class="wrong-top">' +
+        '<span class="tag ' + (q.type === 'multi' ? 'red' : '') + '">' + typeLabel(q.type) + '</span>' +
+        '<span class="platform">平台 ' + pad(q.pno, 3) + '</span>' + badge +
+        '<span class="wrong-meta">' + esc(meta) + '</span>' +
+      '</div>' +
+      '<div class="wrong-stem">' + esc(q.stem) + '</div>' +
+      '<div class="wrong-picked">收录时选了 <b>' + esc(pickedText) + '</b> · 绿色为正确项</div>' +
+      '<div class="opts">' + opts + '</div>' +
+      '<div class="answer-line">正确答案 <b>' + q.answer + '</b> ' + fmtAnswerText(q) + '</div>' +
+      '<div class="expl-box"><span class="elabel">白话解释</span>' + esc(q.exp) + '</div>' +
+      '<div class="wrong-actions">' +
+        '<button class="btn btn-primary btn-sm" type="button" data-ob="wrong-redo-one" data-no="' + esc(q.no) + '">重做本题</button>' +
+        '<button class="btn btn-ghost btn-sm wrong-remove" type="button" data-ob="wrong-remove" data-no="' + esc(q.no) + '">移出错题本</button>' +
+      '</div>' +
+    '</article>';
+  }
+  function renderWrong() {
+    var app = $('#wrongApp'); if (!app) return;
+    var all = wrongEntries(), pending = wrongPending(), fixed = wrongFixed();
+    var filter = wrongView.filter || 'all';
+    var shown = all.filter(function (x) {
+      if (filter === 'pending') return !x.entry.fixed;
+      if (filter === 'fixed') return !!x.entry.fixed;
+      return true;
+    });
+    var fb = function (key, label, n) {
+      return '<button class="chip wrong-filter' + (filter === key ? ' active' : '') + '" type="button" data-wrong-filter="' + key + '" aria-pressed="' + (filter === key ? 'true' : 'false') + '">' + label + ' <b>' + n + '</b></button>';
+    };
+    var html = '<div class="wrong-hero">' +
+      '<div class="wrong-hero-copy">' +
+        '<div class="wrong-kicker">WRONG BOOK · 错题本</div>' +
+        '<h2>做错的题，单独过一遍</h2>' +
+        '<p>答错自动收录，并记下当时选错的选项。重做答对会标为“已订正”，但不会自动消失；确认掌握了，再手动移出。</p>' +
+        '<div class="wrong-counts">' +
+          '<span><b>' + pending + '</b> 待复习</span><span><b>' + fixed + '</b> 已订正</span><span><b>' + all.length + '</b> 全部</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="wrong-hero-actions">' +
+        '<button class="btn btn-primary" type="button" data-ob="wrong-start" data-wrong-mode="pending"' + (pending ? '' : ' disabled') + '>重做待复习' + (pending ? ' · ' + pending : '') + '</button>' +
+        '<button class="btn btn-ghost" type="button" data-ob="wrong-start" data-wrong-mode="all"' + (all.length ? '' : ' disabled') + '>重做全部' + (all.length ? ' · ' + all.length : '') + '</button>' +
+      '</div>' +
+    '</div>';
+    if (!all.length) {
+      html += '<div class="empty wrong-empty"><b>错题本还是空的</b><p>去刷客观题或做一套模拟卷。答错的题会自动收进来；之后可以在这里逐题重做、看解释，掌握了再移出。</p>' +
+        '<div class="wrong-empty-actions"><button class="btn btn-primary btn-sm" type="button" data-go="obj">去刷客观题</button></div></div>';
+      app.innerHTML = html;
+      return;
+    }
+    html += '<div class="wrong-filterbar"><div class="chip-row">' +
+      fb('all', '全部', all.length) + fb('pending', '待复习', pending) + fb('fixed', '已订正', fixed) +
+      '</div><span class="wrong-filter-note">按最近答错时间排序</span></div>';
+    if (!shown.length) {
+      html += '<div class="empty wrong-filter-empty"><b>这个筛选下没有题</b><p>切回“全部”看看，或者换一个筛选。</p></div>';
+    } else {
+      html += '<div class="wrong-list">';
+      shown.forEach(function (x) { html += wrongItemHtml(x); });
+      html += '</div>';
+    }
+    app.innerHTML = html;
+  }
+  function startWrongOne(no) {
+    var q = QUIZ_BY_NO[no];
+    if (!q) { toast('这道题已不在题库'); renderWrong(); return; }
+    clearExamTimer(); obj.exam = null;
+    obj.mode = 'wrong'; obj.scope = 'all'; obj.queue = [q]; obj.i = 0; obj.picked = {}; obj.answered = false;
+    obj.phase = 'question'; obj.sessionCorrect = 0; obj.sessionTotal = 0;
+    showView('obj'); renderObj(); save(); window.scrollTo(0, 0);
   }
 
   /* ---------------- exam ---------------- */
@@ -1317,6 +1498,7 @@ main{padding-bottom:20px;min-height:70vh}
       var ok = picked.join('') === q.answer;
       if (ok) correct++;
       state.obj[q.no] = { picked: picked, ok: ok, ts: Date.now() };
+      recordWrong(q, picked, ok);
       rows.push({ q: q, picked: picked, ok: ok });
     });
     ex.rows = rows; ex.correct = correct; ex.score = correct * 2; ex.elapsed = Date.now() - ex.started; ex.submitted = true;
@@ -1451,15 +1633,25 @@ main{padding-bottom:20px;min-height:70vh}
       renderSubj(); save(); window.scrollTo(0, 0);
       return;
     }
+    if ((el = t.closest('[data-wrong-filter]'))) {
+      wrongView.filter = el.getAttribute('data-wrong-filter'); renderWrong(); return;
+    }
     if ((el = t.closest('[data-ob]'))) {
       var act = el.getAttribute('data-ob');
-      if (act === 'mode') { startObj(el.getAttribute('data-mode')); return; }
+      if (act === 'mode') { startObj(el.getAttribute('data-mode')); showView('obj'); return; }
       if (act === 'scope') { obj.scope = el.getAttribute('data-scope'); startObj(obj.mode); return; }
       if (act === 'exam') { startExam(); return; }
       if (act === 'submit') { submitObj(); return; }
       if (act === 'next') { nextObj(); return; }
       if (act === 'restart') { startObj(obj.mode); return; }
-      if (act === 'to-wrong') { startObj('wrong'); return; }
+      if (act === 'to-wrong') { showView('wrong'); return; }
+      if (act === 'wrong-start') { startObj(el.getAttribute('data-wrong-mode') === 'all' ? 'wrongall' : 'wrong'); showView('obj'); return; }
+      if (act === 'wrong-redo-one') { startWrongOne(el.getAttribute('data-no')); return; }
+      if (act === 'wrong-remove') {
+        var wno = el.getAttribute('data-no');
+        if (state.wrong[wno]) { delete state.wrong[wno]; save(); renderWrong(); toast('已移出错题本'); }
+        return;
+      }
       if (act === 'exam-exit') { clearExamTimer(); obj.exam = null; startObj(obj.mode); toast('已退出模拟卷'); return; }
       if (act === 'exam-jump') { if (obj.exam && !obj.exam.submitted) { obj.exam.i = parseInt(el.getAttribute('data-idx'), 10); renderObj(); window.scrollTo(0, 0); } return; }
       if (act === 'exam-prev') { if (obj.exam && obj.exam.i > 0) { obj.exam.i--; renderObj(); window.scrollTo(0, 0); } return; }
@@ -1492,12 +1684,13 @@ main{padding-bottom:20px;min-height:70vh}
     }
     if ((el = t.closest('[data-reset]'))) {
       if (!window.confirm('确定清空本机上的背题进度、刷题记录与自测答案吗？此操作不可撤销。')) return;
-      state = { mastered: {}, obj: {}, self: {}, last: null };
+      state = { mastered: {}, obj: {}, wrong: {}, self: {}, last: null };
+      wrongView.filter = 'all';
       subj.open = {}; subj.recite = null; subj.lastId = null;
       if (obj.exam) { clearExamTimer(); obj.exam = null; }
       save();
       try { localStorage.removeItem(KEY); } catch (err) {}
-      startObj('seq'); renderSubj(); renderPlenum(); refreshHomeStats();
+      startObj('seq'); renderSubj(); renderWrong(); renderPlenum(); refreshHomeStats();
       toast('已清空本机进度');
       return;
     }
